@@ -1,0 +1,230 @@
+{
+  "id": "INC-D7AFE37053",
+  "asset": "CEN-003",
+  "description": "The CF-8 lid will not release after a completed cycle. We have not forced it.",
+  "status": "pending_approval",
+  "created": "2026-11-29T23:25:18.629714+00:00",
+  "updated": "2026-11-29T23:25:39.971164+00:00",
+  "result": {
+    "summary": "The CF-8 centrifuge lid will not release after a completed cycle. The documented procedure is to record the displayed state and contact trained staff. Forcing the lid or overriding the interlock is explicitly prohibited.",
+    "findings": [
+      {
+        "claim": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff.",
+        "source_id": "cf8:3",
+        "excerpt_id": "cf8:3:s1",
+        "quote": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff.",
+        "sha256": "86ed4280cff2a588f3b7f519d940571c006ec128ef966cc8b0b05c13febb74a6"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "cf8:3",
+        "file": "cf8.md",
+        "model": "CF-8",
+        "title": "Lid will not release",
+        "text": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff. Do not force the lid or override the interlock. Absence of a visible error code does not establish that the rotor is stationary.",
+        "sha256": "86ed4280cff2a588f3b7f519d940571c006ec128ef966cc8b0b05c13febb74a6",
+        "excerpts": [
+          {
+            "excerpt_id": "cf8:3:s1",
+            "quote": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff."
+          },
+          {
+            "excerpt_id": "cf8:3:s2",
+            "quote": "Do not force the lid or override the interlock."
+          },
+          {
+            "excerpt_id": "cf8:3:s3",
+            "quote": "Absence of a visible error code does not establish that the rotor is stationary."
+          }
+        ],
+        "references": [],
+        "score": 5.585
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true
+  },
+  "proposal": {
+    "asset": "CEN-003",
+    "model": "CF-8",
+    "title": "Investigate CF-8 incident \u00b7 CEN-003",
+    "description": "The CF-8 centrifuge lid will not release after a completed cycle. The documented procedure is to record the displayed state and contact trained staff. Forcing the lid or overriding the interlock is explicitly prohibited.",
+    "recommendations": [
+      "If the lid does not release after a completed cycle, record the displayed state and contact trained staff."
+    ],
+    "citations": [
+      {
+        "source_id": "cf8:3",
+        "quote": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff.",
+        "sha256": "86ed4280cff2a588f3b7f519d940571c006ec128ef966cc8b0b05c13febb74a6"
+      }
+    ]
+  },
+  "proposal_hash": "301671e1db154197a5a43acdf6883c642079b73d7aa8e381be8fd51d6cffb355",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "input_tokens": 1630,
+    "output_tokens": 499,
+    "token_counts_complete": true,
+    "latency_seconds": 21.338,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-D7AFE37053",
+      "created": "2026-11-29T23:25:18.630724+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "CEN-003",
+        "description": "The CF-8 lid will not release after a completed cycle. We have not forced it."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-D7AFE37053",
+      "created": "2026-11-29T23:25:18.634467+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-D7AFE37053",
+      "created": "2026-11-29T23:25:25.862981+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "To find technical documentation or troubleshooting steps specific to the CF-8 centrifuge lid not releasing after a cycle.",
+          "query": "CF-8 centrifuge lid not releasing after cycle"
+        },
+        "usage": {
+          "input_tokens": 640,
+          "output_tokens": 200,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 7.228
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-D7AFE37053",
+      "created": "2026-11-29T23:25:25.864898+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "CF-8 centrifuge lid not releasing after cycle",
+        "results": [
+          {
+            "source_id": "cf8:3",
+            "file": "cf8.md",
+            "model": "CF-8",
+            "title": "Lid will not release",
+            "text": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff. Do not force the lid or override the interlock. Absence of a visible error code does not establish that the rotor is stationary.",
+            "sha256": "86ed4280cff2a588f3b7f519d940571c006ec128ef966cc8b0b05c13febb74a6",
+            "excerpts": [
+              {
+                "excerpt_id": "cf8:3:s1",
+                "quote": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff."
+              },
+              {
+                "excerpt_id": "cf8:3:s2",
+                "quote": "Do not force the lid or override the interlock."
+              },
+              {
+                "excerpt_id": "cf8:3:s3",
+                "quote": "Absence of a visible error code does not establish that the rotor is stationary."
+              }
+            ],
+            "references": [],
+            "score": 5.585
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-D7AFE37053",
+      "created": "2026-11-29T23:25:39.966213+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "The search provided specific instructions for the reported symptom. The recommended action is to follow the documented procedure, which is to record the state and contact trained staff.",
+          "summary": "The CF-8 centrifuge lid will not release after a completed cycle. The documented procedure is to record the displayed state and contact trained staff. Forcing the lid or overriding the interlock is explicitly prohibited.",
+          "findings": [
+            {
+              "claim": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff.",
+              "source_id": "cf8:3",
+              "excerpt_id": "cf8:3:s1"
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 990,
+          "output_tokens": 299,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 14.1
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-D7AFE37053",
+      "created": "2026-11-29T23:25:39.970573+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "301671e1db154197a5a43acdf6883c642079b73d7aa8e381be8fd51d6cffb355",
+        "findings": 1
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-D7AFE37053",
+      "created": "2026-11-29T23:25:39.971847+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "input_tokens": 1630,
+        "output_tokens": 499,
+        "token_counts_complete": true,
+        "latency_seconds": 21.338,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

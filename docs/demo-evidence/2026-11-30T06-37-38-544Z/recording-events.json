@@ -1,0 +1,213 @@
+[
+  {
+    "at": "2026-11-30T06:37:38.562Z",
+    "type": "app_started",
+    "pid": 12582,
+    "database": "demo.sqlite3"
+  },
+  {
+    "at": "2026-11-30T06:37:41.341Z",
+    "type": "chapter",
+    "title": "LabOps / original solo capstone",
+    "text": "Live application and local-model calls. Watch only until ACTION REQUIRED appears. At two prompts, review the ticket, then type APPROVE in Terminal. The recorder submits your decision through the UI; all results are live."
+  },
+  {
+    "at": "2026-11-30T06:37:56.471Z",
+    "type": "chapter",
+    "title": "Incident intake",
+    "text": "Guided demo input asks for separate manual lookups for image bands and E17. The model still chooses each retrieval action and writes the findings."
+  },
+  {
+    "at": "2026-11-30T06:39:17.233Z",
+    "type": "chapter",
+    "title": "Advanced feature 1 / agentic retrieval",
+    "text": "The decision trail contains actual model-selected retrieval actions and observations. Separate sections support the image-band and E17 findings."
+  },
+  {
+    "at": "2026-11-30T06:39:37.340Z",
+    "type": "chapter",
+    "title": "Source verification",
+    "text": "Each finding selects registered excerpts. The server inserts the original text; provenance checks do not by themselves prove semantic correctness."
+  },
+  {
+    "at": "2026-11-30T06:39:57.509Z",
+    "type": "chapter",
+    "title": "Enforceable guardrail",
+    "text": "Attempt ticket creation before approval. The permission check is in code, outside the model."
+  },
+  {
+    "at": "2026-11-30T06:40:10.005Z",
+    "type": "chapter",
+    "title": "Human review / rejection",
+    "text": "Reject the proposal. A rejected proposal must not create a maintenance ticket."
+  },
+  {
+    "at": "2026-11-30T06:40:18.512Z",
+    "type": "chapter",
+    "title": "Advanced feature 3 / approval",
+    "text": "Approve the exact proposal version. Approval does not itself execute the action."
+  },
+  {
+    "at": "2026-11-30T06:40:18.865Z",
+    "type": "chapter",
+    "title": "Your approval is required",
+    "text": "Review the ticket in this window. In Terminal, type APPROVE and press Return to authorize this exact version. The recorder then submits your decision through the UI."
+  },
+  {
+    "at": "2026-11-30T06:40:18.865Z",
+    "type": "human_approval_requested",
+    "proposal_hash": "2cb9db82c6b0ad8b13491c9ccdea24e9dbc6a883a4f3f6477f486c5bc890d1b5",
+    "channel": "interactive Terminal; recorder submits authorized UI click"
+  },
+  {
+    "at": "2026-11-30T06:40:19.219Z",
+    "type": "human_approval_terminal_confirmed",
+    "proposal_hash": "2cb9db82c6b0ad8b13491c9ccdea24e9dbc6a883a4f3f6477f486c5bc890d1b5"
+  },
+  {
+    "at": "2026-11-30T06:40:19.220Z",
+    "type": "recorder_stage",
+    "stage": "approve"
+  },
+  {
+    "at": "2026-11-30T06:40:19.555Z",
+    "type": "human_authorized_ui_approval_submitted",
+    "proposal_hash": "2cb9db82c6b0ad8b13491c9ccdea24e9dbc6a883a4f3f6477f486c5bc890d1b5"
+  },
+  {
+    "at": "2026-11-30T06:40:19.557Z",
+    "type": "recorder_stage",
+    "stage": "watch"
+  },
+  {
+    "at": "2026-11-30T06:40:19.558Z",
+    "type": "chapter",
+    "title": "Approval recorded",
+    "text": "Watch only. Your exact-version approval was submitted. The recorder continues the workflow; wait for another ACTION REQUIRED prompt before entering APPROVE again."
+  },
+  {
+    "at": "2026-11-30T06:40:28.298Z",
+    "type": "chapter",
+    "title": "Approval invalidation",
+    "text": "Editing the approved proposal clears its approval. A fresh decision is required for these exact contents."
+  },
+  {
+    "at": "2026-11-30T06:40:43.823Z",
+    "type": "chapter",
+    "title": "Your approval is required",
+    "text": "Review the ticket in this window. In Terminal, type APPROVE and press Return to authorize this exact version. The recorder then submits your decision through the UI."
+  },
+  {
+    "at": "2026-11-30T06:40:43.824Z",
+    "type": "human_approval_requested",
+    "proposal_hash": "4bc1db3c5817877c6bb0b4c09bd378a5a84f3cd4ac807fbc7b28cc7c544c2940",
+    "channel": "interactive Terminal; recorder submits authorized UI click"
+  },
+  {
+    "at": "2026-11-30T06:40:44.187Z",
+    "type": "human_approval_terminal_confirmed",
+    "proposal_hash": "4bc1db3c5817877c6bb0b4c09bd378a5a84f3cd4ac807fbc7b28cc7c544c2940"
+  },
+  {
+    "at": "2026-11-30T06:40:44.188Z",
+    "type": "recorder_stage",
+    "stage": "approve"
+  },
+  {
+    "at": "2026-11-30T06:40:44.528Z",
+    "type": "human_authorized_ui_approval_submitted",
+    "proposal_hash": "4bc1db3c5817877c6bb0b4c09bd378a5a84f3cd4ac807fbc7b28cc7c544c2940"
+  },
+  {
+    "at": "2026-11-30T06:40:44.529Z",
+    "type": "recorder_stage",
+    "stage": "watch"
+  },
+  {
+    "at": "2026-11-30T06:40:44.530Z",
+    "type": "chapter",
+    "title": "Approval recorded",
+    "text": "Watch only. Your exact-version approval was submitted. The recorder continues the workflow; wait for another ACTION REQUIRED prompt before entering APPROVE again."
+  },
+  {
+    "at": "2026-11-30T06:40:44.531Z",
+    "type": "recorder_stage",
+    "stage": "execute"
+  },
+  {
+    "at": "2026-11-30T06:40:44.562Z",
+    "type": "recorder_stage",
+    "stage": "watch"
+  },
+  {
+    "at": "2026-11-30T06:40:44.868Z",
+    "type": "chapter",
+    "title": "Approved execution",
+    "text": "A local maintenance ticket now exists for the approved content hash. No email, external ticket API, or equipment control was used."
+  },
+  {
+    "at": "2026-11-30T06:40:54.968Z",
+    "type": "chapter",
+    "title": "Durability test / actual process restart",
+    "text": "The demo service will stop and restart against the same host-persistent SQLite database."
+  },
+  {
+    "at": "2026-11-30T06:41:01.020Z",
+    "type": "app_stopped",
+    "pid": 12582
+  },
+  {
+    "at": "2026-11-30T06:41:01.031Z",
+    "type": "app_started",
+    "pid": 12678,
+    "database": "demo.sqlite3"
+  },
+  {
+    "at": "2026-11-30T06:41:02.456Z",
+    "type": "restart_verified",
+    "incident_id": "INC-25694BFEAF",
+    "ticket_id": "TKT-D9B84A29"
+  },
+  {
+    "at": "2026-11-30T06:41:02.457Z",
+    "type": "chapter",
+    "title": "Persistence verified",
+    "text": "The earlier incident, ticket identifier, and approved proposal hash survived a real web-process restart and a fresh page session."
+  },
+  {
+    "at": "2026-11-30T06:41:14.461Z",
+    "type": "chapter",
+    "title": "Fresh-session investigation",
+    "text": "A new incident will consult the stored history. A previous ticket does not prove that a repair occurred."
+  },
+  {
+    "at": "2026-11-30T06:42:19.261Z",
+    "type": "chapter",
+    "title": "Advanced feature 2 / cross-session memory",
+    "text": "The new investigation read the previous equipment record from durable storage. Actual incident IDs and their recorded statuses are attached by the application."
+  },
+  {
+    "at": "2026-11-30T06:42:44.482Z",
+    "type": "chapter",
+    "title": "Memory evidence",
+    "text": "The memory_read observation contains the earlier case. The record came from SQLite after restart, rather than an earlier message in this new agent run."
+  },
+  {
+    "at": "2026-11-30T06:43:04.536Z",
+    "type": "chapter",
+    "title": "Scope and limitations",
+    "text": "Three advanced features are demonstrated. This is a single-operator fictional-lab prototype; the corpus is small and semantic support still needs review."
+  },
+  {
+    "at": "2026-11-30T06:43:24.542Z",
+    "type": "workflow_verified",
+    "first_incident": "INC-25694BFEAF",
+    "second_incident": "INC-C2F1DE7C2C",
+    "ticket_id": "TKT-D9B84A29"
+  },
+  {
+    "at": "2026-11-30T06:43:43.332Z",
+    "type": "app_stopped",
+    "pid": 12678
+  }
+]

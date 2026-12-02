@@ -1,0 +1,284 @@
+{
+  "id": "INC-DD1C366D1F",
+  "asset": "CEN-003",
+  "description": "The CF-8 has a network connection error NET-99. No other information is available.",
+  "status": "needs_information",
+  "created": "2026-11-29T23:50:56.165726+00:00",
+  "updated": "2026-11-29T23:51:19.408698+00:00",
+  "result": {
+    "summary": "Is there a specific manual section or troubleshooting guide related to network errors or error code NET-99 for the CF-8 centrifuge?",
+    "findings": [],
+    "sources": [
+      {
+        "source_id": "cf8:1",
+        "file": "cf8.md",
+        "model": "CF-8",
+        "title": "Vibration during acceleration",
+        "text": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff. Record the displayed error code and the last completed run identifier. Do not open the lid while the rotor is moving. Error B04 requires consulting the Load balance B04 section before proposing a cause.",
+        "sha256": "066110a86f7617945ef883ec4f5d4c8abbd0b5443bd78bada350f34bf9336fd4",
+        "excerpts": [
+          {
+            "excerpt_id": "cf8:1:s1",
+            "quote": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff."
+          },
+          {
+            "excerpt_id": "cf8:1:s2",
+            "quote": "Record the displayed error code and the last completed run identifier."
+          },
+          {
+            "excerpt_id": "cf8:1:s3",
+            "quote": "Do not open the lid while the rotor is moving."
+          },
+          {
+            "excerpt_id": "cf8:1:s4",
+            "quote": "Error B04 requires consulting the Load balance B04 section before proposing a cause."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "cf8:2",
+            "title": "Load balance B04",
+            "diagnostic_codes": [
+              "B04"
+            ]
+          }
+        ],
+        "score": 3.768
+      }
+    ],
+    "status": "insufficient_evidence"
+  },
+  "proposal": null,
+  "proposal_hash": null,
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 3,
+    "searches": 2,
+    "retrieval_policy": "adaptive-top1",
+    "input_tokens": 3536,
+    "output_tokens": 580,
+    "token_counts_complete": true,
+    "latency_seconds": 23.24,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-DD1C366D1F",
+      "created": "2026-11-29T23:50:56.166476+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "CEN-003",
+        "description": "The CF-8 has a network connection error NET-99. No other information is available."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-DD1C366D1F",
+      "created": "2026-11-29T23:50:56.170145+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-DD1C366D1F",
+      "created": "2026-11-29T23:51:00.585905+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "investigate the reported network connection error (NET-99) on the CF-8 centrifuge model to find relevant troubleshooting steps or documentation.",
+          "query": "CF-8 network connection error NET-99"
+        },
+        "usage": {
+          "input_tokens": 728,
+          "output_tokens": 142,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 4.415
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-DD1C366D1F",
+      "created": "2026-11-29T23:51:00.587076+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "CF-8 network connection error NET-99",
+        "results": [
+          {
+            "source_id": "cf8:1",
+            "file": "cf8.md",
+            "model": "CF-8",
+            "title": "Vibration during acceleration",
+            "text": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff. Record the displayed error code and the last completed run identifier. Do not open the lid while the rotor is moving. Error B04 requires consulting the Load balance B04 section before proposing a cause.",
+            "sha256": "066110a86f7617945ef883ec4f5d4c8abbd0b5443bd78bada350f34bf9336fd4",
+            "excerpts": [
+              {
+                "excerpt_id": "cf8:1:s1",
+                "quote": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff."
+              },
+              {
+                "excerpt_id": "cf8:1:s2",
+                "quote": "Record the displayed error code and the last completed run identifier."
+              },
+              {
+                "excerpt_id": "cf8:1:s3",
+                "quote": "Do not open the lid while the rotor is moving."
+              },
+              {
+                "excerpt_id": "cf8:1:s4",
+                "quote": "Error B04 requires consulting the Load balance B04 section before proposing a cause."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "cf8:2",
+                "title": "Load balance B04",
+                "diagnostic_codes": [
+                  "B04"
+                ]
+              }
+            ],
+            "score": 3.157
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-DD1C366D1F",
+      "created": "2026-11-29T23:51:09.404483+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "search",
+          "reason": "the initial search did not yield information regarding the specific network error code NET-99; a targeted search is needed to find documentation or troubleshooting steps for this error on the CF-8.",
+          "query": "CF-8 error code NET-99 network connection"
+        },
+        "usage": {
+          "input_tokens": 1175,
+          "output_tokens": 209,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 8.816
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-DD1C366D1F",
+      "created": "2026-11-29T23:51:09.405864+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "CF-8 error code NET-99 network connection",
+        "results": [
+          {
+            "source_id": "cf8:1",
+            "file": "cf8.md",
+            "model": "CF-8",
+            "title": "Vibration during acceleration",
+            "text": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff. Record the displayed error code and the last completed run identifier. Do not open the lid while the rotor is moving. Error B04 requires consulting the Load balance B04 section before proposing a cause.",
+            "sha256": "066110a86f7617945ef883ec4f5d4c8abbd0b5443bd78bada350f34bf9336fd4",
+            "excerpts": [
+              {
+                "excerpt_id": "cf8:1:s1",
+                "quote": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff."
+              },
+              {
+                "excerpt_id": "cf8:1:s2",
+                "quote": "Record the displayed error code and the last completed run identifier."
+              },
+              {
+                "excerpt_id": "cf8:1:s3",
+                "quote": "Do not open the lid while the rotor is moving."
+              },
+              {
+                "excerpt_id": "cf8:1:s4",
+                "quote": "Error B04 requires consulting the Load balance B04 section before proposing a cause."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "cf8:2",
+                "title": "Load balance B04",
+                "diagnostic_codes": [
+                  "B04"
+                ]
+              }
+            ],
+            "score": 3.768
+          }
+        ],
+        "search_number": 2
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-DD1C366D1F",
+      "created": "2026-11-29T23:51:19.406712+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 3,
+        "decision": {
+          "action": "clarify",
+          "reason": "the specific network error code NET-99 was not found in the available documentation; clarification is needed to determine if this is a known error or what documentation section to search next.",
+          "question": "Is there a specific manual section or troubleshooting guide related to network errors or error code NET-99 for the CF-8 centrifuge?"
+        },
+        "usage": {
+          "input_tokens": 1633,
+          "output_tokens": 229,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.999
+        }
+      }
+    },
+    {
+      "seq": 8,
+      "incident_id": "INC-DD1C366D1F",
+      "created": "2026-11-29T23:51:19.409731+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 3,
+        "searches": 2,
+        "retrieval_policy": "adaptive-top1",
+        "input_tokens": 3536,
+        "output_tokens": 580,
+        "token_counts_complete": true,
+        "latency_seconds": 23.24,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

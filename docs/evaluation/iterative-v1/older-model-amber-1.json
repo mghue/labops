@@ -1,0 +1,238 @@
+{
+  "id": "INC-1E8F09962E",
+  "asset": "MIC-021",
+  "description": "The MC-100 disconnects with an amber indicator. Please investigate the correct model.",
+  "status": "pending_approval",
+  "created": "2026-11-29T23:22:59.997070+00:00",
+  "updated": "2026-11-29T23:23:22.527480+00:00",
+  "result": {
+    "summary": "The MC-100 disconnects with an amber indicator because it signals an unsupported capture-mode setting. The recommended action is to record the capture mode and refer configuration review to a technician.",
+    "findings": [
+      {
+        "claim": "An amber indicator during a disconnect on the MC-100 signals an unsupported capture-mode setting.",
+        "source_id": "mc100:1",
+        "excerpt_id": "mc100:1:s1",
+        "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mc100:1",
+        "file": "mc100.md",
+        "model": "MC-100",
+        "title": "Disconnect and amber indicator",
+        "text": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting. Record the capture mode and refer configuration review to a technician. This model does not implement the MC-200 E17 thermal diagnostic. Do not apply MC-200 procedures to the MC-100.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7",
+        "excerpts": [
+          {
+            "excerpt_id": "mc100:1:s1",
+            "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting."
+          },
+          {
+            "excerpt_id": "mc100:1:s2",
+            "quote": "Record the capture mode and refer configuration review to a technician."
+          },
+          {
+            "excerpt_id": "mc100:1:s3",
+            "quote": "This model does not implement the MC-200 E17 thermal diagnostic."
+          },
+          {
+            "excerpt_id": "mc100:1:s4",
+            "quote": "Do not apply MC-200 procedures to the MC-100."
+          }
+        ],
+        "references": [],
+        "score": 6.384
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true
+  },
+  "proposal": {
+    "asset": "MIC-021",
+    "model": "MC-100",
+    "title": "Investigate MC-100 incident \u00b7 MIC-021",
+    "description": "The MC-100 disconnects with an amber indicator because it signals an unsupported capture-mode setting. The recommended action is to record the capture mode and refer configuration review to a technician.",
+    "recommendations": [
+      "An amber indicator during a disconnect on the MC-100 signals an unsupported capture-mode setting."
+    ],
+    "citations": [
+      {
+        "source_id": "mc100:1",
+        "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      }
+    ]
+  },
+  "proposal_hash": "63abadde604c21337c688279399c251d0b6ba3f6664538bc54c57e951f34a2b2",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "input_tokens": 1720,
+    "output_tokens": 682,
+    "token_counts_complete": true,
+    "latency_seconds": 22.539,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-1E8F09962E",
+      "created": "2026-11-29T23:22:59.998057+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-021",
+        "description": "The MC-100 disconnects with an amber indicator. Please investigate the correct model."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-1E8F09962E",
+      "created": "2026-11-29T23:23:00.000952+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-1E8F09962E",
+      "created": "2026-11-29T23:23:07.239090+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "investigate the reported symptom (disconnection with an amber indicator) for the specific asset model (MC-100) to find relevant troubleshooting steps or documentation.",
+          "query": "MC-100 disconnects amber indicator troubleshooting"
+        },
+        "usage": {
+          "input_tokens": 641,
+          "output_tokens": 229,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 7.243
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-1E8F09962E",
+      "created": "2026-11-29T23:23:07.240026+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-100 disconnects amber indicator troubleshooting",
+        "results": [
+          {
+            "source_id": "mc100:1",
+            "file": "mc100.md",
+            "model": "MC-100",
+            "title": "Disconnect and amber indicator",
+            "text": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting. Record the capture mode and refer configuration review to a technician. This model does not implement the MC-200 E17 thermal diagnostic. Do not apply MC-200 procedures to the MC-100.",
+            "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7",
+            "excerpts": [
+              {
+                "excerpt_id": "mc100:1:s1",
+                "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting."
+              },
+              {
+                "excerpt_id": "mc100:1:s2",
+                "quote": "Record the capture mode and refer configuration review to a technician."
+              },
+              {
+                "excerpt_id": "mc100:1:s3",
+                "quote": "This model does not implement the MC-200 E17 thermal diagnostic."
+              },
+              {
+                "excerpt_id": "mc100:1:s4",
+                "quote": "Do not apply MC-200 procedures to the MC-100."
+              }
+            ],
+            "references": [],
+            "score": 6.384
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-1E8F09962E",
+      "created": "2026-11-29T23:23:22.524654+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "The search provided direct documentation explaining the symptom (amber indicator during disconnect) and the required action.",
+          "summary": "The MC-100 disconnects with an amber indicator because it signals an unsupported capture-mode setting. The recommended action is to record the capture mode and refer configuration review to a technician.",
+          "findings": [
+            {
+              "claim": "An amber indicator during a disconnect on the MC-100 signals an unsupported capture-mode setting.",
+              "source_id": "mc100:1",
+              "excerpt_id": "mc100:1:s1"
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1079,
+          "output_tokens": 453,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 15.289
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-1E8F09962E",
+      "created": "2026-11-29T23:23:22.526844+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "63abadde604c21337c688279399c251d0b6ba3f6664538bc54c57e951f34a2b2",
+        "findings": 1
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-1E8F09962E",
+      "created": "2026-11-29T23:23:22.528160+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "input_tokens": 1720,
+        "output_tokens": 682,
+        "token_counts_complete": true,
+        "latency_seconds": 22.539,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

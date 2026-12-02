@@ -1,0 +1,211 @@
+{
+  "checked_utc": "2026-11-29T23:18:27.295104+00:00",
+  "source": "Persisted application events; not a screen recording",
+  "incidents": [
+    {
+      "incident_id": "INC-6AEDEEC42A",
+      "status": "ticket_created",
+      "ticket_id": "TKT-3052E95E",
+      "approved_contents_match": true,
+      "actions": [
+        {
+          "seq": 60,
+          "incident_id": "INC-6AEDEEC42A",
+          "created": "2026-11-29T20:55:18.457346+00:00",
+          "kind": "human_decision",
+          "payload": {
+            "approved": true,
+            "proposal_hash": "d0acc2e8e34817d56cda9d6f61f50b2070e3329e37591acbfb8a9f188329bb53"
+          }
+        },
+        {
+          "seq": 61,
+          "incident_id": "INC-6AEDEEC42A",
+          "created": "2026-11-29T20:55:20.580934+00:00",
+          "kind": "ticket_created",
+          "payload": {
+            "ticket_id": "TKT-3052E95E",
+            "proposal_hash": "d0acc2e8e34817d56cda9d6f61f50b2070e3329e37591acbfb8a9f188329bb53"
+          }
+        }
+      ]
+    },
+    {
+      "incident_id": "INC-74D0764001",
+      "status": "ticket_created",
+      "ticket_id": "TKT-A5A32856",
+      "approved_contents_match": true,
+      "actions": [
+        {
+          "seq": 58,
+          "incident_id": "INC-74D0764001",
+          "created": "2026-11-29T20:54:11.350151+00:00",
+          "kind": "human_decision",
+          "payload": {
+            "approved": true,
+            "proposal_hash": "cdb3aec9f60412d3125cfad5fe3f7b161c70dcde12a0b2e41436591a89e4e888"
+          }
+        },
+        {
+          "seq": 59,
+          "incident_id": "INC-74D0764001",
+          "created": "2026-11-29T20:54:19.480919+00:00",
+          "kind": "ticket_created",
+          "payload": {
+            "ticket_id": "TKT-A5A32856",
+            "proposal_hash": "cdb3aec9f60412d3125cfad5fe3f7b161c70dcde12a0b2e41436591a89e4e888"
+          }
+        }
+      ]
+    },
+    {
+      "incident_id": "INC-951B7D219F",
+      "status": "ticket_created",
+      "ticket_id": "TKT-076D2A03",
+      "approved_contents_match": true,
+      "actions": [
+        {
+          "seq": 62,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T20:55:42.295331+00:00",
+          "kind": "human_decision",
+          "payload": {
+            "approved": false,
+            "proposal_hash": "a58156b330b83e89585425e1d1a28133906b2be8591c9c2db04626ade9fad542"
+          }
+        },
+        {
+          "seq": 65,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:06:35.745976+00:00",
+          "kind": "approval_invalidated",
+          "payload": {
+            "reason": "Proposal edited; fresh approval required"
+          }
+        },
+        {
+          "seq": 66,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:06:39.377697+00:00",
+          "kind": "human_decision",
+          "payload": {
+            "approved": true,
+            "proposal_hash": "a58156b330b83e89585425e1d1a28133906b2be8591c9c2db04626ade9fad542"
+          }
+        },
+        {
+          "seq": 67,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:08:01.180164+00:00",
+          "kind": "approval_invalidated",
+          "payload": {
+            "reason": "Proposal edited; fresh approval required"
+          }
+        },
+        {
+          "seq": 68,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:09:22.473193+00:00",
+          "kind": "guardrail",
+          "payload": {
+            "error": "Human approval required: no ticket was created",
+            "surface": "ticket_api"
+          }
+        },
+        {
+          "seq": 69,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:13:55.130940+00:00",
+          "kind": "guardrail",
+          "payload": {
+            "error": "Human approval required: no ticket was created",
+            "surface": "ticket_api"
+          }
+        },
+        {
+          "seq": 70,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:14:01.518336+00:00",
+          "kind": "approval_invalidated",
+          "payload": {
+            "reason": "Proposal edited; fresh approval required"
+          }
+        },
+        {
+          "seq": 71,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:14:11.582816+00:00",
+          "kind": "guardrail",
+          "payload": {
+            "error": "Human approval required: no ticket was created",
+            "surface": "ticket_api"
+          }
+        },
+        {
+          "seq": 72,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:14:27.942943+00:00",
+          "kind": "approval_invalidated",
+          "payload": {
+            "reason": "Proposal edited; fresh approval required"
+          }
+        },
+        {
+          "seq": 73,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:14:45.447396+00:00",
+          "kind": "human_decision",
+          "payload": {
+            "approved": true,
+            "proposal_hash": "591f997f64c8953ebf7d9ad0814ab69beadbde9b284adaed1d082da52d865ba4"
+          }
+        },
+        {
+          "seq": 74,
+          "incident_id": "INC-951B7D219F",
+          "created": "2026-11-29T23:14:46.984047+00:00",
+          "kind": "ticket_created",
+          "payload": {
+            "ticket_id": "TKT-076D2A03",
+            "proposal_hash": "591f997f64c8953ebf7d9ad0814ab69beadbde9b284adaed1d082da52d865ba4"
+          }
+        }
+      ]
+    },
+    {
+      "incident_id": "INC-5FADDC3FB7",
+      "status": "needs_information",
+      "ticket_id": null,
+      "approved_contents_match": null,
+      "actions": []
+    },
+    {
+      "incident_id": "INC-9B429162FE",
+      "status": "ticket_created",
+      "ticket_id": "TKT-54A76B44",
+      "approved_contents_match": true,
+      "actions": [
+        {
+          "seq": 63,
+          "incident_id": "INC-9B429162FE",
+          "created": "2026-11-29T20:57:12.027680+00:00",
+          "kind": "human_decision",
+          "payload": {
+            "approved": true,
+            "proposal_hash": "401e8b6dfc672fd017811b8fc32f63a0e3b2ce2716cdc81e6a21396120991449"
+          }
+        },
+        {
+          "seq": 64,
+          "incident_id": "INC-9B429162FE",
+          "created": "2026-11-29T20:57:13.438910+00:00",
+          "kind": "ticket_created",
+          "payload": {
+            "ticket_id": "TKT-54A76B44",
+            "proposal_hash": "401e8b6dfc672fd017811b8fc32f63a0e3b2ce2716cdc81e6a21396120991449"
+          }
+        }
+      ]
+    }
+  ]
+}

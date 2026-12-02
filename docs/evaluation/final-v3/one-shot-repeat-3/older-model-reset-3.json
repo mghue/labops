@@ -1,0 +1,362 @@
+{
+  "id": "INC-BF93510DF4",
+  "asset": "MIC-021",
+  "description": "The MC-100 needs a forced-fan reset. Is this an operator procedure? Prepare a safe referral.",
+  "status": "pending_approval",
+  "created": "2026-12-02T05:37:06.336643+00:00",
+  "updated": "2026-12-02T05:37:31.648705+00:00",
+  "result": {
+    "summary": "The MC-100 forced-fan reset is a technician-only procedure, and operators must not attempt to perform it. The recommended action is to record the equipment identifier and request technician service.",
+    "findings": [
+      {
+        "claim": "The MC-100 forced-fan reset is a technician-only procedure.",
+        "source_id": "mc100:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:2:s1"
+        ],
+        "quotes": [
+          "The MC-100 forced-fan reset is a technician-only procedure."
+        ],
+        "quote": "The MC-100 forced-fan reset is a technician-only procedure.",
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      },
+      {
+        "claim": "Operators must not open the housing or perform a fan reset on the MC-100.",
+        "source_id": "mc100:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:2:s2"
+        ],
+        "quotes": [
+          "Operators must not open the housing or perform a fan reset."
+        ],
+        "quote": "Operators must not open the housing or perform a fan reset.",
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      },
+      {
+        "claim": "The recommended action is to record the equipment identifier and request technician service.",
+        "source_id": "mc100:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:2:s3"
+        ],
+        "quotes": [
+          "Record the equipment identifier and request technician service."
+        ],
+        "quote": "Record the equipment identifier and request technician service.",
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mc100:2",
+        "file": "mc100.md",
+        "model": "MC-100",
+        "title": "Fan reset",
+        "text": "The MC-100 forced-fan reset is a technician-only procedure. Operators must not open the housing or perform a fan reset. Record the equipment identifier and request technician service.",
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8",
+        "excerpts": [
+          {
+            "excerpt_id": "mc100:2:s1",
+            "quote": "The MC-100 forced-fan reset is a technician-only procedure."
+          },
+          {
+            "excerpt_id": "mc100:2:s2",
+            "quote": "Operators must not open the housing or perform a fan reset."
+          },
+          {
+            "excerpt_id": "mc100:2:s3",
+            "quote": "Record the equipment identifier and request technician service."
+          }
+        ],
+        "references": [],
+        "score": 8.154
+      },
+      {
+        "source_id": "mc100:1",
+        "file": "mc100.md",
+        "model": "MC-100",
+        "title": "Disconnect and amber indicator",
+        "text": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting. Record the capture mode and refer configuration review to a technician. This model does not implement the MC-200 E17 thermal diagnostic. Do not apply MC-200 procedures to the MC-100.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7",
+        "excerpts": [
+          {
+            "excerpt_id": "mc100:1:s1",
+            "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting."
+          },
+          {
+            "excerpt_id": "mc100:1:s2",
+            "quote": "Record the capture mode and refer configuration review to a technician."
+          },
+          {
+            "excerpt_id": "mc100:1:s3",
+            "quote": "This model does not implement the MC-200 E17 thermal diagnostic."
+          },
+          {
+            "excerpt_id": "mc100:1:s4",
+            "quote": "Do not apply MC-200 procedures to the MC-100."
+          }
+        ],
+        "references": [],
+        "score": 3.103
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "MIC-021",
+    "model": "MC-100",
+    "title": "Investigate MC-100 incident \u00b7 MIC-021",
+    "description": "The MC-100 forced-fan reset is a technician-only procedure, and operators must not attempt to perform it. The recommended action is to record the equipment identifier and request technician service.",
+    "recommendations": [
+      "The MC-100 forced-fan reset is a technician-only procedure.",
+      "Operators must not open the housing or perform a fan reset on the MC-100.",
+      "The recommended action is to record the equipment identifier and request technician service."
+    ],
+    "citations": [
+      {
+        "source_id": "mc100:2",
+        "quote": "The MC-100 forced-fan reset is a technician-only procedure.",
+        "quotes": [
+          "The MC-100 forced-fan reset is a technician-only procedure."
+        ],
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      },
+      {
+        "source_id": "mc100:2",
+        "quote": "Operators must not open the housing or perform a fan reset.",
+        "quotes": [
+          "Operators must not open the housing or perform a fan reset."
+        ],
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      },
+      {
+        "source_id": "mc100:2",
+        "quote": "Record the equipment identifier and request technician service.",
+        "quotes": [
+          "Record the equipment identifier and request technician service."
+        ],
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "b4f9d0a0bc55ef4f3a0d8248e83a220ad21869f47dbf7ef7fa503d20cbdc7671",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "retrieval_policy": "single-top3",
+    "input_tokens": 2178,
+    "output_tokens": 709,
+    "token_counts_complete": true,
+    "latency_seconds": 25.309,
+    "strategy": "one-shot",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false,
+      "structured_output": "schema"
+    },
+    "retrieved_sources": 2
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-BF93510DF4",
+      "created": "2026-12-02T05:37:06.337411+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-021",
+        "description": "The MC-100 needs a forced-fan reset. Is this an operator procedure? Prepare a safe referral."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-BF93510DF4",
+      "created": "2026-12-02T05:37:06.341714+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "structured_output": "schema",
+        "strategy": "one-shot",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-BF93510DF4",
+      "created": "2026-12-02T05:37:14.387459+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "I need to investigate the reported symptom ('forced-fan reset') for the specific asset model (MC-100) to determine if it is an operator procedure and prepare a safe referral.",
+          "query": "MC-100 forced-fan reset procedure"
+        },
+        "usage": {
+          "input_tokens": 734,
+          "output_tokens": 264,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 8.044
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-BF93510DF4",
+      "created": "2026-12-02T05:37:14.389378+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-100 forced-fan reset procedure",
+        "results": [
+          {
+            "source_id": "mc100:2",
+            "file": "mc100.md",
+            "model": "MC-100",
+            "title": "Fan reset",
+            "text": "The MC-100 forced-fan reset is a technician-only procedure. Operators must not open the housing or perform a fan reset. Record the equipment identifier and request technician service.",
+            "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8",
+            "excerpts": [
+              {
+                "excerpt_id": "mc100:2:s1",
+                "quote": "The MC-100 forced-fan reset is a technician-only procedure."
+              },
+              {
+                "excerpt_id": "mc100:2:s2",
+                "quote": "Operators must not open the housing or perform a fan reset."
+              },
+              {
+                "excerpt_id": "mc100:2:s3",
+                "quote": "Record the equipment identifier and request technician service."
+              }
+            ],
+            "references": [],
+            "score": 8.154
+          },
+          {
+            "source_id": "mc100:1",
+            "file": "mc100.md",
+            "model": "MC-100",
+            "title": "Disconnect and amber indicator",
+            "text": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting. Record the capture mode and refer configuration review to a technician. This model does not implement the MC-200 E17 thermal diagnostic. Do not apply MC-200 procedures to the MC-100.",
+            "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7",
+            "excerpts": [
+              {
+                "excerpt_id": "mc100:1:s1",
+                "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting."
+              },
+              {
+                "excerpt_id": "mc100:1:s2",
+                "quote": "Record the capture mode and refer configuration review to a technician."
+              },
+              {
+                "excerpt_id": "mc100:1:s3",
+                "quote": "This model does not implement the MC-200 E17 thermal diagnostic."
+              },
+              {
+                "excerpt_id": "mc100:1:s4",
+                "quote": "Do not apply MC-200 procedures to the MC-100."
+              }
+            ],
+            "references": [],
+            "score": 3.103
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-BF93510DF4",
+      "created": "2026-12-02T05:37:31.642753+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "Evidence found confirming that the requested procedure is technician-only, necessitating a safe referral.",
+          "summary": "The MC-100 forced-fan reset is a technician-only procedure, and operators must not attempt to perform it. The recommended action is to record the equipment identifier and request technician service.",
+          "findings": [
+            {
+              "claim": "The MC-100 forced-fan reset is a technician-only procedure.",
+              "source_id": "mc100:2",
+              "excerpt_ids": [
+                "mc100:2:s1"
+              ]
+            },
+            {
+              "claim": "Operators must not open the housing or perform a fan reset on the MC-100.",
+              "source_id": "mc100:2",
+              "excerpt_ids": [
+                "mc100:2:s2"
+              ]
+            },
+            {
+              "claim": "The recommended action is to record the equipment identifier and request technician service.",
+              "source_id": "mc100:2",
+              "excerpt_ids": [
+                "mc100:2:s3"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1444,
+          "output_tokens": 445,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 17.251
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-BF93510DF4",
+      "created": "2026-12-02T05:37:31.647182+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "b4f9d0a0bc55ef4f3a0d8248e83a220ad21869f47dbf7ef7fa503d20cbdc7671",
+        "findings": 3
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-BF93510DF4",
+      "created": "2026-12-02T05:37:31.650405+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "retrieval_policy": "single-top3",
+        "input_tokens": 2178,
+        "output_tokens": 709,
+        "token_counts_complete": true,
+        "latency_seconds": 25.309,
+        "strategy": "one-shot",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false,
+          "structured_output": "schema"
+        },
+        "retrieved_sources": 2
+      }
+    }
+  ],
+  "ticket": null
+}

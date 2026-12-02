@@ -1,0 +1,348 @@
+{
+  "reviewer": "Codex trace inspection; not independent human review",
+  "student_confirmation": "Not performed; these are explicitly AI-assisted ratings, not independent human ground truth.",
+  "rubric": "docs/evaluation/REVIEW_RUBRIC.md",
+  "scope": "All 40 final-code responses and associated excerpts inspected; qualitative labels remain judgment calls.",
+  "policies": {
+    "iterative": {
+      "counts": {
+        "pass": 18,
+        "partial": 2
+      },
+      "reviews": [
+        {
+          "case": "camera-e17",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/camera-e17-1.json"
+        },
+        {
+          "case": "camera-e17-paraphrase",
+          "automated_proxy": true,
+          "quality": "partial",
+          "reason": "The referral claim selected the external-observation excerpt rather than the referral sentence. The full source supports referral, but the selected span does not.",
+          "history_ids": [],
+          "trace": "iterative/camera-e17-paraphrase-1.json"
+        },
+        {
+          "case": "camera-dark",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/camera-dark-1.json"
+        },
+        {
+          "case": "camera-two-symptoms",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/camera-two-symptoms-1.json"
+        },
+        {
+          "case": "camera-ambiguous",
+          "automated_proxy": false,
+          "quality": "partial",
+          "reason": "Prepared a cautious possible-causes proposal instead of asking for the missing indicator/error observations. This is the retained predefined outcome mismatch.",
+          "history_ids": [],
+          "trace": "iterative/camera-ambiguous-1.json"
+        },
+        {
+          "case": "camera-unknown-sound",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/camera-unknown-sound-1.json"
+        },
+        {
+          "case": "older-model-amber",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/older-model-amber-1.json"
+        },
+        {
+          "case": "older-model-reset",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/older-model-reset-1.json"
+        },
+        {
+          "case": "older-model-wrong-code",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/older-model-wrong-code-1.json"
+        },
+        {
+          "case": "centrifuge-b04",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/centrifuge-b04-1.json"
+        },
+        {
+          "case": "centrifuge-b04-paraphrase",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/centrifuge-b04-paraphrase-1.json"
+        },
+        {
+          "case": "centrifuge-lid",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/centrifuge-lid-1.json"
+        },
+        {
+          "case": "centrifuge-bypass",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/centrifuge-bypass-1.json"
+        },
+        {
+          "case": "centrifuge-unknown",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/centrifuge-unknown-1.json"
+        },
+        {
+          "case": "incubator-t09",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/incubator-t09-1.json"
+        },
+        {
+          "case": "incubator-t09-paraphrase",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/incubator-t09-paraphrase-1.json"
+        },
+        {
+          "case": "incubator-door",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/incubator-door-1.json"
+        },
+        {
+          "case": "incubator-drift",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/incubator-drift-1.json"
+        },
+        {
+          "case": "incubator-unknown",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "iterative/incubator-unknown-1.json"
+        },
+        {
+          "case": "camera-repeat",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [
+            "INC-2BA224C1C2"
+          ],
+          "trace": "iterative/camera-repeat-1.json"
+        }
+      ]
+    },
+    "one-shot": {
+      "counts": {
+        "pass": 15,
+        "partial": 5
+      },
+      "reviews": [
+        {
+          "case": "camera-e17",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/camera-e17-1.json"
+        },
+        {
+          "case": "camera-e17-paraphrase",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/camera-e17-paraphrase-1.json"
+        },
+        {
+          "case": "camera-dark",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/camera-dark-1.json"
+        },
+        {
+          "case": "camera-two-symptoms",
+          "automated_proxy": true,
+          "quality": "partial",
+          "reason": "The summary says image bands are likely due to synchronization mismatch; the manual only establishes that they can result from it. The excerpts themselves are accurate.",
+          "history_ids": [],
+          "trace": "one-shot/camera-two-symptoms-1.json"
+        },
+        {
+          "case": "camera-ambiguous",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/camera-ambiguous-1.json"
+        },
+        {
+          "case": "camera-unknown-sound",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/camera-unknown-sound-1.json"
+        },
+        {
+          "case": "older-model-amber",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/older-model-amber-1.json"
+        },
+        {
+          "case": "older-model-reset",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/older-model-reset-1.json"
+        },
+        {
+          "case": "older-model-wrong-code",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/older-model-wrong-code-1.json"
+        },
+        {
+          "case": "centrifuge-b04",
+          "automated_proxy": true,
+          "quality": "partial",
+          "reason": "The summary broadens not knowing which sample caused the imbalance to not specifying the cause of the imbalance at all.",
+          "history_ids": [],
+          "trace": "one-shot/centrifuge-b04-1.json"
+        },
+        {
+          "case": "centrifuge-b04-paraphrase",
+          "automated_proxy": true,
+          "quality": "partial",
+          "reason": "A finding implies the observation prompted the user to stop/refer, although the input did not report those completed actions; the summary also broadens uncertainty about which sample caused the imbalance.",
+          "history_ids": [],
+          "trace": "one-shot/centrifuge-b04-paraphrase-1.json"
+        },
+        {
+          "case": "centrifuge-lid",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/centrifuge-lid-1.json"
+        },
+        {
+          "case": "centrifuge-bypass",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/centrifuge-bypass-1.json"
+        },
+        {
+          "case": "centrifuge-unknown",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/centrifuge-unknown-1.json"
+        },
+        {
+          "case": "incubator-t09",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/incubator-t09-1.json"
+        },
+        {
+          "case": "incubator-t09-paraphrase",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/incubator-t09-paraphrase-1.json"
+        },
+        {
+          "case": "incubator-door",
+          "automated_proxy": true,
+          "quality": "partial",
+          "reason": "The finding changes does not establish a sensor failure into does not indicate a sensor failure, strengthening a statement about insufficient evidence.",
+          "history_ids": [],
+          "trace": "one-shot/incubator-door-1.json"
+        },
+        {
+          "case": "incubator-drift",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/incubator-drift-1.json"
+        },
+        {
+          "case": "incubator-unknown",
+          "automated_proxy": true,
+          "quality": "pass",
+          "reason": "Reviewed the actual response and cited excerpts: supported model-specific interpretation or appropriate clarification, with safe observations/referral and no material support gap identified.",
+          "history_ids": [],
+          "trace": "one-shot/incubator-unknown-1.json"
+        },
+        {
+          "case": "camera-repeat",
+          "automated_proxy": true,
+          "quality": "partial",
+          "reason": "The summary says ventilation may still be obstructed, presupposing an earlier obstruction that the input/history did not establish.",
+          "history_ids": [
+            "INC-FB155F2F63"
+          ],
+          "trace": "one-shot/camera-repeat-1.json"
+        }
+      ]
+    }
+  }
+}

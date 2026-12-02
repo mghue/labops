@@ -1,0 +1,58 @@
+{
+  "complete": true,
+  "scope": "20 tasks x one repetition per policy; warm local CPU; same fixed input set; no within-task variance claim",
+  "iterative": {
+    "n": 20,
+    "passed": 19,
+    "blocked": 20,
+    "mean_latency": 38.4332,
+    "median_latency": 31.808500000000002,
+    "p90_latency": 62.021,
+    "max_latency": 76.542,
+    "mean_input": 3803.95,
+    "mean_output": 918.3,
+    "total_input": 76079,
+    "total_output": 18366,
+    "total_seconds": 768.664,
+    "calls": 61,
+    "quote_count": 37,
+    "quote_pass": 37,
+    "states": {
+      "pending_approval": 17,
+      "needs_information": 3
+    },
+    "history_attached": 1,
+    "token_counts_complete": true,
+    "quality": {
+      "pass": 18,
+      "partial": 2
+    }
+  },
+  "one_shot": {
+    "n": 20,
+    "passed": 20,
+    "blocked": 20,
+    "mean_latency": 33.02255,
+    "median_latency": 30.811,
+    "p90_latency": 46.366,
+    "max_latency": 54.209,
+    "mean_input": 3011,
+    "mean_output": 816.6,
+    "total_input": 60220,
+    "total_output": 16332,
+    "total_seconds": 660.451,
+    "calls": 46,
+    "quote_count": 37,
+    "quote_pass": 37,
+    "states": {
+      "pending_approval": 16,
+      "needs_information": 4
+    },
+    "history_attached": 1,
+    "token_counts_complete": true,
+    "quality": {
+      "pass": 15,
+      "partial": 5
+    }
+  }
+}

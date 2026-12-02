@@ -1,0 +1,32 @@
+{
+  "checked_utc": "2026-11-29T04:44:42.375597+00:00",
+  "procedure": "Stopped the Python web process and started a fresh process against the same SQLite database; opened a fresh HTTP cookie session and fetched previous incident records.",
+  "checks": [
+    {
+      "incident_id": "INC-5FADDC3FB7",
+      "status_preserved": true,
+      "proposal_hash_preserved": true,
+      "event_count": 17
+    },
+    {
+      "incident_id": "INC-951B7D219F",
+      "status_preserved": true,
+      "proposal_hash_preserved": true,
+      "event_count": 9
+    },
+    {
+      "incident_id": "INC-9B429162FE",
+      "status_preserved": true,
+      "proposal_hash_preserved": true,
+      "event_count": 7
+    },
+    {
+      "incident_id": "INC-74D0764001",
+      "status_preserved": true,
+      "proposal_hash_preserved": true,
+      "event_count": 13
+    }
+  ],
+  "all_checks_pass": true,
+  "limits": "Proves completed records/proposals survive web-process restart. Does not demonstrate model-directed recall or Docker volume recreation."
+}

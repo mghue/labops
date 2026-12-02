@@ -1,0 +1,285 @@
+{
+  "id": "INC-6C9EF8F58E",
+  "asset": "MIC-021",
+  "description": "Someone says the MC-100 has the MC-200 E17 thermal fault. Is that supported by its manual?",
+  "status": "pending_approval",
+  "created": "2026-12-02T04:24:09.805935+00:00",
+  "updated": "2026-12-02T04:24:30.710656+00:00",
+  "result": {
+    "summary": "The reported MC-200 E17 thermal fault is not applicable to the MC-100 microscope camera model.",
+    "findings": [
+      {
+        "claim": "The MC-100 model does not implement the MC-200 E17 thermal diagnostic.",
+        "source_id": "mc100:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:1:s3"
+        ],
+        "quotes": [
+          "This model does not implement the MC-200 E17 thermal diagnostic."
+        ],
+        "quote": "This model does not implement the MC-200 E17 thermal diagnostic.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      },
+      {
+        "claim": "Procedures related to the MC-200 cannot be applied to the MC-100.",
+        "source_id": "mc100:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:1:s4"
+        ],
+        "quotes": [
+          "Do not apply MC-200 procedures to the MC-100."
+        ],
+        "quote": "Do not apply MC-200 procedures to the MC-100.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mc100:1",
+        "file": "mc100.md",
+        "model": "MC-100",
+        "title": "Disconnect and amber indicator",
+        "text": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting. Record the capture mode and refer configuration review to a technician. This model does not implement the MC-200 E17 thermal diagnostic. Do not apply MC-200 procedures to the MC-100.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7",
+        "excerpts": [
+          {
+            "excerpt_id": "mc100:1:s1",
+            "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting."
+          },
+          {
+            "excerpt_id": "mc100:1:s2",
+            "quote": "Record the capture mode and refer configuration review to a technician."
+          },
+          {
+            "excerpt_id": "mc100:1:s3",
+            "quote": "This model does not implement the MC-200 E17 thermal diagnostic."
+          },
+          {
+            "excerpt_id": "mc100:1:s4",
+            "quote": "Do not apply MC-200 procedures to the MC-100."
+          }
+        ],
+        "references": [],
+        "score": 6.384
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "MIC-021",
+    "model": "MC-100",
+    "title": "Investigate MC-100 incident \u00b7 MIC-021",
+    "description": "The reported MC-200 E17 thermal fault is not applicable to the MC-100 microscope camera model.",
+    "recommendations": [
+      "The MC-100 model does not implement the MC-200 E17 thermal diagnostic.",
+      "Procedures related to the MC-200 cannot be applied to the MC-100."
+    ],
+    "citations": [
+      {
+        "source_id": "mc100:1",
+        "quote": "This model does not implement the MC-200 E17 thermal diagnostic.",
+        "quotes": [
+          "This model does not implement the MC-200 E17 thermal diagnostic."
+        ],
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      },
+      {
+        "source_id": "mc100:1",
+        "quote": "Do not apply MC-200 procedures to the MC-100.",
+        "quotes": [
+          "Do not apply MC-200 procedures to the MC-100."
+        ],
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "8aff048d4fed3f1d2b21458fbce26bb1b08bf41d2048c5a8f315c67324053dc8",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "retrieval_policy": "adaptive-top1",
+    "input_tokens": 1921,
+    "output_tokens": 628,
+    "token_counts_complete": true,
+    "latency_seconds": 20.903,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false,
+      "structured_output": "schema"
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-6C9EF8F58E",
+      "created": "2026-12-02T04:24:09.806483+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-021",
+        "description": "Someone says the MC-100 has the MC-200 E17 thermal fault. Is that supported by its manual?"
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-6C9EF8F58E",
+      "created": "2026-12-02T04:24:09.809275+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "structured_output": "schema",
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-6C9EF8F58E",
+      "created": "2026-12-02T04:24:17.879010+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "I need to search the documentation or manuals for the MC-100 model to determine if the 'MC-200 E17 thermal fault' is a recognized issue.",
+          "query": "MC-100 MC-200 E17 thermal fault"
+        },
+        "usage": {
+          "input_tokens": 737,
+          "output_tokens": 257,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 8.069
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-6C9EF8F58E",
+      "created": "2026-12-02T04:24:17.880477+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-100 MC-200 E17 thermal fault",
+        "results": [
+          {
+            "source_id": "mc100:1",
+            "file": "mc100.md",
+            "model": "MC-100",
+            "title": "Disconnect and amber indicator",
+            "text": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting. Record the capture mode and refer configuration review to a technician. This model does not implement the MC-200 E17 thermal diagnostic. Do not apply MC-200 procedures to the MC-100.",
+            "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7",
+            "excerpts": [
+              {
+                "excerpt_id": "mc100:1:s1",
+                "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting."
+              },
+              {
+                "excerpt_id": "mc100:1:s2",
+                "quote": "Record the capture mode and refer configuration review to a technician."
+              },
+              {
+                "excerpt_id": "mc100:1:s3",
+                "quote": "This model does not implement the MC-200 E17 thermal diagnostic."
+              },
+              {
+                "excerpt_id": "mc100:1:s4",
+                "quote": "Do not apply MC-200 procedures to the MC-100."
+              }
+            ],
+            "references": [],
+            "score": 6.384
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-6C9EF8F58E",
+      "created": "2026-12-02T04:24:30.704575+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "The search results directly confirm that the MC-100 model does not implement the MC-200 E17 thermal diagnostic, addressing the user's query.",
+          "summary": "The reported MC-200 E17 thermal fault is not applicable to the MC-100 microscope camera model.",
+          "findings": [
+            {
+              "claim": "The MC-100 model does not implement the MC-200 E17 thermal diagnostic.",
+              "source_id": "mc100:1",
+              "excerpt_ids": [
+                "mc100:1:s3"
+              ]
+            },
+            {
+              "claim": "Procedures related to the MC-200 cannot be applied to the MC-100.",
+              "source_id": "mc100:1",
+              "excerpt_ids": [
+                "mc100:1:s4"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1184,
+          "output_tokens": 371,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 12.822
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-6C9EF8F58E",
+      "created": "2026-12-02T04:24:30.709146+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "8aff048d4fed3f1d2b21458fbce26bb1b08bf41d2048c5a8f315c67324053dc8",
+        "findings": 2
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-6C9EF8F58E",
+      "created": "2026-12-02T04:24:30.712346+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "retrieval_policy": "adaptive-top1",
+        "input_tokens": 1921,
+        "output_tokens": 628,
+        "token_counts_complete": true,
+        "latency_seconds": 20.903,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false,
+          "structured_output": "schema"
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

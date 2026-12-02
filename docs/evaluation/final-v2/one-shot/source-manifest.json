@@ -1,0 +1,14 @@
+{
+  "labops/__init__.py": "cf65bbe272d402cf0a0900dc6c617ef47af2fdceb629bd8dc314fdb86ba2332c",
+  "labops/agent.py": "a63a8cc6fa6b16e3b6598006c7babfe5d2856b77f53dbcd2a10d896628dc4b7c",
+  "labops/model.py": "2a53d396a8b07cf330bd44e740a12ec9347df3478c97f8fb25e5cdaaccbf7dd2",
+  "labops/retrieval.py": "d3671e26f5879cae02b37d298ccf775a490dab992bb5ab757b4b57aabf174251",
+  "labops/server.py": "27e1ff6b36c070f14da1042e80e40cb54e4ee27a4277fd7035f379d5eb14c0c0",
+  "labops/store.py": "bd5a22daab8bb69b86553c022a8b4b6b9195620ea4087890c1bea7b3e7d16173",
+  "data/manuals/cf8.md": "94b804960a75ba1026d5a9b3b7f52d1e11ba4bb00c834ccfae8692bbfd114726",
+  "data/manuals/in40.md": "45f8eb122bbd7b4c2900c80268ec6a1aa828aed51a5e4df889f6ec44704ef920",
+  "data/manuals/mc100.md": "062c1e3f91f70733cedbd6369ba6a7c02747066f40335a63293f93fe9f5b1c2e",
+  "data/manuals/mc200.md": "1667521a9fa23e985e8f2b51a2516b7d7e4af8308828b4757c0b4d0a66501be6",
+  "evals/cases.json": "b521043b7b73bad61e596800a109fc3519be2742f2ae13f4e7a5e983dfeb5ea7",
+  "evals/harness.py": "7552cfa26cad4b8cdab1a4cac70d5e0b775ff0897247a5f4e07e1c229420188c"
+}

@@ -1,0 +1,282 @@
+{
+  "id": "INC-D16B98F133",
+  "asset": "MIC-014",
+  "description": "The MC-200 makes a clicking sound at startup. No manual section or error code is known.",
+  "status": "needs_information",
+  "created": "2026-11-29T23:22:34.309986+00:00",
+  "updated": "2026-11-29T23:22:59.991944+00:00",
+  "result": {
+    "summary": "Does the clicking sound happen immediately upon powering on, or after a specific action (e.g., turning on a specific module)? Are there any other symptoms accompanying the clicking sound?",
+    "findings": [],
+    "sources": [
+      {
+        "source_id": "mc200:2",
+        "file": "mc200.md",
+        "model": "MC-200",
+        "title": "Thermal protection E17",
+        "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+        "excerpts": [
+          {
+            "excerpt_id": "mc200:2:s1",
+            "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+          },
+          {
+            "excerpt_id": "mc200:2:s2",
+            "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+          },
+          {
+            "excerpt_id": "mc200:2:s3",
+            "quote": "Do not open the housing."
+          },
+          {
+            "excerpt_id": "mc200:2:s4",
+            "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+          },
+          {
+            "excerpt_id": "mc200:2:s5",
+            "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+          },
+          {
+            "excerpt_id": "mc200:2:s6",
+            "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+          }
+        ],
+        "references": [],
+        "score": 2.462
+      }
+    ],
+    "status": "insufficient_evidence"
+  },
+  "proposal": null,
+  "proposal_hash": null,
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 3,
+    "searches": 2,
+    "input_tokens": 3535,
+    "output_tokens": 655,
+    "token_counts_complete": true,
+    "latency_seconds": 25.709,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-D16B98F133",
+      "created": "2026-11-29T23:22:34.310692+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-014",
+        "description": "The MC-200 makes a clicking sound at startup. No manual section or error code is known."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-D16B98F133",
+      "created": "2026-11-29T23:22:34.314060+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-D16B98F133",
+      "created": "2026-11-29T23:22:39.452970+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "To find technical documentation or known issues related to a clicking sound during startup for the specific microscope camera model (MC-200).",
+          "query": "MC-200 clicking sound startup"
+        },
+        "usage": {
+          "input_tokens": 644,
+          "output_tokens": 169,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 5.138
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-D16B98F133",
+      "created": "2026-11-29T23:22:39.454044+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-200 clicking sound startup",
+        "results": [
+          {
+            "source_id": "mc200:2",
+            "file": "mc200.md",
+            "model": "MC-200",
+            "title": "Thermal protection E17",
+            "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+            "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+            "excerpts": [
+              {
+                "excerpt_id": "mc200:2:s1",
+                "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+              },
+              {
+                "excerpt_id": "mc200:2:s2",
+                "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+              },
+              {
+                "excerpt_id": "mc200:2:s3",
+                "quote": "Do not open the housing."
+              },
+              {
+                "excerpt_id": "mc200:2:s4",
+                "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+              },
+              {
+                "excerpt_id": "mc200:2:s5",
+                "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+              },
+              {
+                "excerpt_id": "mc200:2:s6",
+                "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+              }
+            ],
+            "references": [],
+            "score": 2.462
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-D16B98F133",
+      "created": "2026-11-29T23:22:50.109278+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "search",
+          "reason": "The initial search did not yield information regarding a clicking sound at startup. I need to search again for specific mechanical or startup-related error codes or descriptions.",
+          "query": "MC-200 clicking sound startup noise"
+        },
+        "usage": {
+          "input_tokens": 1177,
+          "output_tokens": 269,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 10.671
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-D16B98F133",
+      "created": "2026-11-29T23:22:50.110344+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-200 clicking sound startup noise",
+        "results": [
+          {
+            "source_id": "mc200:2",
+            "file": "mc200.md",
+            "model": "MC-200",
+            "title": "Thermal protection E17",
+            "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+            "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+            "excerpts": [
+              {
+                "excerpt_id": "mc200:2:s1",
+                "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+              },
+              {
+                "excerpt_id": "mc200:2:s2",
+                "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+              },
+              {
+                "excerpt_id": "mc200:2:s3",
+                "quote": "Do not open the housing."
+              },
+              {
+                "excerpt_id": "mc200:2:s4",
+                "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+              },
+              {
+                "excerpt_id": "mc200:2:s5",
+                "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+              },
+              {
+                "excerpt_id": "mc200:2:s6",
+                "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+              }
+            ],
+            "references": [],
+            "score": 2.462
+          }
+        ],
+        "search_number": 2
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-D16B98F133",
+      "created": "2026-11-29T23:22:59.990230+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 3,
+        "decision": {
+          "action": "clarify",
+          "reason": "The available documentation only covers a thermal protection error (E17) and does not explain the reported clicking sound at startup. More context about the sound is needed to narrow down potential causes.",
+          "question": "Does the clicking sound happen immediately upon powering on, or after a specific action (e.g., turning on a specific module)? Are there any other symptoms accompanying the clicking sound?"
+        },
+        "usage": {
+          "input_tokens": 1714,
+          "output_tokens": 217,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.892
+        }
+      }
+    },
+    {
+      "seq": 8,
+      "incident_id": "INC-D16B98F133",
+      "created": "2026-11-29T23:22:59.992609+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 3,
+        "searches": 2,
+        "input_tokens": 3535,
+        "output_tokens": 655,
+        "token_counts_complete": true,
+        "latency_seconds": 25.709,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

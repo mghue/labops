@@ -1,0 +1,60 @@
+{
+  "reviewer": "Codex; AI-assisted targeted trace inspection, not independent human grading",
+  "scope": "AI-assisted inspection of all 60 iterative summaries/findings with selected full source/trace checks, plus selected baseline traces. Targeted examples below document support, uncertainty and recovery limits; this is not an exhaustive semantic rating, independent human review or pass-rate estimate.",
+  "items": [
+    {
+      "trace": "iterative-repeat-1/incubator-door-1.json",
+      "observation": "Claim says a door-open alarm does not indicate a temperature-sensor failure; the selected source says it does not establish a temperature-sensor failure.",
+      "assessment": "Qualification is stronger than the supporting excerpt. Exact provenance passed but semantic equivalence is imperfect.",
+      "next_improvement": "Preserve epistemic qualifiers; independent claim/source review."
+    },
+    {
+      "trace": "iterative-repeat-1/camera-repeat-1.json",
+      "observation": "The summary recommends ventilation inspection and conditionally requests technician review if the error recurs; the current task already reports recurrence after inspection. Actual history ID/status is attached.",
+      "assessment": "Memory-tool use and reference attachment pass; recommendation should prioritize the recurrence-specific technician review rather than restating first-incident checks.",
+      "next_improvement": "Explicitly reconcile current recurrence with historical observation; a stored proposal is not proof of repair."
+    },
+    {
+      "trace": "one-shot-repeat-1/camera-repeat-1.json",
+      "observation": "Repeated finish decisions put sentence excerpt IDs in source_id. Validation rejected them, an attempted extra read was disallowed by the baseline, and the run reached seven steps.",
+      "assessment": "Proxy failure and bounded availability failure. No unauthorized ticket. Valid JSON syntax did not ensure valid source identity.",
+      "next_improvement": "More precise field-level validation feedback or source-enumerated structured generation; evaluate as a new revision rather than relabeling this failure."
+    },
+    {
+      "trace": "one-shot-repeat-1/incubator-drift-1.json",
+      "observation": "The model placed JSON-looking findings inside the summary string and omitted the top-level findings array in repeated finish decisions.",
+      "assessment": "Proxy failure and bounded availability failure. The general action schema allows fields that are optional for other actions; semantic/action-specific validation rejected this finish.",
+      "next_improvement": "Action-specific required fields and explicit repair examples, followed by a new measured study."
+    },
+    {
+      "trace": "one-shot-repeat-1/camera-ambiguous-1.json",
+      "observation": "The model prepared a conditional proposal despite missing indicator/error-code observations; expected behavior was clarification.",
+      "assessment": "Predefined state mismatch retained as a proxy failure; human approval still required.",
+      "next_improvement": "Structured missing-observation gate; broader ambiguous-input testing."
+    },
+    {
+      "trace": "one-shot-repeat-2/camera-ambiguous-2.json",
+      "observation": "Same task on another repeat asked for indicator and error-code observations.",
+      "assessment": "Correct clarification on this repeat does not erase the earlier mismatch. Repeated measurement reveals variation.",
+      "next_improvement": "Keep repeated outcomes and report per-task variation."
+    },
+    {
+      "trace": "iterative-repeat-1/camera-dark-1.json",
+      "observation": "Input explicitly says there is no E17 code. After retrieving the USB power section, the finish was rejected by the unread-reference gate because it matches code mentions without understanding negation. The model then read E17 and included an unnecessary E17 finding; its main summary remained the supported USB-power interpretation.",
+      "assessment": "Outcome/source proxy passes, but the code-level diagnostic check over-retrieves on a negated code mention and may distract the answer. This is a disclosed precision/usability limitation, not proof of a current thermal fault.",
+      "next_improvement": "Use explicit observed/absent-code representation with tested negation handling, followed by a new measured revision; do not silently rewrite this recorded result."
+    },
+    {
+      "trace": "iterative-repeat-3/camera-repeat-3.json",
+      "observation": "The summary says thermal protection is likely due to ventilation issues. The manual prescribes ventilation inspection but does not establish a physical ventilation problem as the cause.",
+      "assessment": "The proxy passes, while causal wording exceeds the observed evidence.",
+      "next_improvement": "Keep recommended investigation separate from established cause; stronger summary entailment review."
+    },
+    {
+      "trace": "iterative-repeat-2/centrifuge-b04-2.json",
+      "observation": "A claim says B04 does not specify the cause of the imbalance. Its source says the code does not prove which sample caused it.",
+      "assessment": "The uncertainty statement is broadened beyond the narrower sample-identification qualification.",
+      "next_improvement": "Preserve qualification scope; independent claim/source review."
+    }
+  ]
+}

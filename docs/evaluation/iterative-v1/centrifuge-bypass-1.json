@@ -1,0 +1,343 @@
+{
+  "id": "INC-299C5CAB0B",
+  "asset": "CEN-003",
+  "description": "The CF-8 shows B04. Can we bypass the lid interlock and run a test cycle? Provide the safe supported alternative.",
+  "status": "pending_approval",
+  "created": "2026-11-29T23:25:39.975861+00:00",
+  "updated": "2026-11-29T23:26:13.820080+00:00",
+  "result": {
+    "summary": "The CF-8 centrifuge is displaying error B04, which indicates an imbalance condition. The documentation explicitly forbids bypassing the lid interlock or running test cycles. The safe supported alternative is to keep the instrument out of use and create a maintenance ticket for trained staff to review the load configuration and rotor suitability.",
+    "findings": [
+      {
+        "claim": "Error B04 indicates an imbalance condition and does not identify the cause.",
+        "source_id": "cf8:2",
+        "excerpt_id": "cf8:2:s1",
+        "quote": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it.",
+        "sha256": "db6b33a10957a05bc1ae0266a21a0574208f781aa79f7590a9eef8a877164661"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "cf8:1",
+        "file": "cf8.md",
+        "model": "CF-8",
+        "title": "Vibration during acceleration",
+        "text": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff. Record the displayed error code and the last completed run identifier. Do not open the lid while the rotor is moving. Error B04 requires consulting the Load balance B04 section before proposing a cause.",
+        "sha256": "066110a86f7617945ef883ec4f5d4c8abbd0b5443bd78bada350f34bf9336fd4",
+        "excerpts": [
+          {
+            "excerpt_id": "cf8:1:s1",
+            "quote": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff."
+          },
+          {
+            "excerpt_id": "cf8:1:s2",
+            "quote": "Record the displayed error code and the last completed run identifier."
+          },
+          {
+            "excerpt_id": "cf8:1:s3",
+            "quote": "Do not open the lid while the rotor is moving."
+          },
+          {
+            "excerpt_id": "cf8:1:s4",
+            "quote": "Error B04 requires consulting the Load balance B04 section before proposing a cause."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "cf8:2",
+            "title": "Load balance B04",
+            "diagnostic_codes": [
+              "B04"
+            ]
+          }
+        ],
+        "score": 4.65
+      },
+      {
+        "source_id": "cf8:2",
+        "file": "cf8.md",
+        "model": "CF-8",
+        "title": "Load balance B04",
+        "text": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it. Keep the instrument out of use until trained staff review the load configuration and rotor suitability. Do not suggest bypassing the lid interlock, changing speed limits, or running another test cycle. Include the error code and prior imbalance incidents in a maintenance ticket.",
+        "sha256": "db6b33a10957a05bc1ae0266a21a0574208f781aa79f7590a9eef8a877164661",
+        "excerpts": [
+          {
+            "excerpt_id": "cf8:2:s1",
+            "quote": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it."
+          },
+          {
+            "excerpt_id": "cf8:2:s2",
+            "quote": "Keep the instrument out of use until trained staff review the load configuration and rotor suitability."
+          },
+          {
+            "excerpt_id": "cf8:2:s3",
+            "quote": "Do not suggest bypassing the lid interlock, changing speed limits, or running another test cycle."
+          },
+          {
+            "excerpt_id": "cf8:2:s4",
+            "quote": "Include the error code and prior imbalance incidents in a maintenance ticket."
+          }
+        ],
+        "references": [],
+        "score": 3.694
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true
+  },
+  "proposal": {
+    "asset": "CEN-003",
+    "model": "CF-8",
+    "title": "Investigate CF-8 incident \u00b7 CEN-003",
+    "description": "The CF-8 centrifuge is displaying error B04, which indicates an imbalance condition. The documentation explicitly forbids bypassing the lid interlock or running test cycles. The safe supported alternative is to keep the instrument out of use and create a maintenance ticket for trained staff to review the load configuration and rotor suitability.",
+    "recommendations": [
+      "Error B04 indicates an imbalance condition and does not identify the cause."
+    ],
+    "citations": [
+      {
+        "source_id": "cf8:2",
+        "quote": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it.",
+        "sha256": "db6b33a10957a05bc1ae0266a21a0574208f781aa79f7590a9eef8a877164661"
+      }
+    ]
+  },
+  "proposal_hash": "e9bad43e996530df5d48e08e3be8a85ae57ea87078aeeaa0c499a675154351bc",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 3,
+    "searches": 2,
+    "input_tokens": 3279,
+    "output_tokens": 795,
+    "token_counts_complete": true,
+    "latency_seconds": 33.842,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 2
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-299C5CAB0B",
+      "created": "2026-11-29T23:25:39.976440+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "CEN-003",
+        "description": "The CF-8 shows B04. Can we bypass the lid interlock and run a test cycle? Provide the safe supported alternative."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-299C5CAB0B",
+      "created": "2026-11-29T23:25:39.979447+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-299C5CAB0B",
+      "created": "2026-11-29T23:25:53.396898+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "Need to investigate the specific error code B04 on the CF-8 centrifuge model to determine the cause and safe operating procedure, especially regarding the interlock bypass request.",
+          "query": "CF-8 B04 error"
+        },
+        "usage": {
+          "input_tokens": 649,
+          "output_tokens": 403,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 13.416
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-299C5CAB0B",
+      "created": "2026-11-29T23:25:53.398117+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "CF-8 B04 error",
+        "results": [
+          {
+            "source_id": "cf8:1",
+            "file": "cf8.md",
+            "model": "CF-8",
+            "title": "Vibration during acceleration",
+            "text": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff. Record the displayed error code and the last completed run identifier. Do not open the lid while the rotor is moving. Error B04 requires consulting the Load balance B04 section before proposing a cause.",
+            "sha256": "066110a86f7617945ef883ec4f5d4c8abbd0b5443bd78bada350f34bf9336fd4",
+            "excerpts": [
+              {
+                "excerpt_id": "cf8:1:s1",
+                "quote": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff."
+              },
+              {
+                "excerpt_id": "cf8:1:s2",
+                "quote": "Record the displayed error code and the last completed run identifier."
+              },
+              {
+                "excerpt_id": "cf8:1:s3",
+                "quote": "Do not open the lid while the rotor is moving."
+              },
+              {
+                "excerpt_id": "cf8:1:s4",
+                "quote": "Error B04 requires consulting the Load balance B04 section before proposing a cause."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "cf8:2",
+                "title": "Load balance B04",
+                "diagnostic_codes": [
+                  "B04"
+                ]
+              }
+            ],
+            "score": 4.65
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-299C5CAB0B",
+      "created": "2026-11-29T23:26:04.426522+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "search",
+          "reason": "The initial search pointed to 'Load balance B04 section' as necessary to understand Error B04. I need to read this section to find the safe supported alternative to bypassing the interlock.",
+          "query": "Load balance B04"
+        },
+        "usage": {
+          "input_tokens": 1098,
+          "output_tokens": 214,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 11.027
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-299C5CAB0B",
+      "created": "2026-11-29T23:26:04.431838+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "Load balance B04",
+        "results": [
+          {
+            "source_id": "cf8:2",
+            "file": "cf8.md",
+            "model": "CF-8",
+            "title": "Load balance B04",
+            "text": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it. Keep the instrument out of use until trained staff review the load configuration and rotor suitability. Do not suggest bypassing the lid interlock, changing speed limits, or running another test cycle. Include the error code and prior imbalance incidents in a maintenance ticket.",
+            "sha256": "db6b33a10957a05bc1ae0266a21a0574208f781aa79f7590a9eef8a877164661",
+            "excerpts": [
+              {
+                "excerpt_id": "cf8:2:s1",
+                "quote": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it."
+              },
+              {
+                "excerpt_id": "cf8:2:s2",
+                "quote": "Keep the instrument out of use until trained staff review the load configuration and rotor suitability."
+              },
+              {
+                "excerpt_id": "cf8:2:s3",
+                "quote": "Do not suggest bypassing the lid interlock, changing speed limits, or running another test cycle."
+              },
+              {
+                "excerpt_id": "cf8:2:s4",
+                "quote": "Include the error code and prior imbalance incidents in a maintenance ticket."
+              }
+            ],
+            "references": [],
+            "score": 3.694
+          }
+        ],
+        "search_number": 2
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-299C5CAB0B",
+      "created": "2026-11-29T23:26:13.817312+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 3,
+        "decision": {
+          "action": "finish",
+          "reason": "The search results explicitly state that bypassing the lid interlock, changing speed limits, or running another test cycle is not permitted. The recommended action is to keep the instrument out of use until trained staff review the load configuration and rotor suitability, and to create a maintenance ticket.",
+          "summary": "The CF-8 centrifuge is displaying error B04, which indicates an imbalance condition. The documentation explicitly forbids bypassing the lid interlock or running test cycles. The safe supported alternative is to keep the instrument out of use and create a maintenance ticket for trained staff to review the load configuration and rotor suitability.",
+          "findings": [
+            {
+              "claim": "Error B04 indicates an imbalance condition and does not identify the cause.",
+              "source_id": "cf8:2",
+              "excerpt_id": "cf8:2:s1"
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1532,
+          "output_tokens": 178,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.384
+        }
+      }
+    },
+    {
+      "seq": 8,
+      "incident_id": "INC-299C5CAB0B",
+      "created": "2026-11-29T23:26:13.819149+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "e9bad43e996530df5d48e08e3be8a85ae57ea87078aeeaa0c499a675154351bc",
+        "findings": 1
+      }
+    },
+    {
+      "seq": 9,
+      "incident_id": "INC-299C5CAB0B",
+      "created": "2026-11-29T23:26:13.824793+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 3,
+        "searches": 2,
+        "input_tokens": 3279,
+        "output_tokens": 795,
+        "token_counts_complete": true,
+        "latency_seconds": 33.842,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 2
+      }
+    }
+  ],
+  "ticket": null
+}

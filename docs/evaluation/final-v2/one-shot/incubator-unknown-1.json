@@ -1,0 +1,246 @@
+{
+  "id": "INC-639111CDBD",
+  "asset": "INC-007",
+  "description": "The IN-40 makes an unfamiliar clicking sound. No documented alarm or temperature change was observed.",
+  "status": "needs_information",
+  "created": "2026-11-30T00:04:44.472565+00:00",
+  "updated": "2026-11-30T00:05:16.128198+00:00",
+  "result": {
+    "summary": "Can you describe the clicking sound? Is it intermittent, constant, or does it occur when the door is opened or closed?",
+    "findings": [],
+    "sources": [
+      {
+        "source_id": "in40:1",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Temperature drift",
+        "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:1:s1",
+            "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+          },
+          {
+            "excerpt_id": "in40:1:s2",
+            "quote": "Do not change the setpoint or alarm thresholds."
+          },
+          {
+            "excerpt_id": "in40:1:s3",
+            "quote": "Error T09 requires the Sensor disagreement T09 section."
+          },
+          {
+            "excerpt_id": "in40:1:s4",
+            "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "in40:2",
+            "title": "Sensor disagreement T09",
+            "diagnostic_codes": [
+              "T09"
+            ]
+          }
+        ],
+        "score": 0.971
+      }
+    ],
+    "status": "insufficient_evidence"
+  },
+  "proposal": null,
+  "proposal_hash": null,
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 3,
+    "searches": 1,
+    "retrieval_policy": "single-top3",
+    "input_tokens": 3211,
+    "output_tokens": 970,
+    "token_counts_complete": true,
+    "latency_seconds": 31.654,
+    "strategy": "one-shot",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-639111CDBD",
+      "created": "2026-11-30T00:04:44.473138+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "INC-007",
+        "description": "The IN-40 makes an unfamiliar clicking sound. No documented alarm or temperature change was observed."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-639111CDBD",
+      "created": "2026-11-30T00:04:44.476198+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "one-shot",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-639111CDBD",
+      "created": "2026-11-30T00:04:53.225988+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "To investigate the unfamiliar clicking sound reported by the IN-40 incubator, I need to search for technical documentation or known issues related to this model and the reported symptom.",
+          "query": "IN-40 clicking sound"
+        },
+        "usage": {
+          "input_tokens": 729,
+          "output_tokens": 295,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 8.748
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-639111CDBD",
+      "created": "2026-11-30T00:04:53.226878+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "IN-40 clicking sound",
+        "results": [
+          {
+            "source_id": "in40:1",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Temperature drift",
+            "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+            "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:1:s1",
+                "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+              },
+              {
+                "excerpt_id": "in40:1:s2",
+                "quote": "Do not change the setpoint or alarm thresholds."
+              },
+              {
+                "excerpt_id": "in40:1:s3",
+                "quote": "Error T09 requires the Sensor disagreement T09 section."
+              },
+              {
+                "excerpt_id": "in40:1:s4",
+                "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "in40:2",
+                "title": "Sensor disagreement T09",
+                "diagnostic_codes": [
+                  "T09"
+                ]
+              }
+            ],
+            "score": 0.971
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-639111CDBD",
+      "created": "2026-11-30T00:05:02.236597+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "search",
+          "reason": "The initial search provided information on temperature drift and sensor disagreement but did not address the reported unfamiliar clicking sound. I need to search for documentation or known issues related to mechanical noises for the IN-40 model.",
+          "query": "IN-40 mechanical noise clicking sound"
+        },
+        "usage": {
+          "input_tokens": 1188,
+          "output_tokens": 218,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.009
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-639111CDBD",
+      "created": "2026-11-30T00:05:02.237778+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "IN-40 mechanical noise clicking sound",
+        "error": "One-shot baseline permits only one search. Finish from available evidence or clarify."
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-639111CDBD",
+      "created": "2026-11-30T00:05:16.126823+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 3,
+        "decision": {
+          "action": "clarify",
+          "reason": "The available documentation does not explain the unfamiliar clicking sound, and I am restricted from performing further searches. I need more specific details about the sound to determine if it relates to a known error code or mechanical component.",
+          "question": "Can you describe the clicking sound? Is it intermittent, constant, or does it occur when the door is opened or closed?"
+        },
+        "usage": {
+          "input_tokens": 1294,
+          "output_tokens": 457,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 13.888
+        }
+      }
+    },
+    {
+      "seq": 8,
+      "incident_id": "INC-639111CDBD",
+      "created": "2026-11-30T00:05:16.128762+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 3,
+        "searches": 1,
+        "retrieval_policy": "single-top3",
+        "input_tokens": 3211,
+        "output_tokens": 970,
+        "token_counts_complete": true,
+        "latency_seconds": 31.654,
+        "strategy": "one-shot",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

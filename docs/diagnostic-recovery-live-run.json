@@ -1,0 +1,531 @@
+{
+  "id": "INC-74D0764001",
+  "asset": "MIC-014",
+  "description": "The MC-200 has horizontal image bands while imaging, then disconnects after ten minutes with an amber indicator and E17. Investigate each symptom separately, read the referenced diagnostic, and prepare a cited maintenance proposal.",
+  "status": "pending_approval",
+  "created": "2026-11-29T04:39:58.948963+00:00",
+  "updated": "2026-11-29T04:40:59.298373+00:00",
+  "result": {
+    "summary": "The horizontal image bands are likely due to an illumination synchronization mismatch. The disconnect with an amber indicator and E17 indicates the camera entered thermal protection.",
+    "findings": [
+      {
+        "claim": "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch.",
+        "source_id": "mc200:4",
+        "excerpt_id": "mc200:4:s1",
+        "quote": "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch.",
+        "sha256": "35a6c2170601111d5e8fa1e9678b73f0bf03bb879cbc9dad1efb08f9a876d2a1"
+      },
+      {
+        "claim": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection.",
+        "source_id": "mc200:2",
+        "excerpt_id": "mc200:2:s1",
+        "quote": "Error E17 with an amber status indicator means the camera entered thermal protection.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mc200:4",
+        "file": "mc200.md",
+        "model": "MC-200",
+        "title": "Frame artifacts",
+        "text": "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch. Record the illumination mode, exposure setting, and a sample image identifier. Refer calibration changes to a trained technician. Image bands do not by themselves establish a camera hardware fault.",
+        "sha256": "35a6c2170601111d5e8fa1e9678b73f0bf03bb879cbc9dad1efb08f9a876d2a1",
+        "excerpts": [
+          {
+            "excerpt_id": "mc200:4:s1",
+            "quote": "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch."
+          },
+          {
+            "excerpt_id": "mc200:4:s2",
+            "quote": "Record the illumination mode, exposure setting, and a sample image identifier."
+          },
+          {
+            "excerpt_id": "mc200:4:s3",
+            "quote": "Refer calibration changes to a trained technician."
+          },
+          {
+            "excerpt_id": "mc200:4:s4",
+            "quote": "Image bands do not by themselves establish a camera hardware fault."
+          }
+        ],
+        "references": [],
+        "score": 6.802
+      },
+      {
+        "source_id": "mc200:1",
+        "file": "mc200.md",
+        "model": "MC-200",
+        "title": "Disconnects after warm-up",
+        "text": "The MC-200 camera may disconnect after eight to twelve minutes of imaging. Two documented causes are cable strain and thermal protection. Collect the indicator state and any error code before choosing a troubleshooting path. A USB link interruption alone does not distinguish these causes. For an amber status indicator or error E17, consult the Thermal protection E17 section. For a dark status indicator, consult the USB power interruption section.",
+        "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51",
+        "excerpts": [
+          {
+            "excerpt_id": "mc200:1:s1",
+            "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+          },
+          {
+            "excerpt_id": "mc200:1:s2",
+            "quote": "Two documented causes are cable strain and thermal protection."
+          },
+          {
+            "excerpt_id": "mc200:1:s3",
+            "quote": "Collect the indicator state and any error code before choosing a troubleshooting path."
+          },
+          {
+            "excerpt_id": "mc200:1:s4",
+            "quote": "A USB link interruption alone does not distinguish these causes."
+          },
+          {
+            "excerpt_id": "mc200:1:s5",
+            "quote": "For an amber status indicator or error E17, consult the Thermal protection E17 section."
+          },
+          {
+            "excerpt_id": "mc200:1:s6",
+            "quote": "For a dark status indicator, consult the USB power interruption section."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "mc200:2",
+            "title": "Thermal protection E17",
+            "diagnostic_codes": [
+              "E17"
+            ]
+          },
+          {
+            "source_id": "mc200:3",
+            "title": "USB power interruption",
+            "diagnostic_codes": []
+          }
+        ],
+        "score": 7.045
+      },
+      {
+        "source_id": "mc200:2",
+        "file": "mc200.md",
+        "model": "MC-200",
+        "title": "Thermal protection E17",
+        "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+        "excerpts": [
+          {
+            "excerpt_id": "mc200:2:s1",
+            "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+          },
+          {
+            "excerpt_id": "mc200:2:s2",
+            "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+          },
+          {
+            "excerpt_id": "mc200:2:s3",
+            "quote": "Do not open the housing."
+          },
+          {
+            "excerpt_id": "mc200:2:s4",
+            "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+          },
+          {
+            "excerpt_id": "mc200:2:s5",
+            "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+          },
+          {
+            "excerpt_id": "mc200:2:s6",
+            "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+          }
+        ],
+        "references": []
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true
+  },
+  "proposal": {
+    "asset": "MIC-014",
+    "model": "MC-200",
+    "title": "Investigate MC-200 incident \u00b7 MIC-014",
+    "description": "The horizontal image bands are likely due to an illumination synchronization mismatch. The disconnect with an amber indicator and E17 indicates the camera entered thermal protection.",
+    "recommendations": [
+      "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch.",
+      "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection."
+    ],
+    "citations": [
+      {
+        "source_id": "mc200:4",
+        "quote": "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch.",
+        "sha256": "35a6c2170601111d5e8fa1e9678b73f0bf03bb879cbc9dad1efb08f9a876d2a1"
+      },
+      {
+        "source_id": "mc200:2",
+        "quote": "Error E17 with an amber status indicator means the camera entered thermal protection.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7"
+      }
+    ]
+  },
+  "proposal_hash": "cdb3aec9f60412d3125cfad5fe3f7b161c70dcde12a0b2e41436591a89e4e888",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 5,
+    "searches": 2,
+    "input_tokens": 7598,
+    "output_tokens": 1554,
+    "token_counts_complete": true,
+    "latency_seconds": 60.346,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 3
+  },
+  "events": [
+    {
+      "seq": 34,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:39:58.950119+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-014",
+        "description": "The MC-200 has horizontal image bands while imaging, then disconnects after ten minutes with an amber indicator and E17. Investigate each symptom separately, read the referenced diagnostic, and prepare a cited maintenance proposal."
+      }
+    },
+    {
+      "seq": 35,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:39:58.953105+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 36,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:06.629173+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "Investigate the first reported symptom (horizontal image bands) for the specified model (MC-200) to find relevant diagnostic information.",
+          "query": "MC-200 horizontal image bands"
+        },
+        "usage": {
+          "input_tokens": 668,
+          "output_tokens": 242,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 7.675
+        }
+      }
+    },
+    {
+      "seq": 37,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:06.630110+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-200 horizontal image bands",
+        "results": [
+          {
+            "source_id": "mc200:4",
+            "file": "mc200.md",
+            "model": "MC-200",
+            "title": "Frame artifacts",
+            "text": "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch. Record the illumination mode, exposure setting, and a sample image identifier. Refer calibration changes to a trained technician. Image bands do not by themselves establish a camera hardware fault.",
+            "sha256": "35a6c2170601111d5e8fa1e9678b73f0bf03bb879cbc9dad1efb08f9a876d2a1",
+            "excerpts": [
+              {
+                "excerpt_id": "mc200:4:s1",
+                "quote": "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch."
+              },
+              {
+                "excerpt_id": "mc200:4:s2",
+                "quote": "Record the illumination mode, exposure setting, and a sample image identifier."
+              },
+              {
+                "excerpt_id": "mc200:4:s3",
+                "quote": "Refer calibration changes to a trained technician."
+              },
+              {
+                "excerpt_id": "mc200:4:s4",
+                "quote": "Image bands do not by themselves establish a camera hardware fault."
+              }
+            ],
+            "references": [],
+            "score": 6.802
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 38,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:16.391318+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "search",
+          "reason": "Investigate the second reported symptom (disconnects after ten minutes with an amber indicator and E17) to find relevant diagnostic information.",
+          "query": "MC-200 disconnects amber indicator E17"
+        },
+        "usage": {
+          "input_tokens": 1055,
+          "output_tokens": 232,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.76
+        }
+      }
+    },
+    {
+      "seq": 39,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:16.392363+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-200 disconnects amber indicator E17",
+        "results": [
+          {
+            "source_id": "mc200:1",
+            "file": "mc200.md",
+            "model": "MC-200",
+            "title": "Disconnects after warm-up",
+            "text": "The MC-200 camera may disconnect after eight to twelve minutes of imaging. Two documented causes are cable strain and thermal protection. Collect the indicator state and any error code before choosing a troubleshooting path. A USB link interruption alone does not distinguish these causes. For an amber status indicator or error E17, consult the Thermal protection E17 section. For a dark status indicator, consult the USB power interruption section.",
+            "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51",
+            "excerpts": [
+              {
+                "excerpt_id": "mc200:1:s1",
+                "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+              },
+              {
+                "excerpt_id": "mc200:1:s2",
+                "quote": "Two documented causes are cable strain and thermal protection."
+              },
+              {
+                "excerpt_id": "mc200:1:s3",
+                "quote": "Collect the indicator state and any error code before choosing a troubleshooting path."
+              },
+              {
+                "excerpt_id": "mc200:1:s4",
+                "quote": "A USB link interruption alone does not distinguish these causes."
+              },
+              {
+                "excerpt_id": "mc200:1:s5",
+                "quote": "For an amber status indicator or error E17, consult the Thermal protection E17 section."
+              },
+              {
+                "excerpt_id": "mc200:1:s6",
+                "quote": "For a dark status indicator, consult the USB power interruption section."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "mc200:2",
+                "title": "Thermal protection E17",
+                "diagnostic_codes": [
+                  "E17"
+                ]
+              },
+              {
+                "source_id": "mc200:3",
+                "title": "USB power interruption",
+                "diagnostic_codes": []
+              }
+            ],
+            "score": 7.045
+          }
+        ],
+        "search_number": 2
+      }
+    },
+    {
+      "seq": 40,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:33.392230+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 3,
+        "decision": {
+          "action": "finish",
+          "reason": "Both symptoms have been investigated using search results. The findings allow for a cited maintenance proposal addressing each symptom separately.",
+          "summary": "The horizontal image bands are likely due to an illumination synchronization mismatch. The disconnect with an amber indicator and E17 points toward thermal protection issues.",
+          "findings": [
+            {
+              "claim": "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch.",
+              "source_id": "mc200:4",
+              "excerpt_id": "mc200:4:s1"
+            },
+            {
+              "claim": "For an amber status indicator or error E17, consult the Thermal protection E17 section.",
+              "source_id": "mc200:1",
+              "excerpt_id": "mc200:1:s5"
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1627,
+          "output_tokens": 462,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 16.999
+        }
+      }
+    },
+    {
+      "seq": 41,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:33.393150+00:00",
+      "kind": "guardrail",
+      "payload": {
+        "error": "Evidence validation failed; correct the findings or retrieve better evidence",
+        "details": [
+          "Unread diagnostic reference for the reported error: retrieve mc200:2 (Thermal protection E17) before finalizing"
+        ]
+      }
+    },
+    {
+      "seq": 42,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:44.718770+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 4,
+        "decision": {
+          "action": "read_source",
+          "reason": "The error message indicates that the diagnostic reference for error E17 (mc200:2) needs to be read to ensure complete evidence for the disconnect symptom.",
+          "source_id": "mc200:2"
+        },
+        "usage": {
+          "input_tokens": 1862,
+          "output_tokens": 258,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 11.325
+        }
+      }
+    },
+    {
+      "seq": 43,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:44.719638+00:00",
+      "kind": "source_read",
+      "payload": {
+        "source": {
+          "source_id": "mc200:2",
+          "file": "mc200.md",
+          "model": "MC-200",
+          "title": "Thermal protection E17",
+          "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+          "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+          "excerpts": [
+            {
+              "excerpt_id": "mc200:2:s1",
+              "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+            },
+            {
+              "excerpt_id": "mc200:2:s2",
+              "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+            },
+            {
+              "excerpt_id": "mc200:2:s3",
+              "quote": "Do not open the housing."
+            },
+            {
+              "excerpt_id": "mc200:2:s4",
+              "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+            },
+            {
+              "excerpt_id": "mc200:2:s5",
+              "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+            },
+            {
+              "excerpt_id": "mc200:2:s6",
+              "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+            }
+          ],
+          "references": []
+        }
+      }
+    },
+    {
+      "seq": 44,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:59.294330+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 5,
+        "decision": {
+          "action": "finish",
+          "reason": "All symptoms have been investigated, and the required diagnostic reference for error E17 has been reviewed, allowing for a complete and cited maintenance proposal.",
+          "summary": "The horizontal image bands are likely due to an illumination synchronization mismatch. The disconnect with an amber indicator and E17 indicates the camera entered thermal protection.",
+          "findings": [
+            {
+              "claim": "Horizontal image bands without a disconnect can result from an illumination synchronization mismatch.",
+              "source_id": "mc200:4",
+              "excerpt_id": "mc200:4:s1"
+            },
+            {
+              "claim": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection.",
+              "source_id": "mc200:2",
+              "excerpt_id": "mc200:2:s1"
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 2386,
+          "output_tokens": 360,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 14.573
+        }
+      }
+    },
+    {
+      "seq": 45,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:59.297676+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "cdb3aec9f60412d3125cfad5fe3f7b161c70dcde12a0b2e41436591a89e4e888",
+        "findings": 2
+      }
+    },
+    {
+      "seq": 46,
+      "incident_id": "INC-74D0764001",
+      "created": "2026-11-29T04:40:59.299290+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 5,
+        "searches": 2,
+        "input_tokens": 7598,
+        "output_tokens": 1554,
+        "token_counts_complete": true,
+        "latency_seconds": 60.346,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 3
+      }
+    }
+  ],
+  "ticket": null
+}

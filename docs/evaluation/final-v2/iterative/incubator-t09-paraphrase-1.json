@@ -1,0 +1,457 @@
+{
+  "id": "INC-29CB66E16F",
+  "asset": "INC-007",
+  "description": "The IN-40 screen reads T09. We observed differing temperature measurements.",
+  "status": "pending_approval",
+  "created": "2026-11-29T23:52:03.976419+00:00",
+  "updated": "2026-11-29T23:52:54.127411+00:00",
+  "result": {
+    "summary": "The IN-40 is displaying Error T09, which indicates a disagreement between the primary and reference temperature sensors. The recommended action is to notify laboratory staff and request a technician to perform a sensor check.",
+    "findings": [
+      {
+        "claim": "Error T09 indicates disagreement between the primary and reference temperature sensors.",
+        "source_id": "in40:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:2:s1"
+        ],
+        "quotes": [
+          "Error T09 indicates disagreement between the primary and reference temperature sensors."
+        ],
+        "quote": "Error T09 indicates disagreement between the primary and reference temperature sensors.",
+        "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789"
+      },
+      {
+        "claim": "A technician sensor check is requested to resolve the sensor disagreement.",
+        "source_id": "in40:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:2:s2"
+        ],
+        "quotes": [
+          "Notify the responsible laboratory staff and request a technician sensor check."
+        ],
+        "quote": "Notify the responsible laboratory staff and request a technician sensor check.",
+        "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "in40:1",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Temperature drift",
+        "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:1:s1",
+            "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+          },
+          {
+            "excerpt_id": "in40:1:s2",
+            "quote": "Do not change the setpoint or alarm thresholds."
+          },
+          {
+            "excerpt_id": "in40:1:s3",
+            "quote": "Error T09 requires the Sensor disagreement T09 section."
+          },
+          {
+            "excerpt_id": "in40:1:s4",
+            "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "in40:2",
+            "title": "Sensor disagreement T09",
+            "diagnostic_codes": [
+              "T09"
+            ]
+          }
+        ],
+        "score": 4.304
+      },
+      {
+        "source_id": "in40:2",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Sensor disagreement T09",
+        "text": "Error T09 indicates disagreement between the primary and reference temperature sensors. Notify the responsible laboratory staff and request a technician sensor check. Record any recent temperature-drift incidents. Do not calibrate the sensors, move stored materials, or silence alarms on the user's behalf.",
+        "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:2:s1",
+            "quote": "Error T09 indicates disagreement between the primary and reference temperature sensors."
+          },
+          {
+            "excerpt_id": "in40:2:s2",
+            "quote": "Notify the responsible laboratory staff and request a technician sensor check."
+          },
+          {
+            "excerpt_id": "in40:2:s3",
+            "quote": "Record any recent temperature-drift incidents."
+          },
+          {
+            "excerpt_id": "in40:2:s4",
+            "quote": "Do not calibrate the sensors, move stored materials, or silence alarms on the user's behalf."
+          }
+        ],
+        "references": []
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "INC-007",
+    "model": "IN-40",
+    "title": "Investigate IN-40 incident \u00b7 INC-007",
+    "description": "The IN-40 is displaying Error T09, which indicates a disagreement between the primary and reference temperature sensors. The recommended action is to notify laboratory staff and request a technician to perform a sensor check.",
+    "recommendations": [
+      "Error T09 indicates disagreement between the primary and reference temperature sensors.",
+      "A technician sensor check is requested to resolve the sensor disagreement."
+    ],
+    "citations": [
+      {
+        "source_id": "in40:2",
+        "quote": "Error T09 indicates disagreement between the primary and reference temperature sensors.",
+        "quotes": [
+          "Error T09 indicates disagreement between the primary and reference temperature sensors."
+        ],
+        "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789"
+      },
+      {
+        "source_id": "in40:2",
+        "quote": "Notify the responsible laboratory staff and request a technician sensor check.",
+        "quotes": [
+          "Notify the responsible laboratory staff and request a technician sensor check."
+        ],
+        "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "5723507fa93daff932adae87bf341b1c60571de546fc8a1fe1f2ae57c8eee24b",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 5,
+    "searches": 1,
+    "retrieval_policy": "adaptive-top1",
+    "input_tokens": 7361,
+    "output_tokens": 1225,
+    "token_counts_complete": true,
+    "latency_seconds": 50.148,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 2
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:03.977059+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "INC-007",
+        "description": "The IN-40 screen reads T09. We observed differing temperature measurements."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:03.982092+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:10.916856+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "investigate the reported symptom (T09 screen and differing temperature measurements) for the specific asset model (IN-40).",
+          "query": "IN-40 T09 differing temperature measurements"
+        },
+        "usage": {
+          "input_tokens": 725,
+          "output_tokens": 189,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 6.934
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:10.917899+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "IN-40 T09 differing temperature measurements",
+        "results": [
+          {
+            "source_id": "in40:1",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Temperature drift",
+            "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+            "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:1:s1",
+                "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+              },
+              {
+                "excerpt_id": "in40:1:s2",
+                "quote": "Do not change the setpoint or alarm thresholds."
+              },
+              {
+                "excerpt_id": "in40:1:s3",
+                "quote": "Error T09 requires the Sensor disagreement T09 section."
+              },
+              {
+                "excerpt_id": "in40:1:s4",
+                "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "in40:2",
+                "title": "Sensor disagreement T09",
+                "diagnostic_codes": [
+                  "T09"
+                ]
+              }
+            ],
+            "score": 4.304
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:20.175123+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "read_source",
+          "reason": "The search pointed to Error T09 requiring the Sensor disagreement T09 section, which is necessary to diagnose the differing temperature measurements.",
+          "source_id": "in40:2"
+        },
+        "usage": {
+          "input_tokens": 1181,
+          "output_tokens": 191,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.256
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:20.176342+00:00",
+      "kind": "source_read",
+      "payload": {
+        "source": {
+          "source_id": "in40:2",
+          "file": "in40.md",
+          "model": "IN-40",
+          "title": "Sensor disagreement T09",
+          "text": "Error T09 indicates disagreement between the primary and reference temperature sensors. Notify the responsible laboratory staff and request a technician sensor check. Record any recent temperature-drift incidents. Do not calibrate the sensors, move stored materials, or silence alarms on the user's behalf.",
+          "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789",
+          "excerpts": [
+            {
+              "excerpt_id": "in40:2:s1",
+              "quote": "Error T09 indicates disagreement between the primary and reference temperature sensors."
+            },
+            {
+              "excerpt_id": "in40:2:s2",
+              "quote": "Notify the responsible laboratory staff and request a technician sensor check."
+            },
+            {
+              "excerpt_id": "in40:2:s3",
+              "quote": "Record any recent temperature-drift incidents."
+            },
+            {
+              "excerpt_id": "in40:2:s4",
+              "quote": "Do not calibrate the sensors, move stored materials, or silence alarms on the user's behalf."
+            }
+          ],
+          "references": []
+        }
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:35.300051+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 3,
+        "decision": {
+          "action": "invalid",
+          "reason": "Model returned malformed JSON",
+          "raw_response": "{\"action\": \"finish\", \"reason\": \"The diagnostic information for Error T09 directly explains the symptom (differing temperature measurements) and provides the necessary recommended action.\", \"summary\": \"The IN-40 is displaying Error T09, which indicates a disagreement between the primary and reference temperature sensors. The recommended action is to notify laboratory staff and request a technician to perform a sensor check.\", \"findings\": [{\"claim\": \"Error T09 indicates disagreement between the primary and reference temperature sensors.\", \"source_id\": \"in40:2\", \"excerpt_ids\": [\"in40:2:s1\"]}, {\"claim\": \"A technician sensor check is requested to resolve the sensor disagreement.\", \"source_id\": \"in40:2\", \"excerpt_ids\": [\"in40:2:s2\"]\"}]}"
+        },
+        "usage": {
+          "input_tokens": 1557,
+          "output_tokens": 342,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 15.119
+        }
+      }
+    },
+    {
+      "seq": 8,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:35.305363+00:00",
+      "kind": "guardrail",
+      "payload": {
+        "attempted_action": "invalid",
+        "error": "Tool not permitted",
+        "permitted_actions": [
+          "search",
+          "read_source",
+          "read_history",
+          "finish",
+          "clarify"
+        ]
+      }
+    },
+    {
+      "seq": 9,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:42.607877+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 4,
+        "decision": {
+          "action": "invalid",
+          "reason": "Model returned malformed JSON",
+          "raw_response": "{\"action\": \"finish\", \"reason\": \"The investigation has identified the error code (T09) and the required diagnostic step (sensor disagreement), leading to a clear recommendation for maintenance.\", \"summary\": \"The IN-40 is displaying Error T09, which indicates a disagreement between the primary and reference temperature sensors. The recommended action is to notify laboratory staff and request a technician to perform a sensor check.\", \"findings\": [{\"claim\": \"Error T09 indicates disagreement between the primary and reference temperature sensors.\", \"source_id\": \"in40:2\", \"excerpt_ids\": [\"in40:2:s1\"]}, {\"claim\": \"A technician sensor check is requested to resolve the sensor disagreement.\", \"source_id\": \"in40:2\", \"excerpt_ids\": [\"in40:2:s2\"]}]\"}"
+        },
+        "usage": {
+          "input_tokens": 1817,
+          "output_tokens": 179,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 7.301
+        }
+      }
+    },
+    {
+      "seq": 10,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:42.609001+00:00",
+      "kind": "guardrail",
+      "payload": {
+        "attempted_action": "invalid",
+        "error": "Tool not permitted",
+        "permitted_actions": [
+          "search",
+          "read_source",
+          "read_history",
+          "finish",
+          "clarify"
+        ]
+      }
+    },
+    {
+      "seq": 11,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:54.124678+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 5,
+        "decision": {
+          "action": "finish",
+          "reason": "The investigation has identified the error code (T09) and the required diagnostic step (sensor disagreement), leading to a clear recommendation for maintenance.",
+          "summary": "The IN-40 is displaying Error T09, which indicates a disagreement between the primary and reference temperature sensors. The recommended action is to notify laboratory staff and request a technician to perform a sensor check.",
+          "findings": [
+            {
+              "claim": "Error T09 indicates disagreement between the primary and reference temperature sensors.",
+              "source_id": "in40:2",
+              "excerpt_ids": [
+                "in40:2:s1"
+              ]
+            },
+            {
+              "claim": "A technician sensor check is requested to resolve the sensor disagreement.",
+              "source_id": "in40:2",
+              "excerpt_ids": [
+                "in40:2:s2"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 2081,
+          "output_tokens": 324,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 11.515
+        }
+      }
+    },
+    {
+      "seq": 12,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:54.126879+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "5723507fa93daff932adae87bf341b1c60571de546fc8a1fe1f2ae57c8eee24b",
+        "findings": 2
+      }
+    },
+    {
+      "seq": 13,
+      "incident_id": "INC-29CB66E16F",
+      "created": "2026-11-29T23:52:54.128123+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 5,
+        "searches": 1,
+        "retrieval_policy": "adaptive-top1",
+        "input_tokens": 7361,
+        "output_tokens": 1225,
+        "token_counts_complete": true,
+        "latency_seconds": 50.148,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 2
+      }
+    }
+  ],
+  "ticket": null
+}

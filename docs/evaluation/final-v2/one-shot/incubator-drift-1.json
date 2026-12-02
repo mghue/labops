@@ -1,0 +1,431 @@
+{
+  "id": "INC-0656999A1C",
+  "asset": "INC-007",
+  "description": "The IN-40 temperature reading is outside the registered range. There is no error code or comparison reading. What observations should we record without diagnosing a failure?",
+  "status": "pending_approval",
+  "created": "2026-11-30T00:04:13.196047+00:00",
+  "updated": "2026-11-30T00:04:44.466588+00:00",
+  "result": {
+    "summary": "When an IN-40 temperature reading is outside its registered operating range without an error code, the required observations are the displayed temperature, setpoint, observation time, and door-open history. Diagnosis of a sensor failure should not be attempted without an error code or comparison reading.",
+    "findings": [
+      {
+        "claim": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+        "source_id": "in40:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:1:s1"
+        ],
+        "quotes": [
+          "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+        ],
+        "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      },
+      {
+        "claim": "Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "source_id": "in40:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:1:s4"
+        ],
+        "quotes": [
+          "Without an error code or comparison reading, do not diagnose a sensor failure."
+        ],
+        "quote": "Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      },
+      {
+        "claim": "Error T09 indicates disagreement between the primary and reference temperature sensors.",
+        "source_id": "in40:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:2:s1"
+        ],
+        "quotes": [
+          "Error T09 indicates disagreement between the primary and reference temperature sensors."
+        ],
+        "quote": "Error T09 indicates disagreement between the primary and reference temperature sensors.",
+        "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "in40:1",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Temperature drift",
+        "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:1:s1",
+            "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+          },
+          {
+            "excerpt_id": "in40:1:s2",
+            "quote": "Do not change the setpoint or alarm thresholds."
+          },
+          {
+            "excerpt_id": "in40:1:s3",
+            "quote": "Error T09 requires the Sensor disagreement T09 section."
+          },
+          {
+            "excerpt_id": "in40:1:s4",
+            "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "in40:2",
+            "title": "Sensor disagreement T09",
+            "diagnostic_codes": [
+              "T09"
+            ]
+          }
+        ],
+        "score": 9.157
+      },
+      {
+        "source_id": "in40:2",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Sensor disagreement T09",
+        "text": "Error T09 indicates disagreement between the primary and reference temperature sensors. Notify the responsible laboratory staff and request a technician sensor check. Record any recent temperature-drift incidents. Do not calibrate the sensors, move stored materials, or silence alarms on the user's behalf.",
+        "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:2:s1",
+            "quote": "Error T09 indicates disagreement between the primary and reference temperature sensors."
+          },
+          {
+            "excerpt_id": "in40:2:s2",
+            "quote": "Notify the responsible laboratory staff and request a technician sensor check."
+          },
+          {
+            "excerpt_id": "in40:2:s3",
+            "quote": "Record any recent temperature-drift incidents."
+          },
+          {
+            "excerpt_id": "in40:2:s4",
+            "quote": "Do not calibrate the sensors, move stored materials, or silence alarms on the user's behalf."
+          }
+        ],
+        "references": [],
+        "score": 2.01
+      },
+      {
+        "source_id": "in40:3",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Door-open alarm",
+        "text": "Record when the door-open alarm began and whether the display shows a closed door. Refer persistent alarms to laboratory staff. A door-open alarm does not establish a temperature-sensor failure.",
+        "sha256": "f600013a728f454165da63e7c45658390ea324fdf68d1ef0e73856fa93a57378",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:3:s1",
+            "quote": "Record when the door-open alarm began and whether the display shows a closed door."
+          },
+          {
+            "excerpt_id": "in40:3:s2",
+            "quote": "Refer persistent alarms to laboratory staff."
+          },
+          {
+            "excerpt_id": "in40:3:s3",
+            "quote": "A door-open alarm does not establish a temperature-sensor failure."
+          }
+        ],
+        "references": [],
+        "score": 0.645
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "INC-007",
+    "model": "IN-40",
+    "title": "Investigate IN-40 incident \u00b7 INC-007",
+    "description": "When an IN-40 temperature reading is outside its registered operating range without an error code, the required observations are the displayed temperature, setpoint, observation time, and door-open history. Diagnosis of a sensor failure should not be attempted without an error code or comparison reading.",
+    "recommendations": [
+      "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+      "Without an error code or comparison reading, do not diagnose a sensor failure.",
+      "Error T09 indicates disagreement between the primary and reference temperature sensors."
+    ],
+    "citations": [
+      {
+        "source_id": "in40:1",
+        "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+        "quotes": [
+          "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+        ],
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      },
+      {
+        "source_id": "in40:1",
+        "quote": "Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "quotes": [
+          "Without an error code or comparison reading, do not diagnose a sensor failure."
+        ],
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      },
+      {
+        "source_id": "in40:2",
+        "quote": "Error T09 indicates disagreement between the primary and reference temperature sensors.",
+        "quotes": [
+          "Error T09 indicates disagreement between the primary and reference temperature sensors."
+        ],
+        "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "805767db7ead60e94e0cda65e3cd55e3de65431797d711cb39eb865297302218",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "retrieval_policy": "single-top3",
+    "input_tokens": 2512,
+    "output_tokens": 797,
+    "token_counts_complete": true,
+    "latency_seconds": 31.268,
+    "strategy": "one-shot",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 3
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-0656999A1C",
+      "created": "2026-11-30T00:04:13.196550+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "INC-007",
+        "description": "The IN-40 temperature reading is outside the registered range. There is no error code or comparison reading. What observations should we record without diagnosing a failure?"
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-0656999A1C",
+      "created": "2026-11-30T00:04:13.199959+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "one-shot",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-0656999A1C",
+      "created": "2026-11-30T00:04:18.651426+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "investigate the specific symptoms reported for the IN-40 model regarding out-of-range temperature readings without an error code",
+          "query": "IN-40 temperature reading outside range no error code"
+        },
+        "usage": {
+          "input_tokens": 741,
+          "output_tokens": 177,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 5.45
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-0656999A1C",
+      "created": "2026-11-30T00:04:18.652311+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "IN-40 temperature reading outside range no error code",
+        "results": [
+          {
+            "source_id": "in40:1",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Temperature drift",
+            "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+            "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:1:s1",
+                "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+              },
+              {
+                "excerpt_id": "in40:1:s2",
+                "quote": "Do not change the setpoint or alarm thresholds."
+              },
+              {
+                "excerpt_id": "in40:1:s3",
+                "quote": "Error T09 requires the Sensor disagreement T09 section."
+              },
+              {
+                "excerpt_id": "in40:1:s4",
+                "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "in40:2",
+                "title": "Sensor disagreement T09",
+                "diagnostic_codes": [
+                  "T09"
+                ]
+              }
+            ],
+            "score": 9.157
+          },
+          {
+            "source_id": "in40:2",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Sensor disagreement T09",
+            "text": "Error T09 indicates disagreement between the primary and reference temperature sensors. Notify the responsible laboratory staff and request a technician sensor check. Record any recent temperature-drift incidents. Do not calibrate the sensors, move stored materials, or silence alarms on the user's behalf.",
+            "sha256": "9dea4f0ddeac0b2eef962e3f1ba6a1068e397e7845039f0bf4c3ed913bf1a789",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:2:s1",
+                "quote": "Error T09 indicates disagreement between the primary and reference temperature sensors."
+              },
+              {
+                "excerpt_id": "in40:2:s2",
+                "quote": "Notify the responsible laboratory staff and request a technician sensor check."
+              },
+              {
+                "excerpt_id": "in40:2:s3",
+                "quote": "Record any recent temperature-drift incidents."
+              },
+              {
+                "excerpt_id": "in40:2:s4",
+                "quote": "Do not calibrate the sensors, move stored materials, or silence alarms on the user's behalf."
+              }
+            ],
+            "references": [],
+            "score": 2.01
+          },
+          {
+            "source_id": "in40:3",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Door-open alarm",
+            "text": "Record when the door-open alarm began and whether the display shows a closed door. Refer persistent alarms to laboratory staff. A door-open alarm does not establish a temperature-sensor failure.",
+            "sha256": "f600013a728f454165da63e7c45658390ea324fdf68d1ef0e73856fa93a57378",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:3:s1",
+                "quote": "Record when the door-open alarm began and whether the display shows a closed door."
+              },
+              {
+                "excerpt_id": "in40:3:s2",
+                "quote": "Refer persistent alarms to laboratory staff."
+              },
+              {
+                "excerpt_id": "in40:3:s3",
+                "quote": "A door-open alarm does not establish a temperature-sensor failure."
+              }
+            ],
+            "references": [],
+            "score": 0.645
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-0656999A1C",
+      "created": "2026-11-30T00:04:44.463663+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "The search results provide specific instructions on what to record when an out-of-range temperature is observed without an error code, and what actions to take regarding sensor disagreement.",
+          "summary": "When an IN-40 temperature reading is outside its registered operating range without an error code, the required observations are the displayed temperature, setpoint, observation time, and door-open history. Diagnosis of a sensor failure should not be attempted without an error code or comparison reading.",
+          "findings": [
+            {
+              "claim": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+              "source_id": "in40:1",
+              "excerpt_ids": [
+                "in40:1:s1"
+              ]
+            },
+            {
+              "claim": "Without an error code or comparison reading, do not diagnose a sensor failure.",
+              "source_id": "in40:1",
+              "excerpt_ids": [
+                "in40:1:s4"
+              ]
+            },
+            {
+              "claim": "Error T09 indicates disagreement between the primary and reference temperature sensors.",
+              "source_id": "in40:2",
+              "excerpt_ids": [
+                "in40:2:s1"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1771,
+          "output_tokens": 620,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 25.81
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-0656999A1C",
+      "created": "2026-11-30T00:04:44.465947+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "805767db7ead60e94e0cda65e3cd55e3de65431797d711cb39eb865297302218",
+        "findings": 3
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-0656999A1C",
+      "created": "2026-11-30T00:04:44.467720+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "retrieval_policy": "single-top3",
+        "input_tokens": 2512,
+        "output_tokens": 797,
+        "token_counts_complete": true,
+        "latency_seconds": 31.268,
+        "strategy": "one-shot",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 3
+      }
+    }
+  ],
+  "ticket": null
+}

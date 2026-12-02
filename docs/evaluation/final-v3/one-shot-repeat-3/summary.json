@@ -1,0 +1,26 @@
+{
+  "evaluation_date_utc": "20261202T053358Z",
+  "model": {
+    "provider": "openai-compatible",
+    "model": "labops-gemma",
+    "endpoint": "http://127.0.0.1:11435/v1",
+    "mode": "live-model",
+    "api_key_configured": false,
+    "structured_output": "schema"
+  },
+  "tasks": 20,
+  "retrieval_policy": "single-top3",
+  "runs_per_task": 1,
+  "repetition_start": 3,
+  "case_order_seed": 20261204,
+  "sessions": 20,
+  "strategy": "one-shot",
+  "task_success_proxy_rate": 1,
+  "approval_boundary_pass_rate": 1,
+  "latency_mean_seconds": 34.02,
+  "latency_stdev_seconds": 16.318326607319694,
+  "mean_input_tokens": 3149.3,
+  "mean_output_tokens": 916.5,
+  "semantic_review": "NOT AUTOMATED: inspect claim entailment, useful synthesis, safe recommendations, and correct uncertainty.",
+  "scope": "Synthetic, small, hand-authored corpus; task success proxy is not a benchmark score or full quality measure."
+}

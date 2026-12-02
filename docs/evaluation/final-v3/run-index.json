@@ -1,0 +1,58 @@
+{
+  "started_utc": "20261202T041357Z",
+  "code": "V3 submitted reliability revision; raw V2 evidence retained separately",
+  "repetitions_per_task": 3,
+  "policies": {
+    "iterative": [
+      "docs/evaluation/final-v3/iterative-repeat-1",
+      "docs/evaluation/final-v3/iterative-repeat-2",
+      "docs/evaluation/final-v3/iterative-repeat-3"
+    ],
+    "one-shot": [
+      "docs/evaluation/final-v3/one-shot-repeat-1",
+      "docs/evaluation/final-v3/one-shot-repeat-2",
+      "docs/evaluation/final-v3/one-shot-repeat-3"
+    ]
+  },
+  "phases": [
+    {
+      "phase": "iterative",
+      "repetition": 1,
+      "case_order_seed": 20261202,
+      "completed_utc": "2026-12-02T04:27:20.482667+00:00"
+    },
+    {
+      "phase": "one-shot",
+      "repetition": 1,
+      "case_order_seed": 20261202,
+      "completed_utc": "2026-12-02T04:42:31.082295+00:00"
+    },
+    {
+      "phase": "one-shot",
+      "repetition": 2,
+      "case_order_seed": 20261203,
+      "completed_utc": "2026-12-02T05:08:53.011416+00:00"
+    },
+    {
+      "phase": "iterative",
+      "repetition": 2,
+      "case_order_seed": 20261203,
+      "completed_utc": "2026-12-02T05:22:32.198796+00:00"
+    },
+    {
+      "phase": "iterative",
+      "repetition": 3,
+      "case_order_seed": 20261204,
+      "completed_utc": "2026-12-02T05:33:58.181685+00:00"
+    },
+    {
+      "phase": "one-shot",
+      "repetition": 3,
+      "case_order_seed": 20261204,
+      "completed_utc": "2026-12-02T05:45:19.091261+00:00"
+    }
+  ],
+  "adversarial": "docs/adversarial-final-v3",
+  "complete": true,
+  "completed_utc": "2026-12-02T05:47:26.053750+00:00"
+}

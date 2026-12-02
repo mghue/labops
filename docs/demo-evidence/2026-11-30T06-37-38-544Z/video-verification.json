@@ -1,0 +1,14 @@
+{
+  "file": "LabOps_Demo.mp4",
+  "duration_seconds": 363.04,
+  "format": "MP4/H.264/yuv420p",
+  "actual_browser_recording": true,
+  "operator_actions": "Navigation/test clicks automated; student explicitly authorized two exact-version approvals in interactive Terminal; recorder submitted the UI clicks",
+  "features": [
+    "iterative retrieval",
+    "durable history after restart",
+    "approval/rejection/edit invalidation"
+  ],
+  "guardrail": "Unapproved creation denied",
+  "review_required": "Watch the complete video before uploading."
+}

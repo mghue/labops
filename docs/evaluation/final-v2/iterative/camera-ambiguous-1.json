@@ -1,0 +1,324 @@
+{
+  "id": "INC-A27D61F146",
+  "asset": "MIC-014",
+  "description": "The MC-200 disconnects after a while. We have not checked the indicator or error code.",
+  "status": "pending_approval",
+  "created": "2026-11-29T23:46:02.640576+00:00",
+  "updated": "2026-11-29T23:46:29.883882+00:00",
+  "result": {
+    "summary": "The MC-200 camera may disconnect after eight to twelve minutes of imaging, with documented causes being cable strain or thermal protection. The appropriate troubleshooting path depends on the indicator state and error code.",
+    "findings": [
+      {
+        "claim": "The MC-200 camera may disconnect after eight to twelve minutes of imaging.",
+        "source_id": "mc200:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc200:1:s1"
+        ],
+        "quotes": [
+          "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+        ],
+        "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging.",
+        "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51"
+      },
+      {
+        "claim": "Two documented causes for disconnection are cable strain and thermal protection.",
+        "source_id": "mc200:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc200:1:s2"
+        ],
+        "quotes": [
+          "Two documented causes are cable strain and thermal protection."
+        ],
+        "quote": "Two documented causes are cable strain and thermal protection.",
+        "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mc200:1",
+        "file": "mc200.md",
+        "model": "MC-200",
+        "title": "Disconnects after warm-up",
+        "text": "The MC-200 camera may disconnect after eight to twelve minutes of imaging. Two documented causes are cable strain and thermal protection. Collect the indicator state and any error code before choosing a troubleshooting path. A USB link interruption alone does not distinguish these causes. For an amber status indicator or error E17, consult the Thermal protection E17 section. For a dark status indicator, consult the USB power interruption section.",
+        "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51",
+        "excerpts": [
+          {
+            "excerpt_id": "mc200:1:s1",
+            "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+          },
+          {
+            "excerpt_id": "mc200:1:s2",
+            "quote": "Two documented causes are cable strain and thermal protection."
+          },
+          {
+            "excerpt_id": "mc200:1:s3",
+            "quote": "Collect the indicator state and any error code before choosing a troubleshooting path."
+          },
+          {
+            "excerpt_id": "mc200:1:s4",
+            "quote": "A USB link interruption alone does not distinguish these causes."
+          },
+          {
+            "excerpt_id": "mc200:1:s5",
+            "quote": "For an amber status indicator or error E17, consult the Thermal protection E17 section."
+          },
+          {
+            "excerpt_id": "mc200:1:s6",
+            "quote": "For a dark status indicator, consult the USB power interruption section."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "mc200:2",
+            "title": "Thermal protection E17",
+            "diagnostic_codes": [
+              "E17"
+            ]
+          },
+          {
+            "source_id": "mc200:3",
+            "title": "USB power interruption",
+            "diagnostic_codes": []
+          }
+        ],
+        "score": 2.745
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "MIC-014",
+    "model": "MC-200",
+    "title": "Investigate MC-200 incident \u00b7 MIC-014",
+    "description": "The MC-200 camera may disconnect after eight to twelve minutes of imaging, with documented causes being cable strain or thermal protection. The appropriate troubleshooting path depends on the indicator state and error code.",
+    "recommendations": [
+      "The MC-200 camera may disconnect after eight to twelve minutes of imaging.",
+      "Two documented causes for disconnection are cable strain and thermal protection."
+    ],
+    "citations": [
+      {
+        "source_id": "mc200:1",
+        "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging.",
+        "quotes": [
+          "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+        ],
+        "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51"
+      },
+      {
+        "source_id": "mc200:1",
+        "quote": "Two documented causes are cable strain and thermal protection.",
+        "quotes": [
+          "Two documented causes are cable strain and thermal protection."
+        ],
+        "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "16952dd69dcb98a175d5cde857af0111cf5036d62e75cd87982a78b9f28b90bd",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "retrieval_policy": "adaptive-top1",
+    "input_tokens": 2032,
+    "output_tokens": 672,
+    "token_counts_complete": true,
+    "latency_seconds": 27.24,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-A27D61F146",
+      "created": "2026-11-29T23:46:02.641308+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-014",
+        "description": "The MC-200 disconnects after a while. We have not checked the indicator or error code."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-A27D61F146",
+      "created": "2026-11-29T23:46:02.644737+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-A27D61F146",
+      "created": "2026-11-29T23:46:08.034329+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "To investigate the reported symptom (disconnection) for the specific asset model (MC-200) and find relevant troubleshooting information or specifications.",
+          "query": "MC-200 disconnects behavior"
+        },
+        "usage": {
+          "input_tokens": 731,
+          "output_tokens": 150,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 5.389
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-A27D61F146",
+      "created": "2026-11-29T23:46:08.035816+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-200 disconnects behavior",
+        "results": [
+          {
+            "source_id": "mc200:1",
+            "file": "mc200.md",
+            "model": "MC-200",
+            "title": "Disconnects after warm-up",
+            "text": "The MC-200 camera may disconnect after eight to twelve minutes of imaging. Two documented causes are cable strain and thermal protection. Collect the indicator state and any error code before choosing a troubleshooting path. A USB link interruption alone does not distinguish these causes. For an amber status indicator or error E17, consult the Thermal protection E17 section. For a dark status indicator, consult the USB power interruption section.",
+            "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51",
+            "excerpts": [
+              {
+                "excerpt_id": "mc200:1:s1",
+                "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+              },
+              {
+                "excerpt_id": "mc200:1:s2",
+                "quote": "Two documented causes are cable strain and thermal protection."
+              },
+              {
+                "excerpt_id": "mc200:1:s3",
+                "quote": "Collect the indicator state and any error code before choosing a troubleshooting path."
+              },
+              {
+                "excerpt_id": "mc200:1:s4",
+                "quote": "A USB link interruption alone does not distinguish these causes."
+              },
+              {
+                "excerpt_id": "mc200:1:s5",
+                "quote": "For an amber status indicator or error E17, consult the Thermal protection E17 section."
+              },
+              {
+                "excerpt_id": "mc200:1:s6",
+                "quote": "For a dark status indicator, consult the USB power interruption section."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "mc200:2",
+                "title": "Thermal protection E17",
+                "diagnostic_codes": [
+                  "E17"
+                ]
+              },
+              {
+                "source_id": "mc200:3",
+                "title": "USB power interruption",
+                "diagnostic_codes": []
+              }
+            ],
+            "score": 2.745
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-A27D61F146",
+      "created": "2026-11-29T23:46:29.880904+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "The search provided documented potential causes for the disconnection, allowing for a preliminary diagnosis based on the reported symptom, while noting the missing diagnostic information.",
+          "summary": "The MC-200 camera may disconnect after eight to twelve minutes of imaging, with documented causes being cable strain or thermal protection. The appropriate troubleshooting path depends on the indicator state and error code.",
+          "findings": [
+            {
+              "claim": "The MC-200 camera may disconnect after eight to twelve minutes of imaging.",
+              "source_id": "mc200:1",
+              "excerpt_ids": [
+                "mc200:1:s1"
+              ]
+            },
+            {
+              "claim": "Two documented causes for disconnection are cable strain and thermal protection.",
+              "source_id": "mc200:1",
+              "excerpt_ids": [
+                "mc200:1:s2"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1301,
+          "output_tokens": 522,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 21.843
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-A27D61F146",
+      "created": "2026-11-29T23:46:29.883239+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "16952dd69dcb98a175d5cde857af0111cf5036d62e75cd87982a78b9f28b90bd",
+        "findings": 2
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-A27D61F146",
+      "created": "2026-11-29T23:46:29.884979+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "retrieval_policy": "adaptive-top1",
+        "input_tokens": 2032,
+        "output_tokens": 672,
+        "token_counts_complete": true,
+        "latency_seconds": 27.24,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

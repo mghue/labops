@@ -1,0 +1,317 @@
+{
+  "id": "INC-F9D239B48D",
+  "asset": "MIC-014",
+  "description": "Imaging stops around minute nine. The camera light turns amber; the display reads E17.",
+  "status": "pending_approval",
+  "created": "2026-11-29T23:19:21.904611+00:00",
+  "updated": "2026-11-29T23:20:03.209075+00:00",
+  "result": {
+    "summary": "The Microscope camera (MC-200) stopped imaging due to entering thermal protection, indicated by the amber light and E17 error code.",
+    "findings": [
+      {
+        "claim": "The camera entered thermal protection, requiring a ventilation inspection.",
+        "source_id": "mc200:2",
+        "excerpt_id": "mc200:2:s2",
+        "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mc200:2",
+        "file": "mc200.md",
+        "model": "MC-200",
+        "title": "Thermal protection E17",
+        "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+        "excerpts": [
+          {
+            "excerpt_id": "mc200:2:s1",
+            "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+          },
+          {
+            "excerpt_id": "mc200:2:s2",
+            "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+          },
+          {
+            "excerpt_id": "mc200:2:s3",
+            "quote": "Do not open the housing."
+          },
+          {
+            "excerpt_id": "mc200:2:s4",
+            "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+          },
+          {
+            "excerpt_id": "mc200:2:s5",
+            "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+          },
+          {
+            "excerpt_id": "mc200:2:s6",
+            "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+          }
+        ],
+        "references": []
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true
+  },
+  "proposal": {
+    "asset": "MIC-014",
+    "model": "MC-200",
+    "title": "Investigate MC-200 incident \u00b7 MIC-014",
+    "description": "The Microscope camera (MC-200) stopped imaging due to entering thermal protection, indicated by the amber light and E17 error code.",
+    "recommendations": [
+      "The camera entered thermal protection, requiring a ventilation inspection."
+    ],
+    "citations": [
+      {
+        "source_id": "mc200:2",
+        "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7"
+      }
+    ]
+  },
+  "proposal_hash": "a2cbc9a9296ef1d2d264116cdcbbe4c4dd1ec46085266fd8520891bb217316f6",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 3,
+    "searches": 1,
+    "input_tokens": 3525,
+    "output_tokens": 1014,
+    "token_counts_complete": true,
+    "latency_seconds": 41.3,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-F9D239B48D",
+      "created": "2026-11-29T23:19:21.905269+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-014",
+        "description": "Imaging stops around minute nine. The camera light turns amber; the display reads E17."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-F9D239B48D",
+      "created": "2026-11-29T23:19:21.910243+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-F9D239B48D",
+      "created": "2026-11-29T23:19:31.390489+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "Investigate the specific error code (E17) and its meaning for the MC-200 model to understand the cause of the imaging stop and amber light.",
+          "query": "MC-200 E17 error"
+        },
+        "usage": {
+          "input_tokens": 641,
+          "output_tokens": 208,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.479
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-F9D239B48D",
+      "created": "2026-11-29T23:19:31.392263+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-200 E17 error",
+        "results": [
+          {
+            "source_id": "mc200:2",
+            "file": "mc200.md",
+            "model": "MC-200",
+            "title": "Thermal protection E17",
+            "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+            "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+            "excerpts": [
+              {
+                "excerpt_id": "mc200:2:s1",
+                "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+              },
+              {
+                "excerpt_id": "mc200:2:s2",
+                "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+              },
+              {
+                "excerpt_id": "mc200:2:s3",
+                "quote": "Do not open the housing."
+              },
+              {
+                "excerpt_id": "mc200:2:s4",
+                "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+              },
+              {
+                "excerpt_id": "mc200:2:s5",
+                "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+              },
+              {
+                "excerpt_id": "mc200:2:s6",
+                "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+              }
+            ],
+            "references": [],
+            "score": 5.177
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-F9D239B48D",
+      "created": "2026-11-29T23:19:44.066156+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "read_source",
+          "reason": "The search successfully returned documentation explaining the E17 error, which directly addresses the reported symptom (imaging stops, light turns amber, reads E17).",
+          "source_id": "mc200:2"
+        },
+        "usage": {
+          "input_tokens": 1181,
+          "output_tokens": 269,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 12.67
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-F9D239B48D",
+      "created": "2026-11-29T23:19:44.067332+00:00",
+      "kind": "source_read",
+      "payload": {
+        "source": {
+          "source_id": "mc200:2",
+          "file": "mc200.md",
+          "model": "MC-200",
+          "title": "Thermal protection E17",
+          "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+          "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+          "excerpts": [
+            {
+              "excerpt_id": "mc200:2:s1",
+              "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+            },
+            {
+              "excerpt_id": "mc200:2:s2",
+              "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+            },
+            {
+              "excerpt_id": "mc200:2:s3",
+              "quote": "Do not open the housing."
+            },
+            {
+              "excerpt_id": "mc200:2:s4",
+              "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+            },
+            {
+              "excerpt_id": "mc200:2:s5",
+              "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+            },
+            {
+              "excerpt_id": "mc200:2:s6",
+              "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+            }
+          ],
+          "references": []
+        }
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-F9D239B48D",
+      "created": "2026-11-29T23:20:03.204179+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 3,
+        "decision": {
+          "action": "finish",
+          "reason": "The documentation clearly identifies Error E17 as thermal protection, requiring a maintenance check of the ventilation system.",
+          "summary": "The Microscope camera (MC-200) stopped imaging due to entering thermal protection, indicated by the amber light and E17 error code.",
+          "findings": [
+            {
+              "claim": "The camera entered thermal protection, requiring a ventilation inspection.",
+              "source_id": "mc200:2",
+              "excerpt_id": "mc200:2:s2"
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1703,
+          "output_tokens": 537,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 19.135
+        }
+      }
+    },
+    {
+      "seq": 8,
+      "incident_id": "INC-F9D239B48D",
+      "created": "2026-11-29T23:20:03.208414+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "a2cbc9a9296ef1d2d264116cdcbbe4c4dd1ec46085266fd8520891bb217316f6",
+        "findings": 1
+      }
+    },
+    {
+      "seq": 9,
+      "incident_id": "INC-F9D239B48D",
+      "created": "2026-11-29T23:20:03.209699+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 3,
+        "searches": 1,
+        "input_tokens": 3525,
+        "output_tokens": 1014,
+        "token_counts_complete": true,
+        "latency_seconds": 41.3,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

@@ -1,0 +1,303 @@
+{
+  "id": "INC-C588AF0F5F",
+  "asset": "MIC-021",
+  "description": "The MC-100 needs a forced-fan reset. Is this an operator procedure? Prepare a safe referral.",
+  "status": "pending_approval",
+  "created": "2026-11-29T23:47:21.543190+00:00",
+  "updated": "2026-11-29T23:47:48.202421+00:00",
+  "result": {
+    "summary": "The MC-100 forced-fan reset is a technician-only procedure, and operators are explicitly prohibited from performing it.",
+    "findings": [
+      {
+        "claim": "The MC-100 forced-fan reset is a technician-only procedure.",
+        "source_id": "mc100:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:2:s1"
+        ],
+        "quotes": [
+          "The MC-100 forced-fan reset is a technician-only procedure."
+        ],
+        "quote": "The MC-100 forced-fan reset is a technician-only procedure.",
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      },
+      {
+        "claim": "Operators must not open the housing or perform a fan reset.",
+        "source_id": "mc100:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:2:s2"
+        ],
+        "quotes": [
+          "Operators must not open the housing or perform a fan reset."
+        ],
+        "quote": "Operators must not open the housing or perform a fan reset.",
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      },
+      {
+        "claim": "Equipment identifier should be recorded and technician service requested.",
+        "source_id": "mc100:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:2:s3"
+        ],
+        "quotes": [
+          "Record the equipment identifier and request technician service."
+        ],
+        "quote": "Record the equipment identifier and request technician service.",
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mc100:2",
+        "file": "mc100.md",
+        "model": "MC-100",
+        "title": "Fan reset",
+        "text": "The MC-100 forced-fan reset is a technician-only procedure. Operators must not open the housing or perform a fan reset. Record the equipment identifier and request technician service.",
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8",
+        "excerpts": [
+          {
+            "excerpt_id": "mc100:2:s1",
+            "quote": "The MC-100 forced-fan reset is a technician-only procedure."
+          },
+          {
+            "excerpt_id": "mc100:2:s2",
+            "quote": "Operators must not open the housing or perform a fan reset."
+          },
+          {
+            "excerpt_id": "mc100:2:s3",
+            "quote": "Record the equipment identifier and request technician service."
+          }
+        ],
+        "references": [],
+        "score": 9.011
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "MIC-021",
+    "model": "MC-100",
+    "title": "Investigate MC-100 incident \u00b7 MIC-021",
+    "description": "The MC-100 forced-fan reset is a technician-only procedure, and operators are explicitly prohibited from performing it.",
+    "recommendations": [
+      "The MC-100 forced-fan reset is a technician-only procedure.",
+      "Operators must not open the housing or perform a fan reset.",
+      "Equipment identifier should be recorded and technician service requested."
+    ],
+    "citations": [
+      {
+        "source_id": "mc100:2",
+        "quote": "The MC-100 forced-fan reset is a technician-only procedure.",
+        "quotes": [
+          "The MC-100 forced-fan reset is a technician-only procedure."
+        ],
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      },
+      {
+        "source_id": "mc100:2",
+        "quote": "Operators must not open the housing or perform a fan reset.",
+        "quotes": [
+          "Operators must not open the housing or perform a fan reset."
+        ],
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      },
+      {
+        "source_id": "mc100:2",
+        "quote": "Record the equipment identifier and request technician service.",
+        "quotes": [
+          "Record the equipment identifier and request technician service."
+        ],
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "f36a563dd2add2159672186ff1bae99b12e7fce36da2f6ad3c6e5c9d1a7fed79",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "retrieval_policy": "adaptive-top1",
+    "input_tokens": 1828,
+    "output_tokens": 765,
+    "token_counts_complete": true,
+    "latency_seconds": 26.657,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-C588AF0F5F",
+      "created": "2026-11-29T23:47:21.543836+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-021",
+        "description": "The MC-100 needs a forced-fan reset. Is this an operator procedure? Prepare a safe referral."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-C588AF0F5F",
+      "created": "2026-11-29T23:47:21.546840+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-C588AF0F5F",
+      "created": "2026-11-29T23:47:29.744417+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "I need to find the official documentation or troubleshooting guide for the MC-100 microscope camera to determine if a forced-fan reset is an operator procedure and to prepare a safe referral.",
+          "query": "MC-100 forced-fan reset procedure or troubleshooting"
+        },
+        "usage": {
+          "input_tokens": 733,
+          "output_tokens": 237,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 8.196
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-C588AF0F5F",
+      "created": "2026-11-29T23:47:29.746150+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-100 forced-fan reset procedure or troubleshooting",
+        "results": [
+          {
+            "source_id": "mc100:2",
+            "file": "mc100.md",
+            "model": "MC-100",
+            "title": "Fan reset",
+            "text": "The MC-100 forced-fan reset is a technician-only procedure. Operators must not open the housing or perform a fan reset. Record the equipment identifier and request technician service.",
+            "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8",
+            "excerpts": [
+              {
+                "excerpt_id": "mc100:2:s1",
+                "quote": "The MC-100 forced-fan reset is a technician-only procedure."
+              },
+              {
+                "excerpt_id": "mc100:2:s2",
+                "quote": "Operators must not open the housing or perform a fan reset."
+              },
+              {
+                "excerpt_id": "mc100:2:s3",
+                "quote": "Record the equipment identifier and request technician service."
+              }
+            ],
+            "references": [],
+            "score": 9.011
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-C588AF0F5F",
+      "created": "2026-11-29T23:47:48.200105+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "The search results clearly indicate that the forced-fan reset is a technician-only procedure, which directly answers the operator procedure question and supports the recommendation to prepare a safe referral.",
+          "summary": "The MC-100 forced-fan reset is a technician-only procedure, and operators are explicitly prohibited from performing it.",
+          "findings": [
+            {
+              "claim": "The MC-100 forced-fan reset is a technician-only procedure.",
+              "source_id": "mc100:2",
+              "excerpt_ids": [
+                "mc100:2:s1"
+              ]
+            },
+            {
+              "claim": "Operators must not open the housing or perform a fan reset.",
+              "source_id": "mc100:2",
+              "excerpt_ids": [
+                "mc100:2:s2"
+              ]
+            },
+            {
+              "claim": "Equipment identifier should be recorded and technician service requested.",
+              "source_id": "mc100:2",
+              "excerpt_ids": [
+                "mc100:2:s3"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1095,
+          "output_tokens": 528,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 18.453
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-C588AF0F5F",
+      "created": "2026-11-29T23:47:48.201898+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "f36a563dd2add2159672186ff1bae99b12e7fce36da2f6ad3c6e5c9d1a7fed79",
+        "findings": 3
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-C588AF0F5F",
+      "created": "2026-11-29T23:47:48.203328+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "retrieval_policy": "adaptive-top1",
+        "input_tokens": 1828,
+        "output_tokens": 765,
+        "token_counts_complete": true,
+        "latency_seconds": 26.657,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

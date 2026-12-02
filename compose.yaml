@@ -1,0 +1,24 @@
+services:
+  labops:
+    build: .
+    ports:
+      - "127.0.0.1:8766:8766"
+    volumes:
+      - labops-state:/state
+    environment:
+      LABOPS_PROVIDER: ${LABOPS_PROVIDER:-ollama}
+      LABOPS_BASE_URL: ${LABOPS_BASE_URL:-http://host.docker.internal:11434}
+      LABOPS_MODEL: ${LABOPS_MODEL:-gemma4:e2b-it-q4_K_M}
+      LABOPS_API_KEY: ${LABOPS_API_KEY:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 100
+    restart: unless-stopped
+volumes:
+  labops-state:

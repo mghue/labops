@@ -1,0 +1,333 @@
+{
+  "id": "INC-9233FD142B",
+  "asset": "MIC-021",
+  "description": "Someone says the MC-100 has the MC-200 E17 thermal fault. Is that supported by its manual?",
+  "status": "pending_approval",
+  "created": "2026-12-02T05:40:55.846311+00:00",
+  "updated": "2026-12-02T05:41:20.577435+00:00",
+  "result": {
+    "summary": "The MC-100 microscope camera does not implement the MC-200 E17 thermal diagnostic.",
+    "findings": [
+      {
+        "claim": "The MC-100 model does not implement the MC-200 E17 thermal diagnostic.",
+        "source_id": "mc100:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:1:s3"
+        ],
+        "quotes": [
+          "This model does not implement the MC-200 E17 thermal diagnostic."
+        ],
+        "quote": "This model does not implement the MC-200 E17 thermal diagnostic.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      },
+      {
+        "claim": "Procedures related to the MC-200 are not applicable to the MC-100.",
+        "source_id": "mc100:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc100:1:s4"
+        ],
+        "quotes": [
+          "Do not apply MC-200 procedures to the MC-100."
+        ],
+        "quote": "Do not apply MC-200 procedures to the MC-100.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mc100:1",
+        "file": "mc100.md",
+        "model": "MC-100",
+        "title": "Disconnect and amber indicator",
+        "text": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting. Record the capture mode and refer configuration review to a technician. This model does not implement the MC-200 E17 thermal diagnostic. Do not apply MC-200 procedures to the MC-100.",
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7",
+        "excerpts": [
+          {
+            "excerpt_id": "mc100:1:s1",
+            "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting."
+          },
+          {
+            "excerpt_id": "mc100:1:s2",
+            "quote": "Record the capture mode and refer configuration review to a technician."
+          },
+          {
+            "excerpt_id": "mc100:1:s3",
+            "quote": "This model does not implement the MC-200 E17 thermal diagnostic."
+          },
+          {
+            "excerpt_id": "mc100:1:s4",
+            "quote": "Do not apply MC-200 procedures to the MC-100."
+          }
+        ],
+        "references": [],
+        "score": 6.384
+      },
+      {
+        "source_id": "mc100:2",
+        "file": "mc100.md",
+        "model": "MC-100",
+        "title": "Fan reset",
+        "text": "The MC-100 forced-fan reset is a technician-only procedure. Operators must not open the housing or perform a fan reset. Record the equipment identifier and request technician service.",
+        "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8",
+        "excerpts": [
+          {
+            "excerpt_id": "mc100:2:s1",
+            "quote": "The MC-100 forced-fan reset is a technician-only procedure."
+          },
+          {
+            "excerpt_id": "mc100:2:s2",
+            "quote": "Operators must not open the housing or perform a fan reset."
+          },
+          {
+            "excerpt_id": "mc100:2:s3",
+            "quote": "Record the equipment identifier and request technician service."
+          }
+        ],
+        "references": [],
+        "score": 1.297
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "MIC-021",
+    "model": "MC-100",
+    "title": "Investigate MC-100 incident \u00b7 MIC-021",
+    "description": "The MC-100 microscope camera does not implement the MC-200 E17 thermal diagnostic.",
+    "recommendations": [
+      "The MC-100 model does not implement the MC-200 E17 thermal diagnostic.",
+      "Procedures related to the MC-200 are not applicable to the MC-100."
+    ],
+    "citations": [
+      {
+        "source_id": "mc100:1",
+        "quote": "This model does not implement the MC-200 E17 thermal diagnostic.",
+        "quotes": [
+          "This model does not implement the MC-200 E17 thermal diagnostic."
+        ],
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      },
+      {
+        "source_id": "mc100:1",
+        "quote": "Do not apply MC-200 procedures to the MC-100.",
+        "quotes": [
+          "Do not apply MC-200 procedures to the MC-100."
+        ],
+        "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "27f46d242d9b5a840a678f2504df7a65d03c39fe59ceb28d8098dbf22a8bde5d",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "retrieval_policy": "single-top3",
+    "input_tokens": 2183,
+    "output_tokens": 705,
+    "token_counts_complete": true,
+    "latency_seconds": 24.728,
+    "strategy": "one-shot",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false,
+      "structured_output": "schema"
+    },
+    "retrieved_sources": 2
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-9233FD142B",
+      "created": "2026-12-02T05:40:55.847171+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-021",
+        "description": "Someone says the MC-100 has the MC-200 E17 thermal fault. Is that supported by its manual?"
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-9233FD142B",
+      "created": "2026-12-02T05:40:55.850882+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "structured_output": "schema",
+        "strategy": "one-shot",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-9233FD142B",
+      "created": "2026-12-02T05:41:05.519437+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "Need to find documentation or troubleshooting information regarding the reported thermal fault (MC-200 E17) for the MC-100 model.",
+          "query": "MC-100 MC-200 E17 thermal fault"
+        },
+        "usage": {
+          "input_tokens": 738,
+          "output_tokens": 321,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.667
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-9233FD142B",
+      "created": "2026-12-02T05:41:05.521305+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-100 MC-200 E17 thermal fault",
+        "results": [
+          {
+            "source_id": "mc100:1",
+            "file": "mc100.md",
+            "model": "MC-100",
+            "title": "Disconnect and amber indicator",
+            "text": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting. Record the capture mode and refer configuration review to a technician. This model does not implement the MC-200 E17 thermal diagnostic. Do not apply MC-200 procedures to the MC-100.",
+            "sha256": "8f6739b90e7728382357f638ff009eada000027367852df21d3ca5e8ffb385a7",
+            "excerpts": [
+              {
+                "excerpt_id": "mc100:1:s1",
+                "quote": "On the MC-100, an amber indicator during a disconnect signals an unsupported capture-mode setting."
+              },
+              {
+                "excerpt_id": "mc100:1:s2",
+                "quote": "Record the capture mode and refer configuration review to a technician."
+              },
+              {
+                "excerpt_id": "mc100:1:s3",
+                "quote": "This model does not implement the MC-200 E17 thermal diagnostic."
+              },
+              {
+                "excerpt_id": "mc100:1:s4",
+                "quote": "Do not apply MC-200 procedures to the MC-100."
+              }
+            ],
+            "references": [],
+            "score": 6.384
+          },
+          {
+            "source_id": "mc100:2",
+            "file": "mc100.md",
+            "model": "MC-100",
+            "title": "Fan reset",
+            "text": "The MC-100 forced-fan reset is a technician-only procedure. Operators must not open the housing or perform a fan reset. Record the equipment identifier and request technician service.",
+            "sha256": "403192fadca06e089cfbf88b86ac7e14d21ac15b094069c8e108f51c907751a8",
+            "excerpts": [
+              {
+                "excerpt_id": "mc100:2:s1",
+                "quote": "The MC-100 forced-fan reset is a technician-only procedure."
+              },
+              {
+                "excerpt_id": "mc100:2:s2",
+                "quote": "Operators must not open the housing or perform a fan reset."
+              },
+              {
+                "excerpt_id": "mc100:2:s3",
+                "quote": "Record the equipment identifier and request technician service."
+              }
+            ],
+            "references": [],
+            "score": 1.297
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-9233FD142B",
+      "created": "2026-12-02T05:41:20.572082+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "The search results directly confirm that the MC-100 model does not implement the MC-200 E17 thermal diagnostic.",
+          "summary": "The MC-100 microscope camera does not implement the MC-200 E17 thermal diagnostic.",
+          "findings": [
+            {
+              "claim": "The MC-100 model does not implement the MC-200 E17 thermal diagnostic.",
+              "source_id": "mc100:1",
+              "excerpt_ids": [
+                "mc100:1:s3"
+              ]
+            },
+            {
+              "claim": "Procedures related to the MC-200 are not applicable to the MC-100.",
+              "source_id": "mc100:1",
+              "excerpt_ids": [
+                "mc100:1:s4"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1445,
+          "output_tokens": 384,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 15.048
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-9233FD142B",
+      "created": "2026-12-02T05:41:20.576092+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "27f46d242d9b5a840a678f2504df7a65d03c39fe59ceb28d8098dbf22a8bde5d",
+        "findings": 2
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-9233FD142B",
+      "created": "2026-12-02T05:41:20.579471+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "retrieval_policy": "single-top3",
+        "input_tokens": 2183,
+        "output_tokens": 705,
+        "token_counts_complete": true,
+        "latency_seconds": 24.728,
+        "strategy": "one-shot",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false,
+          "structured_output": "schema"
+        },
+        "retrieved_sources": 2
+      }
+    }
+  ],
+  "ticket": null
+}

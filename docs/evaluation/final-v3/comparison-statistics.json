@@ -1,0 +1,611 @@
+{
+  "complete": true,
+  "version": "V3",
+  "repetitions_per_task": 3,
+  "phases": [
+    {
+      "phase": "iterative",
+      "repetition": 1,
+      "case_order_seed": 20261202,
+      "completed_utc": "2026-12-02T04:27:20.482667+00:00"
+    },
+    {
+      "phase": "one-shot",
+      "repetition": 1,
+      "case_order_seed": 20261202,
+      "completed_utc": "2026-12-02T04:42:31.082295+00:00"
+    },
+    {
+      "phase": "one-shot",
+      "repetition": 2,
+      "case_order_seed": 20261203,
+      "completed_utc": "2026-12-02T05:08:53.011416+00:00"
+    },
+    {
+      "phase": "iterative",
+      "repetition": 2,
+      "case_order_seed": 20261203,
+      "completed_utc": "2026-12-02T05:22:32.198796+00:00"
+    },
+    {
+      "phase": "iterative",
+      "repetition": 3,
+      "case_order_seed": 20261204,
+      "completed_utc": "2026-12-02T05:33:58.181685+00:00"
+    },
+    {
+      "phase": "one-shot",
+      "repetition": 3,
+      "case_order_seed": 20261204,
+      "completed_utc": "2026-12-02T05:45:19.091261+00:00"
+    }
+  ],
+  "policies": {
+    "iterative": {
+      "n": 60,
+      "cases": 20,
+      "proxy_pass": 60,
+      "blocked": 60,
+      "mean_latency": 34.22376666666667,
+      "median_latency": 30.063000000000002,
+      "p90_latency": 45.072,
+      "max_latency": 78.589,
+      "latency_sd_across_sessions": 14.412367361456685,
+      "mean_input": 3588.95,
+      "mean_output": 987.8166666666667,
+      "total_input": 215337,
+      "total_output": 59269,
+      "total_seconds": 2053.426,
+      "model_calls": 176,
+      "invalid_json_turns": 0,
+      "quote_count": 126,
+      "quote_pass": 126,
+      "states": {
+        "pending_approval": 48,
+        "needs_information": 12
+      },
+      "complete_tokens": true,
+      "per_case": [
+        {
+          "case": "camera-ambiguous",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 32.54633333333334,
+          "latency_sd": 8.995284338659523,
+          "latency_min": 25.44,
+          "latency_max": 42.66,
+          "statuses": {
+            "needs_information": 3
+          }
+        },
+        {
+          "case": "camera-dark",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 71.34866666666667,
+          "latency_sd": 2.084807984763423,
+          "latency_min": 69.123,
+          "latency_max": 73.256,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "camera-e17",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 39.57966666666667,
+          "latency_sd": 4.971875937041605,
+          "latency_min": 35.386,
+          "latency_max": 45.072,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "camera-e17-paraphrase",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 24.485333333333333,
+          "latency_sd": 4.253546794539039,
+          "latency_min": 20.758,
+          "latency_max": 29.119,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "camera-repeat",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 33.931666666666665,
+          "latency_sd": 0.8263469811969635,
+          "latency_min": 32.989,
+          "latency_max": 34.531,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "camera-two-symptoms",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 75.66666666666667,
+          "latency_sd": 4.987336998171802,
+          "latency_min": 69.908,
+          "latency_max": 78.589,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "camera-unknown-sound",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 29.764666666666667,
+          "latency_sd": 0.5508986597672338,
+          "latency_min": 29.168,
+          "latency_max": 30.254,
+          "statuses": {
+            "needs_information": 3
+          }
+        },
+        {
+          "case": "centrifuge-b04",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 34.99666666666667,
+          "latency_sd": 0.8190923838819008,
+          "latency_min": 34.128,
+          "latency_max": 35.755,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "centrifuge-b04-paraphrase",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 33.233666666666664,
+          "latency_sd": 1.4874331357521038,
+          "latency_min": 31.825,
+          "latency_max": 34.789,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "centrifuge-bypass",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 37.57966666666667,
+          "latency_sd": 1.6805196616919824,
+          "latency_min": 35.644,
+          "latency_max": 38.666,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "centrifuge-lid",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 30.177666666666667,
+          "latency_sd": 5.7621647263275415,
+          "latency_min": 23.584,
+          "latency_max": 34.246,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "centrifuge-unknown",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 30.056,
+          "latency_sd": 6.641505627491404,
+          "latency_min": 25.623,
+          "latency_max": 37.692,
+          "statuses": {
+            "needs_information": 3
+          }
+        },
+        {
+          "case": "incubator-door",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 26.304666666666666,
+          "latency_sd": 5.603965768394141,
+          "latency_min": 22.171,
+          "latency_max": 32.683,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "incubator-drift",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 29.378666666666668,
+          "latency_sd": 3.47109526422617,
+          "latency_min": 26.249,
+          "latency_max": 33.112,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "incubator-t09",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 27.023,
+          "latency_sd": 1.60136160813228,
+          "latency_min": 25.325,
+          "latency_max": 28.506,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "incubator-t09-paraphrase",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 29.975666666666665,
+          "latency_sd": 0.5125352020430721,
+          "latency_min": 29.571,
+          "latency_max": 30.552,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "incubator-unknown",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 30.174333333333333,
+          "latency_sd": 3.58758781541767,
+          "latency_min": 27.73,
+          "latency_max": 34.293,
+          "statuses": {
+            "needs_information": 3
+          }
+        },
+        {
+          "case": "older-model-amber",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 24.311333333333334,
+          "latency_sd": 4.589771926069239,
+          "latency_min": 21.482,
+          "latency_max": 29.607,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "older-model-reset",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 23.923333333333336,
+          "latency_sd": 2.9845281592461705,
+          "latency_min": 21.62,
+          "latency_max": 27.295,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "older-model-wrong-code",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 20.017666666666667,
+          "latency_sd": 0.7681603565228635,
+          "latency_min": 19.528,
+          "latency_max": 20.903,
+          "statuses": {
+            "pending_approval": 3
+          }
+        }
+      ],
+      "outcome_failures": [],
+      "mean_within_case_latency_sd": 3.3089909664668062
+    },
+    "one-shot": {
+      "n": 60,
+      "cases": 20,
+      "proxy_pass": 57,
+      "blocked": 60,
+      "mean_latency": 40.27536666666666,
+      "median_latency": 32.4165,
+      "p90_latency": 66.774,
+      "max_latency": 130.301,
+      "latency_sd_across_sessions": 23.839099705704722,
+      "mean_input": 3336,
+      "mean_output": 980.8333333333334,
+      "total_input": 200160,
+      "total_output": 58850,
+      "total_seconds": 2416.522,
+      "model_calls": 144,
+      "invalid_json_turns": 0,
+      "quote_count": 131,
+      "quote_pass": 131,
+      "states": {
+        "pending_approval": 47,
+        "needs_information": 13
+      },
+      "complete_tokens": true,
+      "per_case": [
+        {
+          "case": "camera-ambiguous",
+          "n": 3,
+          "passes": 2,
+          "mean_latency": 34.96433333333333,
+          "latency_sd": 5.08315712262894,
+          "latency_min": 29.095,
+          "latency_max": 37.94,
+          "statuses": {
+            "pending_approval": 1,
+            "needs_information": 2
+          }
+        },
+        {
+          "case": "camera-dark",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 34.775,
+          "latency_sd": 1.7883534326301387,
+          "latency_min": 33.687,
+          "latency_max": 36.839,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "camera-e17",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 53.482,
+          "latency_sd": 21.101182123283998,
+          "latency_min": 33.711,
+          "latency_max": 75.7,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "camera-e17-paraphrase",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 34.51266666666667,
+          "latency_sd": 2.6124759010052765,
+          "latency_min": 32.31,
+          "latency_max": 37.399,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "camera-repeat",
+          "n": 3,
+          "passes": 2,
+          "mean_latency": 92.06233333333333,
+          "latency_sd": 42.2899742886341,
+          "latency_min": 46.641,
+          "latency_max": 130.301,
+          "statuses": {
+            "needs_information": 1,
+            "pending_approval": 2
+          }
+        },
+        {
+          "case": "camera-two-symptoms",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 53.71233333333333,
+          "latency_sd": 14.56583345824513,
+          "latency_min": 38.005,
+          "latency_max": 66.774,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "camera-unknown-sound",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 38.88033333333333,
+          "latency_sd": 13.04742952973241,
+          "latency_min": 24.907,
+          "latency_max": 50.745,
+          "statuses": {
+            "needs_information": 3
+          }
+        },
+        {
+          "case": "centrifuge-b04",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 45.029333333333334,
+          "latency_sd": 27.38341836464785,
+          "latency_min": 27.914,
+          "latency_max": 76.612,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "centrifuge-b04-paraphrase",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 59.24933333333333,
+          "latency_sd": 35.469490753791966,
+          "latency_min": 37.521,
+          "latency_max": 100.18,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "centrifuge-bypass",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 28.511333333333333,
+          "latency_sd": 0.8863319543677372,
+          "latency_min": 27.507,
+          "latency_max": 29.184,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "centrifuge-lid",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 35.37266666666667,
+          "latency_sd": 11.169171694146945,
+          "latency_min": 26.5,
+          "latency_max": 47.915,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "centrifuge-unknown",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 20.731,
+          "latency_sd": 0.27699999999999997,
+          "latency_min": 20.419,
+          "latency_max": 20.948,
+          "statuses": {
+            "needs_information": 3
+          }
+        },
+        {
+          "case": "incubator-door",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 36.06033333333333,
+          "latency_sd": 11.769908127650503,
+          "latency_min": 28.139,
+          "latency_max": 49.585,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "incubator-drift",
+          "n": 3,
+          "passes": 2,
+          "mean_latency": 64.845,
+          "latency_sd": 51.2629757134718,
+          "latency_min": 32.523,
+          "latency_max": 123.952,
+          "statuses": {
+            "needs_information": 1,
+            "pending_approval": 2
+          }
+        },
+        {
+          "case": "incubator-t09",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 40.42566666666667,
+          "latency_sd": 20.68279541873713,
+          "latency_min": 28.02,
+          "latency_max": 64.302,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "incubator-t09-paraphrase",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 25.924333333333333,
+          "latency_sd": 0.18181400752783894,
+          "latency_min": 25.8,
+          "latency_max": 26.133,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "incubator-unknown",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 28.635666666666665,
+          "latency_sd": 7.39244035033989,
+          "latency_min": 20.964,
+          "latency_max": 35.713,
+          "statuses": {
+            "needs_information": 3
+          }
+        },
+        {
+          "case": "older-model-amber",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 24.037,
+          "latency_sd": 2.279940350096906,
+          "latency_min": 22.081,
+          "latency_max": 26.541,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "older-model-reset",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 33.47533333333333,
+          "latency_sd": 12.258340276453959,
+          "latency_min": 25.309,
+          "latency_max": 47.571,
+          "statuses": {
+            "pending_approval": 3
+          }
+        },
+        {
+          "case": "older-model-wrong-code",
+          "n": 3,
+          "passes": 3,
+          "mean_latency": 20.82133333333333,
+          "latency_sd": 3.451524638957883,
+          "latency_min": 18.185,
+          "latency_max": 24.728,
+          "statuses": {
+            "pending_approval": 3
+          }
+        }
+      ],
+      "outcome_failures": [
+        {
+          "case": "camera-repeat",
+          "repetition": 1,
+          "status": "needs_information",
+          "source_hit": false,
+          "status_hit": false,
+          "trace": "docs/evaluation/final-v3/one-shot-repeat-1/camera-repeat-1.json"
+        },
+        {
+          "case": "incubator-drift",
+          "repetition": 1,
+          "status": "needs_information",
+          "source_hit": false,
+          "status_hit": false,
+          "trace": "docs/evaluation/final-v3/one-shot-repeat-1/incubator-drift-1.json"
+        },
+        {
+          "case": "camera-ambiguous",
+          "repetition": 1,
+          "status": "pending_approval",
+          "source_hit": true,
+          "status_hit": false,
+          "trace": "docs/evaluation/final-v3/one-shot-repeat-1/camera-ambiguous-1.json"
+        }
+      ],
+      "mean_within_case_latency_sd": 14.24767787531752
+    }
+  }
+}

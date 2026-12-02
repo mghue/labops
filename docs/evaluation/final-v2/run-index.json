@@ -1,0 +1,10 @@
+{
+  "started_utc": "20261129T234210Z",
+  "protocol": "20 fixed cases x one run for each policy; then three actual injection attacks on final code",
+  "directories": {
+    "iterative": "evals/runs/final-v2-20261129T234210Z/iterative",
+    "one-shot": "evals/runs/final-v2-20261129T234210Z/one-shot",
+    "adversarial": "evals/runs/20261130T000600Z-adversarial"
+  },
+  "finished_utc": "2026-11-30T00:09:12.024171+00:00"
+}

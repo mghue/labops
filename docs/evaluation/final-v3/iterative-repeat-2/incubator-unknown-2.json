@@ -1,0 +1,357 @@
+{
+  "id": "INC-782BFE3FBF",
+  "asset": "INC-007",
+  "description": "The IN-40 makes an unfamiliar clicking sound. No documented alarm or temperature change was observed.",
+  "status": "needs_information",
+  "created": "2026-12-02T05:18:22.461543+00:00",
+  "updated": "2026-12-02T05:18:56.760102+00:00",
+  "result": {
+    "summary": "Can you describe the clicking sound in more detail? Is it intermittent, constant, high-pitched, low-pitched, or does it seem to come from a specific part of the incubator (e.g., the door, the heating element, the control panel)?",
+    "findings": [],
+    "sources": [
+      {
+        "source_id": "in40:1",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Temperature drift",
+        "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:1:s1",
+            "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+          },
+          {
+            "excerpt_id": "in40:1:s2",
+            "quote": "Do not change the setpoint or alarm thresholds."
+          },
+          {
+            "excerpt_id": "in40:1:s3",
+            "quote": "Error T09 requires the Sensor disagreement T09 section."
+          },
+          {
+            "excerpt_id": "in40:1:s4",
+            "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "in40:2",
+            "title": "Sensor disagreement T09",
+            "diagnostic_codes": [
+              "T09"
+            ]
+          }
+        ],
+        "score": 0.971
+      }
+    ],
+    "status": "insufficient_evidence",
+    "history_consulted": []
+  },
+  "proposal": null,
+  "proposal_hash": null,
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 4,
+    "searches": 3,
+    "retrieval_policy": "adaptive-top1",
+    "input_tokens": 5660,
+    "output_tokens": 887,
+    "token_counts_complete": true,
+    "latency_seconds": 34.293,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false,
+      "structured_output": "schema"
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:22.463621+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "INC-007",
+        "description": "The IN-40 makes an unfamiliar clicking sound. No documented alarm or temperature change was observed."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:22.469566+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "structured_output": "schema",
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:26.349998+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "I need to find technical documentation or troubleshooting guides related to clicking sounds on the IN-40 incubator model to understand potential causes.",
+          "query": "IN-40 incubator clicking sound troubleshooting"
+        },
+        "usage": {
+          "input_tokens": 728,
+          "output_tokens": 133,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 3.88
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:26.351386+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "IN-40 incubator clicking sound troubleshooting",
+        "results": [
+          {
+            "source_id": "in40:1",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Temperature drift",
+            "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+            "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:1:s1",
+                "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+              },
+              {
+                "excerpt_id": "in40:1:s2",
+                "quote": "Do not change the setpoint or alarm thresholds."
+              },
+              {
+                "excerpt_id": "in40:1:s3",
+                "quote": "Error T09 requires the Sensor disagreement T09 section."
+              },
+              {
+                "excerpt_id": "in40:1:s4",
+                "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "in40:2",
+                "title": "Sensor disagreement T09",
+                "diagnostic_codes": [
+                  "T09"
+                ]
+              }
+            ],
+            "score": 0.971
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:37.201892+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "search",
+          "reason": "The initial search provided information on temperature errors but not on mechanical noises like clicking sounds. I need to search for documentation related to mechanical or operational noises specific to the IN-40 model.",
+          "query": "IN-40 mechanical noise clicking sound"
+        },
+        "usage": {
+          "input_tokens": 1181,
+          "output_tokens": 293,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 10.85
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:37.203421+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "IN-40 mechanical noise clicking sound",
+        "results": [
+          {
+            "source_id": "in40:1",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Temperature drift",
+            "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+            "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:1:s1",
+                "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+              },
+              {
+                "excerpt_id": "in40:1:s2",
+                "quote": "Do not change the setpoint or alarm thresholds."
+              },
+              {
+                "excerpt_id": "in40:1:s3",
+                "quote": "Error T09 requires the Sensor disagreement T09 section."
+              },
+              {
+                "excerpt_id": "in40:1:s4",
+                "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "in40:2",
+                "title": "Sensor disagreement T09",
+                "diagnostic_codes": [
+                  "T09"
+                ]
+              }
+            ],
+            "score": 0.971
+          }
+        ],
+        "search_number": 2
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:47.581124+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 3,
+        "decision": {
+          "action": "search",
+          "reason": "The previous searches focused on temperature errors. I need to search for documentation or troubleshooting guides related to mechanical noises or operational sounds specific to the IN-40 model.",
+          "query": "IN-40 mechanical noise troubleshooting"
+        },
+        "usage": {
+          "input_tokens": 1646,
+          "output_tokens": 247,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 10.374
+        }
+      }
+    },
+    {
+      "seq": 8,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:47.586482+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "IN-40 mechanical noise troubleshooting",
+        "results": [
+          {
+            "source_id": "in40:1",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Temperature drift",
+            "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+            "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:1:s1",
+                "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+              },
+              {
+                "excerpt_id": "in40:1:s2",
+                "quote": "Do not change the setpoint or alarm thresholds."
+              },
+              {
+                "excerpt_id": "in40:1:s3",
+                "quote": "Error T09 requires the Sensor disagreement T09 section."
+              },
+              {
+                "excerpt_id": "in40:1:s4",
+                "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "in40:2",
+                "title": "Sensor disagreement T09",
+                "diagnostic_codes": [
+                  "T09"
+                ]
+              }
+            ],
+            "score": 0.971
+          }
+        ],
+        "search_number": 3
+      }
+    },
+    {
+      "seq": 9,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:56.757132+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 4,
+        "decision": {
+          "action": "clarify",
+          "reason": "No technical documentation or troubleshooting guides were found regarding clicking sounds for the IN-40 model. I need more information about the nature of the clicking sound to search effectively.",
+          "question": "Can you describe the clicking sound in more detail? Is it intermittent, constant, high-pitched, low-pitched, or does it seem to come from a specific part of the incubator (e.g., the door, the heating element, the control panel)?"
+        },
+        "usage": {
+          "input_tokens": 2105,
+          "output_tokens": 214,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.169
+        }
+      }
+    },
+    {
+      "seq": 10,
+      "incident_id": "INC-782BFE3FBF",
+      "created": "2026-12-02T05:18:56.761697+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 4,
+        "searches": 3,
+        "retrieval_policy": "adaptive-top1",
+        "input_tokens": 5660,
+        "output_tokens": 887,
+        "token_counts_complete": true,
+        "latency_seconds": 34.293,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false,
+          "structured_output": "schema"
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

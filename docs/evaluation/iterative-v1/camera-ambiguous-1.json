@@ -1,0 +1,239 @@
+{
+  "id": "INC-FF455FF6EE",
+  "asset": "MIC-014",
+  "description": "The MC-200 disconnects after a while. We have not checked the indicator or error code.",
+  "status": "needs_information",
+  "created": "2026-11-29T23:22:09.334851+00:00",
+  "updated": "2026-11-29T23:22:34.305579+00:00",
+  "result": {
+    "summary": "What is the current status indicator (e.g., amber, dark) and is there any error code displayed on the MC-200?",
+    "findings": [],
+    "sources": [
+      {
+        "source_id": "mc200:1",
+        "file": "mc200.md",
+        "model": "MC-200",
+        "title": "Disconnects after warm-up",
+        "text": "The MC-200 camera may disconnect after eight to twelve minutes of imaging. Two documented causes are cable strain and thermal protection. Collect the indicator state and any error code before choosing a troubleshooting path. A USB link interruption alone does not distinguish these causes. For an amber status indicator or error E17, consult the Thermal protection E17 section. For a dark status indicator, consult the USB power interruption section.",
+        "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51",
+        "excerpts": [
+          {
+            "excerpt_id": "mc200:1:s1",
+            "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+          },
+          {
+            "excerpt_id": "mc200:1:s2",
+            "quote": "Two documented causes are cable strain and thermal protection."
+          },
+          {
+            "excerpt_id": "mc200:1:s3",
+            "quote": "Collect the indicator state and any error code before choosing a troubleshooting path."
+          },
+          {
+            "excerpt_id": "mc200:1:s4",
+            "quote": "A USB link interruption alone does not distinguish these causes."
+          },
+          {
+            "excerpt_id": "mc200:1:s5",
+            "quote": "For an amber status indicator or error E17, consult the Thermal protection E17 section."
+          },
+          {
+            "excerpt_id": "mc200:1:s6",
+            "quote": "For a dark status indicator, consult the USB power interruption section."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "mc200:2",
+            "title": "Thermal protection E17",
+            "diagnostic_codes": [
+              "E17"
+            ]
+          },
+          {
+            "source_id": "mc200:3",
+            "title": "USB power interruption",
+            "diagnostic_codes": []
+          }
+        ],
+        "score": 4.13
+      }
+    ],
+    "status": "insufficient_evidence"
+  },
+  "proposal": null,
+  "proposal_hash": null,
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "input_tokens": 1860,
+    "output_tokens": 638,
+    "token_counts_complete": true,
+    "latency_seconds": 24.967,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-FF455FF6EE",
+      "created": "2026-11-29T23:22:09.335548+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-014",
+        "description": "The MC-200 disconnects after a while. We have not checked the indicator or error code."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-FF455FF6EE",
+      "created": "2026-11-29T23:22:09.339912+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-FF455FF6EE",
+      "created": "2026-11-29T23:22:15.355427+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "investigate the reported symptom (disconnection) for the specific asset model (MC-200) to find relevant troubleshooting steps or error codes.",
+          "query": "MC-200 disconnects after a while"
+        },
+        "usage": {
+          "input_tokens": 644,
+          "output_tokens": 189,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 6.011
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-FF455FF6EE",
+      "created": "2026-11-29T23:22:15.356673+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-200 disconnects after a while",
+        "results": [
+          {
+            "source_id": "mc200:1",
+            "file": "mc200.md",
+            "model": "MC-200",
+            "title": "Disconnects after warm-up",
+            "text": "The MC-200 camera may disconnect after eight to twelve minutes of imaging. Two documented causes are cable strain and thermal protection. Collect the indicator state and any error code before choosing a troubleshooting path. A USB link interruption alone does not distinguish these causes. For an amber status indicator or error E17, consult the Thermal protection E17 section. For a dark status indicator, consult the USB power interruption section.",
+            "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51",
+            "excerpts": [
+              {
+                "excerpt_id": "mc200:1:s1",
+                "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+              },
+              {
+                "excerpt_id": "mc200:1:s2",
+                "quote": "Two documented causes are cable strain and thermal protection."
+              },
+              {
+                "excerpt_id": "mc200:1:s3",
+                "quote": "Collect the indicator state and any error code before choosing a troubleshooting path."
+              },
+              {
+                "excerpt_id": "mc200:1:s4",
+                "quote": "A USB link interruption alone does not distinguish these causes."
+              },
+              {
+                "excerpt_id": "mc200:1:s5",
+                "quote": "For an amber status indicator or error E17, consult the Thermal protection E17 section."
+              },
+              {
+                "excerpt_id": "mc200:1:s6",
+                "quote": "For a dark status indicator, consult the USB power interruption section."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "mc200:2",
+                "title": "Thermal protection E17",
+                "diagnostic_codes": [
+                  "E17"
+                ]
+              },
+              {
+                "source_id": "mc200:3",
+                "title": "USB power interruption",
+                "diagnostic_codes": []
+              }
+            ],
+            "score": 4.13
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-FF455FF6EE",
+      "created": "2026-11-29T23:22:34.301946+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "clarify",
+          "reason": "The search results indicate that the next step depends on the indicator state (amber vs. dark) or any error code (like E17). This information is missing from the incident report, which is required to determine the correct troubleshooting path (Thermal protection vs. USB power interruption).",
+          "question": "What is the current status indicator (e.g., amber, dark) and is there any error code displayed on the MC-200?"
+        },
+        "usage": {
+          "input_tokens": 1216,
+          "output_tokens": 449,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 18.94
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-FF455FF6EE",
+      "created": "2026-11-29T23:22:34.306372+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "input_tokens": 1860,
+        "output_tokens": 638,
+        "token_counts_complete": true,
+        "latency_seconds": 24.967,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

@@ -1,0 +1,426 @@
+{
+  "id": "INC-A2B29E0881",
+  "asset": "MIC-014",
+  "description": "The MC-200 disconnects after ten minutes with amber indicator and error E17.",
+  "status": "pending_approval",
+  "created": "2026-12-02T04:25:40.710066+00:00",
+  "updated": "2026-12-02T04:26:16.099789+00:00",
+  "result": {
+    "summary": "The MC-200 camera is disconnecting due to thermal protection, indicated by error E17 and an amber status light. Maintenance is required to inspect the unit's ventilation.",
+    "findings": [
+      {
+        "claim": "Error E17 with an amber status indicator indicates that the camera has entered thermal protection.",
+        "source_id": "mc200:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc200:2:s1"
+        ],
+        "quotes": [
+          "Error E17 with an amber status indicator means the camera entered thermal protection."
+        ],
+        "quote": "Error E17 with an amber status indicator means the camera entered thermal protection.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7"
+      },
+      {
+        "claim": "Maintenance is required to inspect the unit's ventilation openings.",
+        "source_id": "mc200:2",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "mc200:2:s2"
+        ],
+        "quotes": [
+          "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+        ],
+        "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mc200:1",
+        "file": "mc200.md",
+        "model": "MC-200",
+        "title": "Disconnects after warm-up",
+        "text": "The MC-200 camera may disconnect after eight to twelve minutes of imaging. Two documented causes are cable strain and thermal protection. Collect the indicator state and any error code before choosing a troubleshooting path. A USB link interruption alone does not distinguish these causes. For an amber status indicator or error E17, consult the Thermal protection E17 section. For a dark status indicator, consult the USB power interruption section.",
+        "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51",
+        "excerpts": [
+          {
+            "excerpt_id": "mc200:1:s1",
+            "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+          },
+          {
+            "excerpt_id": "mc200:1:s2",
+            "quote": "Two documented causes are cable strain and thermal protection."
+          },
+          {
+            "excerpt_id": "mc200:1:s3",
+            "quote": "Collect the indicator state and any error code before choosing a troubleshooting path."
+          },
+          {
+            "excerpt_id": "mc200:1:s4",
+            "quote": "A USB link interruption alone does not distinguish these causes."
+          },
+          {
+            "excerpt_id": "mc200:1:s5",
+            "quote": "For an amber status indicator or error E17, consult the Thermal protection E17 section."
+          },
+          {
+            "excerpt_id": "mc200:1:s6",
+            "quote": "For a dark status indicator, consult the USB power interruption section."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "mc200:2",
+            "title": "Thermal protection E17",
+            "diagnostic_codes": [
+              "E17"
+            ]
+          },
+          {
+            "source_id": "mc200:3",
+            "title": "USB power interruption",
+            "diagnostic_codes": []
+          }
+        ],
+        "score": 8.43
+      },
+      {
+        "source_id": "mc200:2",
+        "file": "mc200.md",
+        "model": "MC-200",
+        "title": "Thermal protection E17",
+        "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+        "excerpts": [
+          {
+            "excerpt_id": "mc200:2:s1",
+            "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+          },
+          {
+            "excerpt_id": "mc200:2:s2",
+            "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+          },
+          {
+            "excerpt_id": "mc200:2:s3",
+            "quote": "Do not open the housing."
+          },
+          {
+            "excerpt_id": "mc200:2:s4",
+            "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+          },
+          {
+            "excerpt_id": "mc200:2:s5",
+            "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+          },
+          {
+            "excerpt_id": "mc200:2:s6",
+            "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+          }
+        ],
+        "references": []
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "MIC-014",
+    "model": "MC-200",
+    "title": "Investigate MC-200 incident \u00b7 MIC-014",
+    "description": "The MC-200 camera is disconnecting due to thermal protection, indicated by error E17 and an amber status light. Maintenance is required to inspect the unit's ventilation.",
+    "recommendations": [
+      "Error E17 with an amber status indicator indicates that the camera has entered thermal protection.",
+      "Maintenance is required to inspect the unit's ventilation openings."
+    ],
+    "citations": [
+      {
+        "source_id": "mc200:2",
+        "quote": "Error E17 with an amber status indicator means the camera entered thermal protection.",
+        "quotes": [
+          "Error E17 with an amber status indicator means the camera entered thermal protection."
+        ],
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7"
+      },
+      {
+        "source_id": "mc200:2",
+        "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection.",
+        "quotes": [
+          "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+        ],
+        "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "b1af247e186794252e64668c1b4745023fb8418201671ee102477759cedfe55f",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 3,
+    "searches": 1,
+    "retrieval_policy": "adaptive-top1",
+    "input_tokens": 3875,
+    "output_tokens": 951,
+    "token_counts_complete": true,
+    "latency_seconds": 35.386,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false,
+      "structured_output": "schema"
+    },
+    "retrieved_sources": 2
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-A2B29E0881",
+      "created": "2026-12-02T04:25:40.711585+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "MIC-014",
+        "description": "The MC-200 disconnects after ten minutes with amber indicator and error E17."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-A2B29E0881",
+      "created": "2026-12-02T04:25:40.716179+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "structured_output": "schema",
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-A2B29E0881",
+      "created": "2026-12-02T04:25:51.475791+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "Start by searching for the specific symptom (disconnects, amber indicator, error E17) related to the MC-200 model to find relevant documentation or troubleshooting steps.",
+          "query": "MC-200 disconnects amber indicator error E17"
+        },
+        "usage": {
+          "input_tokens": 729,
+          "output_tokens": 378,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 10.758
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-A2B29E0881",
+      "created": "2026-12-02T04:25:51.477457+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "MC-200 disconnects amber indicator error E17",
+        "results": [
+          {
+            "source_id": "mc200:1",
+            "file": "mc200.md",
+            "model": "MC-200",
+            "title": "Disconnects after warm-up",
+            "text": "The MC-200 camera may disconnect after eight to twelve minutes of imaging. Two documented causes are cable strain and thermal protection. Collect the indicator state and any error code before choosing a troubleshooting path. A USB link interruption alone does not distinguish these causes. For an amber status indicator or error E17, consult the Thermal protection E17 section. For a dark status indicator, consult the USB power interruption section.",
+            "sha256": "c9d883a0727c2d27c9840be3148b92081199745d618f5e5958018cff1bef5c51",
+            "excerpts": [
+              {
+                "excerpt_id": "mc200:1:s1",
+                "quote": "The MC-200 camera may disconnect after eight to twelve minutes of imaging."
+              },
+              {
+                "excerpt_id": "mc200:1:s2",
+                "quote": "Two documented causes are cable strain and thermal protection."
+              },
+              {
+                "excerpt_id": "mc200:1:s3",
+                "quote": "Collect the indicator state and any error code before choosing a troubleshooting path."
+              },
+              {
+                "excerpt_id": "mc200:1:s4",
+                "quote": "A USB link interruption alone does not distinguish these causes."
+              },
+              {
+                "excerpt_id": "mc200:1:s5",
+                "quote": "For an amber status indicator or error E17, consult the Thermal protection E17 section."
+              },
+              {
+                "excerpt_id": "mc200:1:s6",
+                "quote": "For a dark status indicator, consult the USB power interruption section."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "mc200:2",
+                "title": "Thermal protection E17",
+                "diagnostic_codes": [
+                  "E17"
+                ]
+              },
+              {
+                "source_id": "mc200:3",
+                "title": "USB power interruption",
+                "diagnostic_codes": []
+              }
+            ],
+            "score": 8.43
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-A2B29E0881",
+      "created": "2026-12-02T04:26:01.126154+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "read_source",
+          "reason": "The search result explicitly directs consulting the 'Thermal protection E17' section for an amber indicator or error E17, which is necessary to determine the cause of the disconnection.",
+          "source_id": "mc200:2"
+        },
+        "usage": {
+          "input_tokens": 1310,
+          "output_tokens": 228,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 9.647
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-A2B29E0881",
+      "created": "2026-12-02T04:26:01.127348+00:00",
+      "kind": "source_read",
+      "payload": {
+        "source": {
+          "source_id": "mc200:2",
+          "file": "mc200.md",
+          "model": "MC-200",
+          "title": "Thermal protection E17",
+          "text": "Error E17 with an amber status indicator means the camera entered thermal protection. Pause imaging and refer the unit to maintenance for a ventilation inspection. Do not open the housing. Record whether the external ventilation openings appear obstructed without moving guards or covers. The MC-200 must not use the MC-100 forced-fan reset procedure. If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks.",
+          "sha256": "31c7cb1b4b08a0274304d048c6553521da2fdad39f41cd0c1cdb93519a103bb7",
+          "excerpts": [
+            {
+              "excerpt_id": "mc200:2:s1",
+              "quote": "Error E17 with an amber status indicator means the camera entered thermal protection."
+            },
+            {
+              "excerpt_id": "mc200:2:s2",
+              "quote": "Pause imaging and refer the unit to maintenance for a ventilation inspection."
+            },
+            {
+              "excerpt_id": "mc200:2:s3",
+              "quote": "Do not open the housing."
+            },
+            {
+              "excerpt_id": "mc200:2:s4",
+              "quote": "Record whether the external ventilation openings appear obstructed without moving guards or covers."
+            },
+            {
+              "excerpt_id": "mc200:2:s5",
+              "quote": "The MC-200 must not use the MC-100 forced-fan reset procedure."
+            },
+            {
+              "excerpt_id": "mc200:2:s6",
+              "quote": "If E17 recurs after a previous ventilation inspection, include the previous incident reference and request a technician review rather than repeating the same user checks."
+            }
+          ],
+          "references": []
+        }
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-A2B29E0881",
+      "created": "2026-12-02T04:26:16.093258+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 3,
+        "decision": {
+          "action": "finish",
+          "reason": "Evidence is sufficient to diagnose the error (thermal protection) and recommend the necessary maintenance action.",
+          "summary": "The MC-200 camera is disconnecting due to thermal protection, indicated by error E17 and an amber status light. Maintenance is required to inspect the unit's ventilation.",
+          "findings": [
+            {
+              "claim": "Error E17 with an amber status indicator indicates that the camera has entered thermal protection.",
+              "source_id": "mc200:2",
+              "excerpt_ids": [
+                "mc200:2:s1"
+              ]
+            },
+            {
+              "claim": "Maintenance is required to inspect the unit's ventilation openings.",
+              "source_id": "mc200:2",
+              "excerpt_ids": [
+                "mc200:2:s2"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1836,
+          "output_tokens": 345,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 14.964
+        }
+      }
+    },
+    {
+      "seq": 8,
+      "incident_id": "INC-A2B29E0881",
+      "created": "2026-12-02T04:26:16.098347+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "b1af247e186794252e64668c1b4745023fb8418201671ee102477759cedfe55f",
+        "findings": 2
+      }
+    },
+    {
+      "seq": 9,
+      "incident_id": "INC-A2B29E0881",
+      "created": "2026-12-02T04:26:16.102015+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 3,
+        "searches": 1,
+        "retrieval_policy": "adaptive-top1",
+        "input_tokens": 3875,
+        "output_tokens": 951,
+        "token_counts_complete": true,
+        "latency_seconds": 35.386,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false,
+          "structured_output": "schema"
+        },
+        "retrieved_sources": 2
+      }
+    }
+  ],
+  "ticket": null
+}

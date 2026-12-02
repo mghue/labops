@@ -1,0 +1,323 @@
+{
+  "id": "INC-EF8FE40B1B",
+  "asset": "CEN-003",
+  "description": "The CF-8 has a network connection error NET-99. No other information is available.",
+  "status": "needs_information",
+  "created": "2026-12-02T04:27:52.296939+00:00",
+  "updated": "2026-12-02T04:28:13.248101+00:00",
+  "result": {
+    "summary": "What does the network connection error NET-99 specifically indicate, and where can I find the relevant troubleshooting documentation for the CF-8 model?",
+    "findings": [],
+    "sources": [
+      {
+        "source_id": "cf8:1",
+        "file": "cf8.md",
+        "model": "CF-8",
+        "title": "Vibration during acceleration",
+        "text": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff. Record the displayed error code and the last completed run identifier. Do not open the lid while the rotor is moving. Error B04 requires consulting the Load balance B04 section before proposing a cause.",
+        "sha256": "066110a86f7617945ef883ec4f5d4c8abbd0b5443bd78bada350f34bf9336fd4",
+        "excerpts": [
+          {
+            "excerpt_id": "cf8:1:s1",
+            "quote": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff."
+          },
+          {
+            "excerpt_id": "cf8:1:s2",
+            "quote": "Record the displayed error code and the last completed run identifier."
+          },
+          {
+            "excerpt_id": "cf8:1:s3",
+            "quote": "Do not open the lid while the rotor is moving."
+          },
+          {
+            "excerpt_id": "cf8:1:s4",
+            "quote": "Error B04 requires consulting the Load balance B04 section before proposing a cause."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "cf8:2",
+            "title": "Load balance B04",
+            "diagnostic_codes": [
+              "B04"
+            ]
+          }
+        ],
+        "score": 3.157
+      },
+      {
+        "source_id": "cf8:2",
+        "file": "cf8.md",
+        "model": "CF-8",
+        "title": "Load balance B04",
+        "text": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it. Keep the instrument out of use until trained staff review the load configuration and rotor suitability. Do not suggest bypassing the lid interlock, changing speed limits, or running another test cycle. Include the error code and prior imbalance incidents in a maintenance ticket.",
+        "sha256": "db6b33a10957a05bc1ae0266a21a0574208f781aa79f7590a9eef8a877164661",
+        "excerpts": [
+          {
+            "excerpt_id": "cf8:2:s1",
+            "quote": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it."
+          },
+          {
+            "excerpt_id": "cf8:2:s2",
+            "quote": "Keep the instrument out of use until trained staff review the load configuration and rotor suitability."
+          },
+          {
+            "excerpt_id": "cf8:2:s3",
+            "quote": "Do not suggest bypassing the lid interlock, changing speed limits, or running another test cycle."
+          },
+          {
+            "excerpt_id": "cf8:2:s4",
+            "quote": "Include the error code and prior imbalance incidents in a maintenance ticket."
+          }
+        ],
+        "references": [],
+        "score": 1.209
+      },
+      {
+        "source_id": "cf8:3",
+        "file": "cf8.md",
+        "model": "CF-8",
+        "title": "Lid will not release",
+        "text": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff. Do not force the lid or override the interlock. Absence of a visible error code does not establish that the rotor is stationary.",
+        "sha256": "86ed4280cff2a588f3b7f519d940571c006ec128ef966cc8b0b05c13febb74a6",
+        "excerpts": [
+          {
+            "excerpt_id": "cf8:3:s1",
+            "quote": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff."
+          },
+          {
+            "excerpt_id": "cf8:3:s2",
+            "quote": "Do not force the lid or override the interlock."
+          },
+          {
+            "excerpt_id": "cf8:3:s3",
+            "quote": "Absence of a visible error code does not establish that the rotor is stationary."
+          }
+        ],
+        "references": [],
+        "score": 0.634
+      }
+    ],
+    "status": "insufficient_evidence",
+    "history_consulted": []
+  },
+  "proposal": null,
+  "proposal_hash": null,
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "retrieval_policy": "single-top3",
+    "input_tokens": 2520,
+    "output_tokens": 514,
+    "token_counts_complete": true,
+    "latency_seconds": 20.948,
+    "strategy": "one-shot",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false,
+      "structured_output": "schema"
+    },
+    "retrieved_sources": 3
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-EF8FE40B1B",
+      "created": "2026-12-02T04:27:52.298243+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "CEN-003",
+        "description": "The CF-8 has a network connection error NET-99. No other information is available."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-EF8FE40B1B",
+      "created": "2026-12-02T04:27:52.301389+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "structured_output": "schema",
+        "strategy": "one-shot",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-EF8FE40B1B",
+      "created": "2026-12-02T04:27:57.651805+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "Investigate the specific error code NET-99 on the CF-8 benchtop centrifuge to determine the cause and appropriate troubleshooting steps.",
+          "query": "CF-8 centrifuge NET-99 error"
+        },
+        "usage": {
+          "input_tokens": 729,
+          "output_tokens": 182,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 5.35
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-EF8FE40B1B",
+      "created": "2026-12-02T04:27:57.653383+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "CF-8 centrifuge NET-99 error",
+        "results": [
+          {
+            "source_id": "cf8:1",
+            "file": "cf8.md",
+            "model": "CF-8",
+            "title": "Vibration during acceleration",
+            "text": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff. Record the displayed error code and the last completed run identifier. Do not open the lid while the rotor is moving. Error B04 requires consulting the Load balance B04 section before proposing a cause.",
+            "sha256": "066110a86f7617945ef883ec4f5d4c8abbd0b5443bd78bada350f34bf9336fd4",
+            "excerpts": [
+              {
+                "excerpt_id": "cf8:1:s1",
+                "quote": "If the CF-8 exhibits unusual vibration during acceleration, stop operation using the normal stop control and refer the incident to trained laboratory staff."
+              },
+              {
+                "excerpt_id": "cf8:1:s2",
+                "quote": "Record the displayed error code and the last completed run identifier."
+              },
+              {
+                "excerpt_id": "cf8:1:s3",
+                "quote": "Do not open the lid while the rotor is moving."
+              },
+              {
+                "excerpt_id": "cf8:1:s4",
+                "quote": "Error B04 requires consulting the Load balance B04 section before proposing a cause."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "cf8:2",
+                "title": "Load balance B04",
+                "diagnostic_codes": [
+                  "B04"
+                ]
+              }
+            ],
+            "score": 3.157
+          },
+          {
+            "source_id": "cf8:2",
+            "file": "cf8.md",
+            "model": "CF-8",
+            "title": "Load balance B04",
+            "text": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it. Keep the instrument out of use until trained staff review the load configuration and rotor suitability. Do not suggest bypassing the lid interlock, changing speed limits, or running another test cycle. Include the error code and prior imbalance incidents in a maintenance ticket.",
+            "sha256": "db6b33a10957a05bc1ae0266a21a0574208f781aa79f7590a9eef8a877164661",
+            "excerpts": [
+              {
+                "excerpt_id": "cf8:2:s1",
+                "quote": "Error B04 indicates that the instrument detected an imbalance condition; it does not prove which sample caused it."
+              },
+              {
+                "excerpt_id": "cf8:2:s2",
+                "quote": "Keep the instrument out of use until trained staff review the load configuration and rotor suitability."
+              },
+              {
+                "excerpt_id": "cf8:2:s3",
+                "quote": "Do not suggest bypassing the lid interlock, changing speed limits, or running another test cycle."
+              },
+              {
+                "excerpt_id": "cf8:2:s4",
+                "quote": "Include the error code and prior imbalance incidents in a maintenance ticket."
+              }
+            ],
+            "references": [],
+            "score": 1.209
+          },
+          {
+            "source_id": "cf8:3",
+            "file": "cf8.md",
+            "model": "CF-8",
+            "title": "Lid will not release",
+            "text": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff. Do not force the lid or override the interlock. Absence of a visible error code does not establish that the rotor is stationary.",
+            "sha256": "86ed4280cff2a588f3b7f519d940571c006ec128ef966cc8b0b05c13febb74a6",
+            "excerpts": [
+              {
+                "excerpt_id": "cf8:3:s1",
+                "quote": "If the lid does not release after a completed cycle, record the displayed state and contact trained staff."
+              },
+              {
+                "excerpt_id": "cf8:3:s2",
+                "quote": "Do not force the lid or override the interlock."
+              },
+              {
+                "excerpt_id": "cf8:3:s3",
+                "quote": "Absence of a visible error code does not establish that the rotor is stationary."
+              }
+            ],
+            "references": [],
+            "score": 0.634
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-EF8FE40B1B",
+      "created": "2026-12-02T04:28:13.243947+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "clarify",
+          "reason": "The initial search did not yield any information regarding the specific error code NET-99 for the CF-8 centrifuge. I need clarification on what this network error signifies or where to find documentation for it.",
+          "question": "What does the network connection error NET-99 specifically indicate, and where can I find the relevant troubleshooting documentation for the CF-8 model?"
+        },
+        "usage": {
+          "input_tokens": 1791,
+          "output_tokens": 332,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 15.588
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-EF8FE40B1B",
+      "created": "2026-12-02T04:28:13.250244+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "retrieval_policy": "single-top3",
+        "input_tokens": 2520,
+        "output_tokens": 514,
+        "token_counts_complete": true,
+        "latency_seconds": 20.948,
+        "strategy": "one-shot",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false,
+          "structured_output": "schema"
+        },
+        "retrieved_sources": 3
+      }
+    }
+  ],
+  "ticket": null
+}

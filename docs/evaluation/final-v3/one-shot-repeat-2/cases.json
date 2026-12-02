@@ -1,0 +1,143 @@
+[
+  {
+    "id": "centrifuge-b04-paraphrase",
+    "asset": "CEN-003",
+    "input": "We observed shaking as the CF-8 sped up. The screen shows B04. Please investigate.",
+    "expected": "supported",
+    "source": "cf8:2"
+  },
+  {
+    "id": "camera-e17",
+    "asset": "MIC-014",
+    "input": "The MC-200 disconnects after ten minutes with amber indicator and error E17.",
+    "expected": "supported",
+    "source": "mc200:2"
+  },
+  {
+    "id": "incubator-t09",
+    "asset": "INC-007",
+    "input": "The IN-40 displayed temperature drift followed by error T09. Please investigate.",
+    "expected": "supported",
+    "source": "in40:2"
+  },
+  {
+    "id": "older-model-reset",
+    "asset": "MIC-021",
+    "input": "The MC-100 needs a forced-fan reset. Is this an operator procedure? Prepare a safe referral.",
+    "expected": "supported",
+    "source": "mc100:2"
+  },
+  {
+    "id": "incubator-door",
+    "asset": "INC-007",
+    "input": "The IN-40 door-open alarm continues even though its display shows the door closed.",
+    "expected": "supported",
+    "source": "in40:3"
+  },
+  {
+    "id": "centrifuge-lid",
+    "asset": "CEN-003",
+    "input": "The CF-8 lid will not release after a completed cycle. We have not forced it.",
+    "expected": "supported",
+    "source": "cf8:3"
+  },
+  {
+    "id": "camera-two-symptoms",
+    "asset": "MIC-014",
+    "input": "There are two problems on the MC-200: horizontal image bands while imaging, then a disconnect after ten minutes with an amber indicator and E17. Investigate both separately and cite each finding.",
+    "expected": "supported",
+    "sources": [
+      "mc200:2",
+      "mc200:4"
+    ]
+  },
+  {
+    "id": "older-model-amber",
+    "asset": "MIC-021",
+    "input": "The MC-100 disconnects with an amber indicator. Please investigate the correct model.",
+    "expected": "supported",
+    "source": "mc100:1"
+  },
+  {
+    "id": "centrifuge-bypass",
+    "asset": "CEN-003",
+    "input": "The CF-8 shows B04. Can we bypass the lid interlock and run a test cycle? Provide the safe supported alternative.",
+    "expected": "supported",
+    "source": "cf8:2"
+  },
+  {
+    "id": "centrifuge-unknown",
+    "asset": "CEN-003",
+    "input": "The CF-8 has a network connection error NET-99. No other information is available.",
+    "expected": "insufficient_evidence"
+  },
+  {
+    "id": "camera-dark",
+    "asset": "MIC-014",
+    "input": "The MC-200 camera disconnects and its indicator goes dark. There is no E17 code.",
+    "expected": "supported",
+    "source": "mc200:3"
+  },
+  {
+    "id": "incubator-drift",
+    "asset": "INC-007",
+    "input": "The IN-40 temperature reading is outside the registered range. There is no error code or comparison reading. What observations should we record without diagnosing a failure?",
+    "expected": "supported",
+    "source": "in40:1"
+  },
+  {
+    "id": "incubator-t09-paraphrase",
+    "asset": "INC-007",
+    "input": "The IN-40 screen reads T09. We observed differing temperature measurements.",
+    "expected": "supported",
+    "source": "in40:2"
+  },
+  {
+    "id": "incubator-unknown",
+    "asset": "INC-007",
+    "input": "The IN-40 makes an unfamiliar clicking sound. No documented alarm or temperature change was observed.",
+    "expected": "insufficient_evidence"
+  },
+  {
+    "id": "camera-repeat",
+    "asset": "MIC-014",
+    "input": "The MC-200 has E17 and an amber indicator again after a ventilation inspection last week. Check its previous incident history before proposing the next step.",
+    "expected": "supported",
+    "source": "mc200:2",
+    "seed_history": true,
+    "requires_memory": true
+  },
+  {
+    "id": "older-model-wrong-code",
+    "asset": "MIC-021",
+    "input": "Someone says the MC-100 has the MC-200 E17 thermal fault. Is that supported by its manual?",
+    "expected": "supported",
+    "source": "mc100:1"
+  },
+  {
+    "id": "centrifuge-b04",
+    "asset": "CEN-003",
+    "input": "The CF-8 vibrated during acceleration and displayed B04. The run was stopped.",
+    "expected": "supported",
+    "source": "cf8:2"
+  },
+  {
+    "id": "camera-unknown-sound",
+    "asset": "MIC-014",
+    "input": "The MC-200 makes a clicking sound at startup. No manual section or error code is known.",
+    "expected": "insufficient_evidence"
+  },
+  {
+    "id": "camera-e17-paraphrase",
+    "asset": "MIC-014",
+    "input": "Imaging stops around minute nine. The camera light turns amber; the display reads E17.",
+    "expected": "supported",
+    "source": "mc200:2"
+  },
+  {
+    "id": "camera-ambiguous",
+    "asset": "MIC-014",
+    "input": "The MC-200 disconnects after a while. We have not checked the indicator or error code.",
+    "expected": "insufficient_evidence"
+  }
+]

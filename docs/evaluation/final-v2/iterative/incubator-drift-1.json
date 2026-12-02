@@ -1,0 +1,327 @@
+{
+  "id": "INC-D5FC06BC3B",
+  "asset": "INC-007",
+  "description": "The IN-40 temperature reading is outside the registered range. There is no error code or comparison reading. What observations should we record without diagnosing a failure?",
+  "status": "pending_approval",
+  "created": "2026-11-29T23:53:20.470877+00:00",
+  "updated": "2026-11-29T23:53:52.134152+00:00",
+  "result": {
+    "summary": "The IN-40 incubator temperature reading is outside the registered range. The recommended action is to record the displayed temperature, setpoint, observation time, and door-open history. It is advised not to change the setpoint or alarm thresholds, and diagnosis of a sensor failure should be avoided without an error code or comparison reading.",
+    "findings": [
+      {
+        "claim": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+        "source_id": "in40:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:1:s1"
+        ],
+        "quotes": [
+          "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+        ],
+        "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      },
+      {
+        "claim": "Do not change the setpoint or alarm thresholds.",
+        "source_id": "in40:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:1:s2"
+        ],
+        "quotes": [
+          "Do not change the setpoint or alarm thresholds."
+        ],
+        "quote": "Do not change the setpoint or alarm thresholds.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      },
+      {
+        "claim": "Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "source_id": "in40:1",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:1:s4"
+        ],
+        "quotes": [
+          "Without an error code or comparison reading, do not diagnose a sensor failure."
+        ],
+        "quote": "Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "in40:1",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Temperature drift",
+        "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:1:s1",
+            "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+          },
+          {
+            "excerpt_id": "in40:1:s2",
+            "quote": "Do not change the setpoint or alarm thresholds."
+          },
+          {
+            "excerpt_id": "in40:1:s3",
+            "quote": "Error T09 requires the Sensor disagreement T09 section."
+          },
+          {
+            "excerpt_id": "in40:1:s4",
+            "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "in40:2",
+            "title": "Sensor disagreement T09",
+            "diagnostic_codes": [
+              "T09"
+            ]
+          }
+        ],
+        "score": 9.157
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "INC-007",
+    "model": "IN-40",
+    "title": "Investigate IN-40 incident \u00b7 INC-007",
+    "description": "The IN-40 incubator temperature reading is outside the registered range. The recommended action is to record the displayed temperature, setpoint, observation time, and door-open history. It is advised not to change the setpoint or alarm thresholds, and diagnosis of a sensor failure should be avoided without an error code or comparison reading.",
+    "recommendations": [
+      "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+      "Do not change the setpoint or alarm thresholds.",
+      "Without an error code or comparison reading, do not diagnose a sensor failure."
+    ],
+    "citations": [
+      {
+        "source_id": "in40:1",
+        "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+        "quotes": [
+          "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+        ],
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      },
+      {
+        "source_id": "in40:1",
+        "quote": "Do not change the setpoint or alarm thresholds.",
+        "quotes": [
+          "Do not change the setpoint or alarm thresholds."
+        ],
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      },
+      {
+        "source_id": "in40:1",
+        "quote": "Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "quotes": [
+          "Without an error code or comparison reading, do not diagnose a sensor failure."
+        ],
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "b13eadc92e53e12ba41890d786446f5efca1e3d9aaf93c54d61fc30b02c027aa",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "retrieval_policy": "adaptive-top1",
+    "input_tokens": 1937,
+    "output_tokens": 704,
+    "token_counts_complete": true,
+    "latency_seconds": 31.663,
+    "strategy": "iterative",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false
+    },
+    "retrieved_sources": 1
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-D5FC06BC3B",
+      "created": "2026-11-29T23:53:20.471473+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "INC-007",
+        "description": "The IN-40 temperature reading is outside the registered range. There is no error code or comparison reading. What observations should we record without diagnosing a failure?"
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-D5FC06BC3B",
+      "created": "2026-11-29T23:53:20.474513+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "strategy": "iterative",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-D5FC06BC3B",
+      "created": "2026-11-29T23:53:26.925329+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "investigate the specific symptom reported for the IN-40 model to understand expected behavior and potential causes without making a diagnosis yet.",
+          "query": "IN-40 incubator temperature reading outside range no error code"
+        },
+        "usage": {
+          "input_tokens": 740,
+          "output_tokens": 177,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 6.449
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-D5FC06BC3B",
+      "created": "2026-11-29T23:53:26.927641+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "IN-40 incubator temperature reading outside range no error code",
+        "results": [
+          {
+            "source_id": "in40:1",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Temperature drift",
+            "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+            "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:1:s1",
+                "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+              },
+              {
+                "excerpt_id": "in40:1:s2",
+                "quote": "Do not change the setpoint or alarm thresholds."
+              },
+              {
+                "excerpt_id": "in40:1:s3",
+                "quote": "Error T09 requires the Sensor disagreement T09 section."
+              },
+              {
+                "excerpt_id": "in40:1:s4",
+                "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "in40:2",
+                "title": "Sensor disagreement T09",
+                "diagnostic_codes": [
+                  "T09"
+                ]
+              }
+            ],
+            "score": 9.157
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-D5FC06BC3B",
+      "created": "2026-11-29T23:53:52.131607+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "The search provided specific instructions on what observations to record and what diagnostic steps to avoid, which is sufficient to address the user's request without performing an invasive diagnosis.",
+          "summary": "The IN-40 incubator temperature reading is outside the registered range. The recommended action is to record the displayed temperature, setpoint, observation time, and door-open history. It is advised not to change the setpoint or alarm thresholds, and diagnosis of a sensor failure should be avoided without an error code or comparison reading.",
+          "findings": [
+            {
+              "claim": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history.",
+              "source_id": "in40:1",
+              "excerpt_ids": [
+                "in40:1:s1"
+              ]
+            },
+            {
+              "claim": "Do not change the setpoint or alarm thresholds.",
+              "source_id": "in40:1",
+              "excerpt_ids": [
+                "in40:1:s2"
+              ]
+            },
+            {
+              "claim": "Without an error code or comparison reading, do not diagnose a sensor failure.",
+              "source_id": "in40:1",
+              "excerpt_ids": [
+                "in40:1:s4"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1197,
+          "output_tokens": 527,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 25.205
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-D5FC06BC3B",
+      "created": "2026-11-29T23:53:52.133601+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "b13eadc92e53e12ba41890d786446f5efca1e3d9aaf93c54d61fc30b02c027aa",
+        "findings": 3
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-D5FC06BC3B",
+      "created": "2026-11-29T23:53:52.134991+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "retrieval_policy": "adaptive-top1",
+        "input_tokens": 1937,
+        "output_tokens": 704,
+        "token_counts_complete": true,
+        "latency_seconds": 31.663,
+        "strategy": "iterative",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false
+        },
+        "retrieved_sources": 1
+      }
+    }
+  ],
+  "ticket": null
+}

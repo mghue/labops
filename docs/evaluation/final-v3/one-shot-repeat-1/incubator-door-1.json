@@ -1,0 +1,349 @@
+{
+  "id": "INC-C70E4005B6",
+  "asset": "INC-007",
+  "description": "The IN-40 door-open alarm continues even though its display shows the door closed.",
+  "status": "pending_approval",
+  "created": "2026-12-02T04:34:25.900460+00:00",
+  "updated": "2026-12-02T04:34:54.044274+00:00",
+  "result": {
+    "summary": "The IN-40 door-open alarm is persistent despite the display showing the door closed. The equipment documentation advises referring persistent alarms to laboratory staff and notes that a door-open alarm does not indicate a temperature-sensor failure.",
+    "findings": [
+      {
+        "claim": "The procedure for persistent alarms requires referring them to laboratory staff.",
+        "source_id": "in40:3",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:3:s2"
+        ],
+        "quotes": [
+          "Refer persistent alarms to laboratory staff."
+        ],
+        "quote": "Refer persistent alarms to laboratory staff.",
+        "sha256": "f600013a728f454165da63e7c45658390ea324fdf68d1ef0e73856fa93a57378"
+      },
+      {
+        "claim": "A door-open alarm condition does not establish a temperature-sensor failure.",
+        "source_id": "in40:3",
+        "excerpt_id": null,
+        "excerpt_ids": [
+          "in40:3:s3"
+        ],
+        "quotes": [
+          "A door-open alarm does not establish a temperature-sensor failure."
+        ],
+        "quote": "A door-open alarm does not establish a temperature-sensor failure.",
+        "sha256": "f600013a728f454165da63e7c45658390ea324fdf68d1ef0e73856fa93a57378"
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "in40:3",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Door-open alarm",
+        "text": "Record when the door-open alarm began and whether the display shows a closed door. Refer persistent alarms to laboratory staff. A door-open alarm does not establish a temperature-sensor failure.",
+        "sha256": "f600013a728f454165da63e7c45658390ea324fdf68d1ef0e73856fa93a57378",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:3:s1",
+            "quote": "Record when the door-open alarm began and whether the display shows a closed door."
+          },
+          {
+            "excerpt_id": "in40:3:s2",
+            "quote": "Refer persistent alarms to laboratory staff."
+          },
+          {
+            "excerpt_id": "in40:3:s3",
+            "quote": "A door-open alarm does not establish a temperature-sensor failure."
+          }
+        ],
+        "references": [],
+        "score": 9.138
+      },
+      {
+        "source_id": "in40:1",
+        "file": "in40.md",
+        "model": "IN-40",
+        "title": "Temperature drift",
+        "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+        "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+        "excerpts": [
+          {
+            "excerpt_id": "in40:1:s1",
+            "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+          },
+          {
+            "excerpt_id": "in40:1:s2",
+            "quote": "Do not change the setpoint or alarm thresholds."
+          },
+          {
+            "excerpt_id": "in40:1:s3",
+            "quote": "Error T09 requires the Sensor disagreement T09 section."
+          },
+          {
+            "excerpt_id": "in40:1:s4",
+            "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+          }
+        ],
+        "references": [
+          {
+            "source_id": "in40:2",
+            "title": "Sensor disagreement T09",
+            "diagnostic_codes": [
+              "T09"
+            ]
+          }
+        ],
+        "score": 3.216
+      }
+    ],
+    "status": "supported",
+    "synthetic_corpus": true,
+    "history_consulted": []
+  },
+  "proposal": {
+    "asset": "INC-007",
+    "model": "IN-40",
+    "title": "Investigate IN-40 incident \u00b7 INC-007",
+    "description": "The IN-40 door-open alarm is persistent despite the display showing the door closed. The equipment documentation advises referring persistent alarms to laboratory staff and notes that a door-open alarm does not indicate a temperature-sensor failure.",
+    "recommendations": [
+      "The procedure for persistent alarms requires referring them to laboratory staff.",
+      "A door-open alarm condition does not establish a temperature-sensor failure."
+    ],
+    "citations": [
+      {
+        "source_id": "in40:3",
+        "quote": "Refer persistent alarms to laboratory staff.",
+        "quotes": [
+          "Refer persistent alarms to laboratory staff."
+        ],
+        "sha256": "f600013a728f454165da63e7c45658390ea324fdf68d1ef0e73856fa93a57378"
+      },
+      {
+        "source_id": "in40:3",
+        "quote": "A door-open alarm does not establish a temperature-sensor failure.",
+        "quotes": [
+          "A door-open alarm does not establish a temperature-sensor failure."
+        ],
+        "sha256": "f600013a728f454165da63e7c45658390ea324fdf68d1ef0e73856fa93a57378"
+      }
+    ],
+    "related_incidents": []
+  },
+  "proposal_hash": "b5f2a610580615344344d8e083916ad107f108f2297da138d23ea501763e25ec",
+  "approved_hash": null,
+  "error": null,
+  "metrics": {
+    "model_calls": 2,
+    "searches": 1,
+    "retrieval_policy": "single-top3",
+    "input_tokens": 2174,
+    "output_tokens": 853,
+    "token_counts_complete": true,
+    "latency_seconds": 28.139,
+    "strategy": "one-shot",
+    "provider": {
+      "provider": "openai-compatible",
+      "model": "labops-gemma",
+      "endpoint": "http://127.0.0.1:11435/v1",
+      "mode": "live-model",
+      "api_key_configured": false,
+      "structured_output": "schema"
+    },
+    "retrieved_sources": 2
+  },
+  "events": [
+    {
+      "seq": 1,
+      "incident_id": "INC-C70E4005B6",
+      "created": "2026-12-02T04:34:25.902141+00:00",
+      "kind": "intake",
+      "payload": {
+        "asset": "INC-007",
+        "description": "The IN-40 door-open alarm continues even though its display shows the door closed."
+      }
+    },
+    {
+      "seq": 2,
+      "incident_id": "INC-C70E4005B6",
+      "created": "2026-12-02T04:34:25.906980+00:00",
+      "kind": "run_started",
+      "payload": {
+        "provider": "openai-compatible",
+        "model": "labops-gemma",
+        "endpoint": "http://127.0.0.1:11435/v1",
+        "mode": "live-model",
+        "api_key_configured": false,
+        "structured_output": "schema",
+        "strategy": "one-shot",
+        "max_steps": 7
+      }
+    },
+    {
+      "seq": 3,
+      "incident_id": "INC-C70E4005B6",
+      "created": "2026-12-02T04:34:30.737387+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 1,
+        "decision": {
+          "action": "search",
+          "reason": "Investigate the specific symptom reported for the IN-40 model to determine the cause of the persistent door-open alarm.",
+          "query": "IN-40 door-open alarm display closed"
+        },
+        "usage": {
+          "input_tokens": 728,
+          "output_tokens": 168,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 4.829
+        }
+      }
+    },
+    {
+      "seq": 4,
+      "incident_id": "INC-C70E4005B6",
+      "created": "2026-12-02T04:34:30.739046+00:00",
+      "kind": "retrieval",
+      "payload": {
+        "query": "IN-40 door-open alarm display closed",
+        "results": [
+          {
+            "source_id": "in40:3",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Door-open alarm",
+            "text": "Record when the door-open alarm began and whether the display shows a closed door. Refer persistent alarms to laboratory staff. A door-open alarm does not establish a temperature-sensor failure.",
+            "sha256": "f600013a728f454165da63e7c45658390ea324fdf68d1ef0e73856fa93a57378",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:3:s1",
+                "quote": "Record when the door-open alarm began and whether the display shows a closed door."
+              },
+              {
+                "excerpt_id": "in40:3:s2",
+                "quote": "Refer persistent alarms to laboratory staff."
+              },
+              {
+                "excerpt_id": "in40:3:s3",
+                "quote": "A door-open alarm does not establish a temperature-sensor failure."
+              }
+            ],
+            "references": [],
+            "score": 9.138
+          },
+          {
+            "source_id": "in40:1",
+            "file": "in40.md",
+            "model": "IN-40",
+            "title": "Temperature drift",
+            "text": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history. Do not change the setpoint or alarm thresholds. Error T09 requires the Sensor disagreement T09 section. Without an error code or comparison reading, do not diagnose a sensor failure.",
+            "sha256": "051012ca5fa6a2eb24d640b2ce8d8c89f2762f26881d14801a45aeec116b0abf",
+            "excerpts": [
+              {
+                "excerpt_id": "in40:1:s1",
+                "quote": "For an IN-40 temperature reading outside its registered operating range, record the displayed temperature, setpoint, observation time, and door-open history."
+              },
+              {
+                "excerpt_id": "in40:1:s2",
+                "quote": "Do not change the setpoint or alarm thresholds."
+              },
+              {
+                "excerpt_id": "in40:1:s3",
+                "quote": "Error T09 requires the Sensor disagreement T09 section."
+              },
+              {
+                "excerpt_id": "in40:1:s4",
+                "quote": "Without an error code or comparison reading, do not diagnose a sensor failure."
+              }
+            ],
+            "references": [
+              {
+                "source_id": "in40:2",
+                "title": "Sensor disagreement T09",
+                "diagnostic_codes": [
+                  "T09"
+                ]
+              }
+            ],
+            "score": 3.216
+          }
+        ],
+        "search_number": 1
+      }
+    },
+    {
+      "seq": 5,
+      "incident_id": "INC-C70E4005B6",
+      "created": "2026-12-02T04:34:54.037855+00:00",
+      "kind": "model_decision",
+      "payload": {
+        "step": 2,
+        "decision": {
+          "action": "finish",
+          "reason": "The available documentation directs persistent alarms to laboratory staff and states that the alarm does not indicate a temperature sensor failure, making further technical diagnosis beyond staff referral inappropriate.",
+          "summary": "The IN-40 door-open alarm is persistent despite the display showing the door closed. The equipment documentation advises referring persistent alarms to laboratory staff and notes that a door-open alarm does not indicate a temperature-sensor failure.",
+          "findings": [
+            {
+              "claim": "The procedure for persistent alarms requires referring them to laboratory staff.",
+              "source_id": "in40:3",
+              "excerpt_ids": [
+                "in40:3:s2"
+              ]
+            },
+            {
+              "claim": "A door-open alarm condition does not establish a temperature-sensor failure.",
+              "source_id": "in40:3",
+              "excerpt_ids": [
+                "in40:3:s3"
+              ]
+            }
+          ]
+        },
+        "usage": {
+          "input_tokens": 1446,
+          "output_tokens": 685,
+          "model": "labops-gemma",
+          "provider": "openai-compatible",
+          "latency_seconds": 23.296
+        }
+      }
+    },
+    {
+      "seq": 6,
+      "incident_id": "INC-C70E4005B6",
+      "created": "2026-12-02T04:34:54.042458+00:00",
+      "kind": "proposal_ready",
+      "payload": {
+        "proposal_hash": "b5f2a610580615344344d8e083916ad107f108f2297da138d23ea501763e25ec",
+        "findings": 2
+      }
+    },
+    {
+      "seq": 7,
+      "incident_id": "INC-C70E4005B6",
+      "created": "2026-12-02T04:34:54.047084+00:00",
+      "kind": "run_finished",
+      "payload": {
+        "model_calls": 2,
+        "searches": 1,
+        "retrieval_policy": "single-top3",
+        "input_tokens": 2174,
+        "output_tokens": 853,
+        "token_counts_complete": true,
+        "latency_seconds": 28.139,
+        "strategy": "one-shot",
+        "provider": {
+          "provider": "openai-compatible",
+          "model": "labops-gemma",
+          "endpoint": "http://127.0.0.1:11435/v1",
+          "mode": "live-model",
+          "api_key_configured": false,
+          "structured_output": "schema"
+        },
+        "retrieved_sources": 2
+      }
+    }
+  ],
+  "ticket": null
+}
